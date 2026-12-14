@@ -8,13 +8,12 @@ streamlit.testing.v1.AppTest).
 import subprocess
 import sys
 
-
-def test_project_runs():
+def test_pipeline_runs():
     result = subprocess.run(
-        [sys.executable, "code/project.py"],
+        [sys.executable, "code/pipeline.py"],
         capture_output=True,
         text=True,
         timeout=60,
     )
     assert result.returncode == 0, result.stderr
-    assert "HELLO FROM MY IST356 PROJECT!" in result.stdout
+    assert "most delayed line" in result.stdout
