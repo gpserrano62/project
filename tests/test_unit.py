@@ -1,20 +1,10 @@
-"""Unit tests — each function on small inputs you can check by hand.
+from clean_and_level import clean_count, label_level
 
-Write tests like these for the functions in your project.
-"""
+def test_clean_count():
+    assert clean_count('17') == 17
+    assert clean_count('1,836') == 1836
 
-from project import shout, word_count
-
-
-def test_word_count():
-    assert word_count("one two three") == 3
-    assert word_count("  extra   spaces  ") == 2
-
-
-def test_word_count_empty():
-    assert word_count("") == 0
-
-
-def test_shout():
-    assert shout("hello") == "HELLO!"
-    assert shout("  trim me ") == "TRIM ME!"
+def test_label_level():
+    assert label_level(900, 100, 500) == 'high'
+    assert label_level(300, 100, 500) == 'medium'
+    assert label_level(50, 100, 500) == 'low' 
