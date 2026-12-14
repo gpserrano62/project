@@ -225,24 +225,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2020-01-01,B DIVISION,R,2,External Factors,1,2020-01-01,2020,1,Weekend
 2020-01-01,B DIVISION,R,2,Police & Medical,44,2020-01-01,2020,44,Weekend
 2020-01-01,B DIVISION,R,2,Infrastructure & Equipment,92,2020-01-01,2020,92,Weekend
-2020-01-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,22,2020-01-01,2020,22,Weekday
-2020-01-01,B DIVISION,S 42nd,1,Operating Conditions,73,2020-01-01,2020,73,Weekday
-2020-01-01,B DIVISION,S 42nd,1,Planned ROW Work,5,2020-01-01,2020,5,Weekday
-2020-01-01,B DIVISION,S 42nd,1,Police & Medical,45,2020-01-01,2020,45,Weekday
-2020-01-01,B DIVISION,S 42nd,2,Police & Medical,9,2020-01-01,2020,9,Weekend
-2020-01-01,B DIVISION,S Fkln,1,Police & Medical,6,2020-01-01,2020,6,Weekday
-2020-01-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,3,2020-01-01,2020,3,Weekday
-2020-01-01,B DIVISION,S Fkln,2,External Factors,5,2020-01-01,2020,5,Weekend
-2020-01-01,B DIVISION,S Rock,1,Police & Medical,2,2020-01-01,2020,2,Weekday
-2020-01-01,B DIVISION,S Rock,1,Infrastructure & Equipment,22,2020-01-01,2020,22,Weekday
-2020-01-01,B DIVISION,S Rock,1,Operating Conditions,6,2020-01-01,2020,6,Weekday
-2020-01-01,B DIVISION,S Rock,1,Planned ROW Work,7,2020-01-01,2020,7,Weekday
-2020-01-01,B DIVISION,S Rock,1,External Factors,63,2020-01-01,2020,63,Weekday
-2020-01-01,B DIVISION,S Rock,2,Police & Medical,16,2020-01-01,2020,16,Weekend
-2020-01-01,B DIVISION,S Rock,2,Operating Conditions,1,2020-01-01,2020,1,Weekend
-2020-01-01,B DIVISION,S Rock,2,Planned ROW Work,2,2020-01-01,2020,2,Weekend
-2020-01-01,B DIVISION,S Rock,2,External Factors,13,2020-01-01,2020,13,Weekend
-2020-01-01,B DIVISION,S Rock,2,Infrastructure & Equipment,3,2020-01-01,2020,3,Weekend
 2020-02-01,A DIVISION,1,1,Crew Availability,13,2020-02-01,2020,13,Weekday
 2020-02-01,A DIVISION,1,1,Infrastructure & Equipment,448,2020-02-01,2020,448,Weekday
 2020-02-01,A DIVISION,1,1,Police & Medical,325,2020-02-01,2020,325,Weekday
@@ -467,25 +449,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2020-02-01,B DIVISION,R,2,Operating Conditions,33,2020-02-01,2020,33,Weekend
 2020-02-01,B DIVISION,R,2,Crew Availability,35,2020-02-01,2020,35,Weekend
 2020-02-01,B DIVISION,R,2,Planned ROW Work,74,2020-02-01,2020,74,Weekend
-2020-02-01,B DIVISION,S 42nd,1,Operating Conditions,65,2020-02-01,2020,65,Weekday
-2020-02-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,9,2020-02-01,2020,9,Weekday
-2020-02-01,B DIVISION,S 42nd,1,Police & Medical,6,2020-02-01,2020,6,Weekday
-2020-02-01,B DIVISION,S 42nd,2,Crew Availability,2,2020-02-01,2020,2,Weekend
-2020-02-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,12,2020-02-01,2020,12,Weekend
-2020-02-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,3,2020-02-01,2020,3,Weekday
-2020-02-01,B DIVISION,S Fkln,1,Police & Medical,7,2020-02-01,2020,7,Weekday
-2020-02-01,B DIVISION,S Fkln,1,Planned ROW Work,4,2020-02-01,2020,4,Weekday
-2020-02-01,B DIVISION,S Fkln,2,Police & Medical,15,2020-02-01,2020,15,Weekend
-2020-02-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,12,2020-02-01,2020,12,Weekend
-2020-02-01,B DIVISION,S Rock,1,Police & Medical,3,2020-02-01,2020,3,Weekday
-2020-02-01,B DIVISION,S Rock,1,External Factors,32,2020-02-01,2020,32,Weekday
-2020-02-01,B DIVISION,S Rock,1,Infrastructure & Equipment,4,2020-02-01,2020,4,Weekday
-2020-02-01,B DIVISION,S Rock,1,Operating Conditions,3,2020-02-01,2020,3,Weekday
-2020-02-01,B DIVISION,S Rock,1,Planned ROW Work,7,2020-02-01,2020,7,Weekday
-2020-02-01,B DIVISION,S Rock,2,External Factors,17,2020-02-01,2020,17,Weekend
-2020-02-01,B DIVISION,S Rock,2,Police & Medical,2,2020-02-01,2020,2,Weekend
-2020-02-01,B DIVISION,S Rock,2,Infrastructure & Equipment,3,2020-02-01,2020,3,Weekend
-2020-02-01,B DIVISION,S Rock,2,Operating Conditions,2,2020-02-01,2020,2,Weekend
 2020-03-01,A DIVISION,1,1,External Factors,11,2020-03-01,2020,11,Weekday
 2020-03-01,A DIVISION,1,1,Operating Conditions,80,2020-03-01,2020,80,Weekday
 2020-03-01,A DIVISION,1,1,Infrastructure & Equipment,147,2020-03-01,2020,147,Weekday
@@ -704,25 +667,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2020-03-01,B DIVISION,R,2,Operating Conditions,21,2020-03-01,2020,21,Weekend
 2020-03-01,B DIVISION,R,2,Crew Availability,5,2020-03-01,2020,5,Weekend
 2020-03-01,B DIVISION,R,2,Police & Medical,27,2020-03-01,2020,27,Weekend
-2020-03-01,B DIVISION,S 42nd,1,Operating Conditions,9,2020-03-01,2020,9,Weekday
-2020-03-01,B DIVISION,S 42nd,1,Crew Availability,2,2020-03-01,2020,2,Weekday
-2020-03-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,39,2020-03-01,2020,39,Weekday
-2020-03-01,B DIVISION,S 42nd,2,Crew Availability,8,2020-03-01,2020,8,Weekend
-2020-03-01,B DIVISION,S 42nd,2,Police & Medical,8,2020-03-01,2020,8,Weekend
-2020-03-01,B DIVISION,S Fkln,1,Planned ROW Work,4,2020-03-01,2020,4,Weekday
-2020-03-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,18,2020-03-01,2020,18,Weekday
-2020-03-01,B DIVISION,S Fkln,2,Crew Availability,2,2020-03-01,2020,2,Weekend
-2020-03-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,3,2020-03-01,2020,3,Weekend
-2020-03-01,B DIVISION,S Fkln,2,Police & Medical,3,2020-03-01,2020,3,Weekend
-2020-03-01,B DIVISION,S Rock,1,Police & Medical,2,2020-03-01,2020,2,Weekday
-2020-03-01,B DIVISION,S Rock,1,Operating Conditions,2,2020-03-01,2020,2,Weekday
-2020-03-01,B DIVISION,S Rock,1,Planned ROW Work,4,2020-03-01,2020,4,Weekday
-2020-03-01,B DIVISION,S Rock,1,External Factors,32,2020-03-01,2020,32,Weekday
-2020-03-01,B DIVISION,S Rock,1,Infrastructure & Equipment,19,2020-03-01,2020,19,Weekday
-2020-03-01,B DIVISION,S Rock,2,External Factors,10,2020-03-01,2020,10,Weekend
-2020-03-01,B DIVISION,S Rock,2,Police & Medical,2,2020-03-01,2020,2,Weekend
-2020-03-01,B DIVISION,S Rock,2,Infrastructure & Equipment,3,2020-03-01,2020,3,Weekend
-2020-03-01,B DIVISION,S Rock,2,Planned ROW Work,1,2020-03-01,2020,1,Weekend
 2020-04-01,A DIVISION,1,1,Police & Medical,28,2020-04-01,2020,28,Weekday
 2020-04-01,A DIVISION,1,1,Infrastructure & Equipment,14,2020-04-01,2020,14,Weekday
 2020-04-01,A DIVISION,1,1,Planned ROW Work,19,2020-04-01,2020,19,Weekday
@@ -910,13 +854,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2020-04-01,B DIVISION,R,2,Crew Availability,132,2020-04-01,2020,132,Weekend
 2020-04-01,B DIVISION,R,2,Police & Medical,5,2020-04-01,2020,5,Weekend
 2020-04-01,B DIVISION,R,2,Operating Conditions,2,2020-04-01,2020,2,Weekend
-2020-04-01,B DIVISION,S Fkln,1,Police & Medical,13,2020-04-01,2020,13,Weekday
-2020-04-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,2,2020-04-01,2020,2,Weekday
-2020-04-01,B DIVISION,S Fkln,2,Police & Medical,2,2020-04-01,2020,2,Weekend
-2020-04-01,B DIVISION,S Rock,1,Planned ROW Work,1,2020-04-01,2020,1,Weekday
-2020-04-01,B DIVISION,S Rock,1,External Factors,15,2020-04-01,2020,15,Weekday
-2020-04-01,B DIVISION,S Rock,1,Crew Availability,4,2020-04-01,2020,4,Weekday
-2020-04-01,B DIVISION,S Rock,2,External Factors,3,2020-04-01,2020,3,Weekend
 2020-05-01,A DIVISION,1,1,Crew Availability,3,2020-05-01,2020,3,Weekday
 2020-05-01,A DIVISION,1,1,Police & Medical,61,2020-05-01,2020,61,Weekday
 2020-05-01,A DIVISION,1,1,Infrastructure & Equipment,72,2020-05-01,2020,72,Weekday
@@ -1121,19 +1058,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2020-05-01,B DIVISION,R,2,Planned ROW Work,33,2020-05-01,2020,33,Weekend
 2020-05-01,B DIVISION,R,2,Infrastructure & Equipment,38,2020-05-01,2020,38,Weekend
 2020-05-01,B DIVISION,R,2,Operating Conditions,7,2020-05-01,2020,7,Weekend
-2020-05-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,3,2020-05-01,2020,3,Weekday
-2020-05-01,B DIVISION,S Fkln,1,Planned ROW Work,4,2020-05-01,2020,4,Weekday
-2020-05-01,B DIVISION,S Fkln,1,External Factors,19,2020-05-01,2020,19,Weekday
-2020-05-01,B DIVISION,S Fkln,2,Police & Medical,9,2020-05-01,2020,9,Weekend
-2020-05-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,8,2020-05-01,2020,8,Weekend
-2020-05-01,B DIVISION,S Rock,1,External Factors,26,2020-05-01,2020,26,Weekday
-2020-05-01,B DIVISION,S Rock,1,Planned ROW Work,8,2020-05-01,2020,8,Weekday
-2020-05-01,B DIVISION,S Rock,1,Crew Availability,1,2020-05-01,2020,1,Weekday
-2020-05-01,B DIVISION,S Rock,1,Infrastructure & Equipment,10,2020-05-01,2020,10,Weekday
-2020-05-01,B DIVISION,S Rock,1,Operating Conditions,1,2020-05-01,2020,1,Weekday
-2020-05-01,B DIVISION,S Rock,2,Infrastructure & Equipment,15,2020-05-01,2020,15,Weekend
-2020-05-01,B DIVISION,S Rock,2,External Factors,11,2020-05-01,2020,11,Weekend
-2020-05-01,B DIVISION,S Rock,2,Operating Conditions,3,2020-05-01,2020,3,Weekend
 2020-06-01,A DIVISION,1,1,Infrastructure & Equipment,105,2020-06-01,2020,105,Weekday
 2020-06-01,A DIVISION,1,1,Planned ROW Work,29,2020-06-01,2020,29,Weekday
 2020-06-01,A DIVISION,1,1,Operating Conditions,6,2020-06-01,2020,6,Weekday
@@ -1344,16 +1268,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2020-06-01,B DIVISION,R,2,Operating Conditions,29,2020-06-01,2020,29,Weekend
 2020-06-01,B DIVISION,R,2,Crew Availability,8,2020-06-01,2020,8,Weekend
 2020-06-01,B DIVISION,R,2,Police & Medical,29,2020-06-01,2020,29,Weekend
-2020-06-01,B DIVISION,S Fkln,1,Police & Medical,10,2020-06-01,2020,10,Weekday
-2020-06-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,18,2020-06-01,2020,18,Weekday
-2020-06-01,B DIVISION,S Fkln,1,Planned ROW Work,2,2020-06-01,2020,2,Weekday
-2020-06-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,1,2020-06-01,2020,1,Weekend
-2020-06-01,B DIVISION,S Rock,1,Planned ROW Work,10,2020-06-01,2020,10,Weekday
-2020-06-01,B DIVISION,S Rock,1,External Factors,41,2020-06-01,2020,41,Weekday
-2020-06-01,B DIVISION,S Rock,1,Operating Conditions,2,2020-06-01,2020,2,Weekday
-2020-06-01,B DIVISION,S Rock,1,Infrastructure & Equipment,9,2020-06-01,2020,9,Weekday
-2020-06-01,B DIVISION,S Rock,2,External Factors,4,2020-06-01,2020,4,Weekend
-2020-06-01,B DIVISION,S Rock,2,Infrastructure & Equipment,3,2020-06-01,2020,3,Weekend
 2020-07-01,A DIVISION,1,1,Infrastructure & Equipment,311,2020-07-01,2020,311,Weekday
 2020-07-01,A DIVISION,1,1,Police & Medical,188,2020-07-01,2020,188,Weekday
 2020-07-01,A DIVISION,1,1,Planned ROW Work,29,2020-07-01,2020,29,Weekday
@@ -1567,19 +1481,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2020-07-01,B DIVISION,R,2,Infrastructure & Equipment,72,2020-07-01,2020,72,Weekend
 2020-07-01,B DIVISION,R,2,Planned ROW Work,48,2020-07-01,2020,48,Weekend
 2020-07-01,B DIVISION,R,2,Crew Availability,1,2020-07-01,2020,1,Weekend
-2020-07-01,B DIVISION,S Fkln,1,Planned ROW Work,1,2020-07-01,2020,1,Weekday
-2020-07-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,14,2020-07-01,2020,14,Weekday
-2020-07-01,B DIVISION,S Fkln,1,External Factors,8,2020-07-01,2020,8,Weekday
-2020-07-01,B DIVISION,S Rock,1,External Factors,61,2020-07-01,2020,61,Weekday
-2020-07-01,B DIVISION,S Rock,1,Police & Medical,18,2020-07-01,2020,18,Weekday
-2020-07-01,B DIVISION,S Rock,1,Operating Conditions,2,2020-07-01,2020,2,Weekday
-2020-07-01,B DIVISION,S Rock,1,Planned ROW Work,10,2020-07-01,2020,10,Weekday
-2020-07-01,B DIVISION,S Rock,1,Infrastructure & Equipment,16,2020-07-01,2020,16,Weekday
-2020-07-01,B DIVISION,S Rock,2,External Factors,32,2020-07-01,2020,32,Weekend
-2020-07-01,B DIVISION,S Rock,2,Operating Conditions,5,2020-07-01,2020,5,Weekend
-2020-07-01,B DIVISION,S Rock,2,Infrastructure & Equipment,16,2020-07-01,2020,16,Weekend
-2020-07-01,B DIVISION,S Rock,2,Planned ROW Work,3,2020-07-01,2020,3,Weekend
-2020-07-01,B DIVISION,S Rock,2,Police & Medical,6,2020-07-01,2020,6,Weekend
 2020-08-01,A DIVISION,1,1,Police & Medical,140,2020-08-01,2020,140,Weekday
 2020-08-01,A DIVISION,1,1,External Factors,35,2020-08-01,2020,35,Weekday
 2020-08-01,A DIVISION,1,1,Operating Conditions,16,2020-08-01,2020,16,Weekday
@@ -1803,30 +1704,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2020-08-01,B DIVISION,R,2,Police & Medical,14,2020-08-01,2020,14,Weekend
 2020-08-01,B DIVISION,R,2,External Factors,20,2020-08-01,2020,20,Weekend
 2020-08-01,B DIVISION,R,2,Crew Availability,26,2020-08-01,2020,26,Weekend
-2020-08-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,45,2020-08-01,2020,45,Weekday
-2020-08-01,B DIVISION,S 42nd,1,Crew Availability,1,2020-08-01,2020,1,Weekday
-2020-08-01,B DIVISION,S 42nd,1,External Factors,4,2020-08-01,2020,4,Weekday
-2020-08-01,B DIVISION,S 42nd,1,Planned ROW Work,4,2020-08-01,2020,4,Weekday
-2020-08-01,B DIVISION,S 42nd,1,Police & Medical,6,2020-08-01,2020,6,Weekday
-2020-08-01,B DIVISION,S 42nd,1,Operating Conditions,2,2020-08-01,2020,2,Weekday
-2020-08-01,B DIVISION,S 42nd,2,Crew Availability,2,2020-08-01,2020,2,Weekend
-2020-08-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,2,2020-08-01,2020,2,Weekend
-2020-08-01,B DIVISION,S 42nd,2,Police & Medical,11,2020-08-01,2020,11,Weekend
-2020-08-01,B DIVISION,S Fkln,1,Police & Medical,1,2020-08-01,2020,1,Weekday
-2020-08-01,B DIVISION,S Fkln,1,External Factors,44,2020-08-01,2020,44,Weekday
-2020-08-01,B DIVISION,S Fkln,2,External Factors,8,2020-08-01,2020,8,Weekend
-2020-08-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,3,2020-08-01,2020,3,Weekend
-2020-08-01,B DIVISION,S Rock,1,Planned ROW Work,12,2020-08-01,2020,12,Weekday
-2020-08-01,B DIVISION,S Rock,1,Operating Conditions,3,2020-08-01,2020,3,Weekday
-2020-08-01,B DIVISION,S Rock,1,Infrastructure & Equipment,16,2020-08-01,2020,16,Weekday
-2020-08-01,B DIVISION,S Rock,1,External Factors,116,2020-08-01,2020,116,Weekday
-2020-08-01,B DIVISION,S Rock,1,Police & Medical,8,2020-08-01,2020,8,Weekday
-2020-08-01,B DIVISION,S Rock,2,Crew Availability,10,2020-08-01,2020,10,Weekend
-2020-08-01,B DIVISION,S Rock,2,Planned ROW Work,1,2020-08-01,2020,1,Weekend
-2020-08-01,B DIVISION,S Rock,2,External Factors,45,2020-08-01,2020,45,Weekend
-2020-08-01,B DIVISION,S Rock,2,Police & Medical,8,2020-08-01,2020,8,Weekend
-2020-08-01,B DIVISION,S Rock,2,Operating Conditions,11,2020-08-01,2020,11,Weekend
-2020-08-01,B DIVISION,S Rock,2,Infrastructure & Equipment,1,2020-08-01,2020,1,Weekend
 2020-09-01,A DIVISION,1,1,Infrastructure & Equipment,197,2020-09-01,2020,197,Weekday
 2020-09-01,A DIVISION,1,1,Crew Availability,242,2020-09-01,2020,242,Weekday
 2020-09-01,A DIVISION,1,1,Planned ROW Work,116,2020-09-01,2020,116,Weekday
@@ -2041,20 +1918,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2020-09-01,B DIVISION,R,2,Police & Medical,84,2020-09-01,2020,84,Weekend
 2020-09-01,B DIVISION,R,2,Infrastructure & Equipment,47,2020-09-01,2020,47,Weekend
 2020-09-01,B DIVISION,R,2,Planned ROW Work,71,2020-09-01,2020,71,Weekend
-2020-09-01,B DIVISION,S 42nd,1,Operating Conditions,1,2020-09-01,2020,1,Weekday
-2020-09-01,B DIVISION,S 42nd,1,Police & Medical,11,2020-09-01,2020,11,Weekday
-2020-09-01,B DIVISION,S 42nd,1,Planned ROW Work,16,2020-09-01,2020,16,Weekday
-2020-09-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,50,2020-09-01,2020,50,Weekday
-2020-09-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,2,2020-09-01,2020,2,Weekday
-2020-09-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,15,2020-09-01,2020,15,Weekend
-2020-09-01,B DIVISION,S Rock,1,Planned ROW Work,1,2020-09-01,2020,1,Weekday
-2020-09-01,B DIVISION,S Rock,1,Infrastructure & Equipment,29,2020-09-01,2020,29,Weekday
-2020-09-01,B DIVISION,S Rock,1,Operating Conditions,3,2020-09-01,2020,3,Weekday
-2020-09-01,B DIVISION,S Rock,1,External Factors,44,2020-09-01,2020,44,Weekday
-2020-09-01,B DIVISION,S Rock,2,Infrastructure & Equipment,1,2020-09-01,2020,1,Weekend
-2020-09-01,B DIVISION,S Rock,2,Police & Medical,6,2020-09-01,2020,6,Weekend
-2020-09-01,B DIVISION,S Rock,2,External Factors,20,2020-09-01,2020,20,Weekend
-2020-09-01,B DIVISION,S Rock,2,Operating Conditions,1,2020-09-01,2020,1,Weekend
 2020-10-01,A DIVISION,1,1,Police & Medical,232,2020-10-01,2020,232,Weekday
 2020-10-01,A DIVISION,1,1,External Factors,19,2020-10-01,2020,19,Weekday
 2020-10-01,A DIVISION,1,1,Planned ROW Work,94,2020-10-01,2020,94,Weekday
@@ -2274,18 +2137,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2020-10-01,B DIVISION,R,2,Crew Availability,18,2020-10-01,2020,18,Weekend
 2020-10-01,B DIVISION,R,2,Planned ROW Work,128,2020-10-01,2020,128,Weekend
 2020-10-01,B DIVISION,R,2,Operating Conditions,59,2020-10-01,2020,59,Weekend
-2020-10-01,B DIVISION,S 42nd,1,Planned ROW Work,24,2020-10-01,2020,24,Weekday
-2020-10-01,B DIVISION,S 42nd,1,Police & Medical,2,2020-10-01,2020,2,Weekday
-2020-10-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,14,2020-10-01,2020,14,Weekend
-2020-10-01,B DIVISION,S Fkln,1,Planned ROW Work,5,2020-10-01,2020,5,Weekday
-2020-10-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,1,2020-10-01,2020,1,Weekday
-2020-10-01,B DIVISION,S Rock,1,Operating Conditions,4,2020-10-01,2020,4,Weekday
-2020-10-01,B DIVISION,S Rock,1,Planned ROW Work,3,2020-10-01,2020,3,Weekday
-2020-10-01,B DIVISION,S Rock,1,External Factors,36,2020-10-01,2020,36,Weekday
-2020-10-01,B DIVISION,S Rock,1,Police & Medical,2,2020-10-01,2020,2,Weekday
-2020-10-01,B DIVISION,S Rock,1,Infrastructure & Equipment,23,2020-10-01,2020,23,Weekday
-2020-10-01,B DIVISION,S Rock,2,External Factors,9,2020-10-01,2020,9,Weekend
-2020-10-01,B DIVISION,S Rock,2,Infrastructure & Equipment,5,2020-10-01,2020,5,Weekend
 2020-11-01,A DIVISION,1,1,Police & Medical,327,2020-11-01,2020,327,Weekday
 2020-11-01,A DIVISION,1,1,Infrastructure & Equipment,170,2020-11-01,2020,170,Weekday
 2020-11-01,A DIVISION,1,1,Planned ROW Work,69,2020-11-01,2020,69,Weekday
@@ -2507,25 +2358,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2020-11-01,B DIVISION,R,2,Operating Conditions,18,2020-11-01,2020,18,Weekend
 2020-11-01,B DIVISION,R,2,Infrastructure & Equipment,26,2020-11-01,2020,26,Weekend
 2020-11-01,B DIVISION,R,2,Planned ROW Work,33,2020-11-01,2020,33,Weekend
-2020-11-01,B DIVISION,S 42nd,1,External Factors,12,2020-11-01,2020,12,Weekday
-2020-11-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,16,2020-11-01,2020,16,Weekday
-2020-11-01,B DIVISION,S 42nd,1,Police & Medical,6,2020-11-01,2020,6,Weekday
-2020-11-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,3,2020-11-01,2020,3,Weekend
-2020-11-01,B DIVISION,S Fkln,1,Planned ROW Work,11,2020-11-01,2020,11,Weekday
-2020-11-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,7,2020-11-01,2020,7,Weekday
-2020-11-01,B DIVISION,S Fkln,1,Police & Medical,4,2020-11-01,2020,4,Weekday
-2020-11-01,B DIVISION,S Fkln,2,Crew Availability,3,2020-11-01,2020,3,Weekend
-2020-11-01,B DIVISION,S Fkln,2,Planned ROW Work,6,2020-11-01,2020,6,Weekend
-2020-11-01,B DIVISION,S Fkln,2,External Factors,3,2020-11-01,2020,3,Weekend
-2020-11-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,4,2020-11-01,2020,4,Weekend
-2020-11-01,B DIVISION,S Rock,1,Infrastructure & Equipment,41,2020-11-01,2020,41,Weekday
-2020-11-01,B DIVISION,S Rock,1,Operating Conditions,1,2020-11-01,2020,1,Weekday
-2020-11-01,B DIVISION,S Rock,1,Police & Medical,2,2020-11-01,2020,2,Weekday
-2020-11-01,B DIVISION,S Rock,1,External Factors,37,2020-11-01,2020,37,Weekday
-2020-11-01,B DIVISION,S Rock,1,Planned ROW Work,5,2020-11-01,2020,5,Weekday
-2020-11-01,B DIVISION,S Rock,2,External Factors,12,2020-11-01,2020,12,Weekend
-2020-11-01,B DIVISION,S Rock,2,Planned ROW Work,13,2020-11-01,2020,13,Weekend
-2020-11-01,B DIVISION,S Rock,2,Infrastructure & Equipment,5,2020-11-01,2020,5,Weekend
 2020-12-01,A DIVISION,1,1,Police & Medical,243,2020-12-01,2020,243,Weekday
 2020-12-01,A DIVISION,1,1,Infrastructure & Equipment,307,2020-12-01,2020,307,Weekday
 2020-12-01,A DIVISION,1,1,External Factors,46,2020-12-01,2020,46,Weekday
@@ -2753,20 +2585,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2020-12-01,B DIVISION,R,2,Operating Conditions,22,2020-12-01,2020,22,Weekend
 2020-12-01,B DIVISION,R,2,Police & Medical,17,2020-12-01,2020,17,Weekend
 2020-12-01,B DIVISION,R,2,Infrastructure & Equipment,46,2020-12-01,2020,46,Weekend
-2020-12-01,B DIVISION,S 42nd,1,Police & Medical,8,2020-12-01,2020,8,Weekday
-2020-12-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,87,2020-12-01,2020,87,Weekday
-2020-12-01,B DIVISION,S 42nd,1,Crew Availability,2,2020-12-01,2020,2,Weekday
-2020-12-01,B DIVISION,S 42nd,2,Police & Medical,3,2020-12-01,2020,3,Weekend
-2020-12-01,B DIVISION,S Fkln,1,External Factors,2,2020-12-01,2020,2,Weekday
-2020-12-01,B DIVISION,S Rock,1,Crew Availability,1,2020-12-01,2020,1,Weekday
-2020-12-01,B DIVISION,S Rock,1,Police & Medical,14,2020-12-01,2020,14,Weekday
-2020-12-01,B DIVISION,S Rock,1,External Factors,55,2020-12-01,2020,55,Weekday
-2020-12-01,B DIVISION,S Rock,1,Operating Conditions,2,2020-12-01,2020,2,Weekday
-2020-12-01,B DIVISION,S Rock,1,Planned ROW Work,10,2020-12-01,2020,10,Weekday
-2020-12-01,B DIVISION,S Rock,1,Infrastructure & Equipment,49,2020-12-01,2020,49,Weekday
-2020-12-01,B DIVISION,S Rock,2,Crew Availability,5,2020-12-01,2020,5,Weekend
-2020-12-01,B DIVISION,S Rock,2,External Factors,4,2020-12-01,2020,4,Weekend
-2020-12-01,B DIVISION,S Rock,2,Infrastructure & Equipment,15,2020-12-01,2020,15,Weekend
 2021-01-01,A DIVISION,1,1,Planned ROW Work,312,2021-01-01,2021,312,Weekday
 2021-01-01,A DIVISION,1,1,Infrastructure & Equipment,219,2021-01-01,2021,219,Weekday
 2021-01-01,A DIVISION,1,1,Crew Availability,177,2021-01-01,2021,177,Weekday
@@ -2987,18 +2805,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2021-01-01,B DIVISION,R,2,Infrastructure & Equipment,61,2021-01-01,2021,61,Weekend
 2021-01-01,B DIVISION,R,2,Crew Availability,19,2021-01-01,2021,19,Weekend
 2021-01-01,B DIVISION,R,2,Operating Conditions,6,2021-01-01,2021,6,Weekend
-2021-01-01,B DIVISION,S 42nd,2,Police & Medical,6,2021-01-01,2021,6,Weekend
-2021-01-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,5,2021-01-01,2021,5,Weekend
-2021-01-01,B DIVISION,S Fkln,1,Crew Availability,2,2021-01-01,2021,2,Weekday
-2021-01-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,74,2021-01-01,2021,74,Weekend
-2021-01-01,B DIVISION,S Rock,1,External Factors,37,2021-01-01,2021,37,Weekday
-2021-01-01,B DIVISION,S Rock,1,Planned ROW Work,1,2021-01-01,2021,1,Weekday
-2021-01-01,B DIVISION,S Rock,1,Police & Medical,3,2021-01-01,2021,3,Weekday
-2021-01-01,B DIVISION,S Rock,1,Infrastructure & Equipment,10,2021-01-01,2021,10,Weekday
-2021-01-01,B DIVISION,S Rock,1,Operating Conditions,2,2021-01-01,2021,2,Weekday
-2021-01-01,B DIVISION,S Rock,2,Infrastructure & Equipment,2,2021-01-01,2021,2,Weekend
-2021-01-01,B DIVISION,S Rock,2,External Factors,11,2021-01-01,2021,11,Weekend
-2021-01-01,B DIVISION,S Rock,2,Operating Conditions,1,2021-01-01,2021,1,Weekend
 2021-02-01,A DIVISION,1,1,Police & Medical,215,2021-02-01,2021,215,Weekday
 2021-02-01,A DIVISION,1,1,Planned ROW Work,70,2021-02-01,2021,70,Weekday
 2021-02-01,A DIVISION,1,1,Infrastructure & Equipment,136,2021-02-01,2021,136,Weekday
@@ -3224,26 +3030,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2021-02-01,B DIVISION,R,2,Planned ROW Work,9,2021-02-01,2021,9,Weekend
 2021-02-01,B DIVISION,R,2,Police & Medical,19,2021-02-01,2021,19,Weekend
 2021-02-01,B DIVISION,R,2,Infrastructure & Equipment,58,2021-02-01,2021,58,Weekend
-2021-02-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,3,2021-02-01,2021,3,Weekday
-2021-02-01,B DIVISION,S 42nd,1,Police & Medical,8,2021-02-01,2021,8,Weekday
-2021-02-01,B DIVISION,S 42nd,2,Operating Conditions,1,2021-02-01,2021,1,Weekend
-2021-02-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,25,2021-02-01,2021,25,Weekend
-2021-02-01,B DIVISION,S Fkln,1,Planned ROW Work,4,2021-02-01,2021,4,Weekday
-2021-02-01,B DIVISION,S Fkln,1,External Factors,2,2021-02-01,2021,2,Weekday
-2021-02-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,25,2021-02-01,2021,25,Weekday
-2021-02-01,B DIVISION,S Fkln,2,External Factors,1,2021-02-01,2021,1,Weekend
-2021-02-01,B DIVISION,S Fkln,2,Planned ROW Work,3,2021-02-01,2021,3,Weekend
-2021-02-01,B DIVISION,S Fkln,2,Police & Medical,1,2021-02-01,2021,1,Weekend
-2021-02-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,3,2021-02-01,2021,3,Weekend
-2021-02-01,B DIVISION,S Rock,1,Operating Conditions,2,2021-02-01,2021,2,Weekday
-2021-02-01,B DIVISION,S Rock,1,Infrastructure & Equipment,14,2021-02-01,2021,14,Weekday
-2021-02-01,B DIVISION,S Rock,1,External Factors,79,2021-02-01,2021,79,Weekday
-2021-02-01,B DIVISION,S Rock,1,Police & Medical,2,2021-02-01,2021,2,Weekday
-2021-02-01,B DIVISION,S Rock,2,Police & Medical,32,2021-02-01,2021,32,Weekend
-2021-02-01,B DIVISION,S Rock,2,Infrastructure & Equipment,7,2021-02-01,2021,7,Weekend
-2021-02-01,B DIVISION,S Rock,2,Crew Availability,15,2021-02-01,2021,15,Weekend
-2021-02-01,B DIVISION,S Rock,2,Operating Conditions,4,2021-02-01,2021,4,Weekend
-2021-02-01,B DIVISION,S Rock,2,External Factors,18,2021-02-01,2021,18,Weekend
 2021-03-01,A DIVISION,1,1,Planned ROW Work,213,2021-03-01,2021,213,Weekday
 2021-03-01,A DIVISION,1,1,External Factors,10,2021-03-01,2021,10,Weekday
 2021-03-01,A DIVISION,1,1,Crew Availability,474,2021-03-01,2021,474,Weekday
@@ -3454,13 +3240,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2021-03-01,B DIVISION,R,2,Infrastructure & Equipment,9,2021-03-01,2021,9,Weekend
 2021-03-01,B DIVISION,R,2,Planned ROW Work,3,2021-03-01,2021,3,Weekend
 2021-03-01,B DIVISION,R,2,Operating Conditions,1,2021-03-01,2021,1,Weekend
-2021-03-01,B DIVISION,S 42nd,1,Operating Conditions,1,2021-03-01,2021,1,Weekday
-2021-03-01,B DIVISION,S 42nd,1,Planned ROW Work,29,2021-03-01,2021,29,Weekday
-2021-03-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,3,2021-03-01,2021,3,Weekday
-2021-03-01,B DIVISION,S Rock,1,Police & Medical,6,2021-03-01,2021,6,Weekday
-2021-03-01,B DIVISION,S Rock,1,Operating Conditions,4,2021-03-01,2021,4,Weekday
-2021-03-01,B DIVISION,S Rock,1,Infrastructure & Equipment,23,2021-03-01,2021,23,Weekday
-2021-03-01,B DIVISION,S Rock,1,External Factors,52,2021-03-01,2021,52,Weekday
 2021-04-01,A DIVISION,1,1,Crew Availability,302,2021-04-01,2021,302,Weekday
 2021-04-01,A DIVISION,1,1,External Factors,120,2021-04-01,2021,120,Weekday
 2021-04-01,A DIVISION,1,1,Police & Medical,208,2021-04-01,2021,208,Weekday
@@ -3673,21 +3452,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2021-04-01,B DIVISION,R,2,Infrastructure & Equipment,22,2021-04-01,2021,22,Weekend
 2021-04-01,B DIVISION,R,2,Crew Availability,55,2021-04-01,2021,55,Weekend
 2021-04-01,B DIVISION,R,2,Police & Medical,28,2021-04-01,2021,28,Weekend
-2021-04-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,29,2021-04-01,2021,29,Weekday
-2021-04-01,B DIVISION,S 42nd,1,Crew Availability,6,2021-04-01,2021,6,Weekday
-2021-04-01,B DIVISION,S 42nd,1,Police & Medical,1,2021-04-01,2021,1,Weekday
-2021-04-01,B DIVISION,S 42nd,1,Planned ROW Work,3,2021-04-01,2021,3,Weekday
-2021-04-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,46,2021-04-01,2021,46,Weekend
-2021-04-01,B DIVISION,S Fkln,1,Police & Medical,4,2021-04-01,2021,4,Weekday
-2021-04-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,2,2021-04-01,2021,2,Weekday
-2021-04-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,6,2021-04-01,2021,6,Weekend
-2021-04-01,B DIVISION,S Rock,1,Police & Medical,10,2021-04-01,2021,10,Weekday
-2021-04-01,B DIVISION,S Rock,1,Crew Availability,4,2021-04-01,2021,4,Weekday
-2021-04-01,B DIVISION,S Rock,1,External Factors,46,2021-04-01,2021,46,Weekday
-2021-04-01,B DIVISION,S Rock,1,Infrastructure & Equipment,12,2021-04-01,2021,12,Weekday
-2021-04-01,B DIVISION,S Rock,2,Infrastructure & Equipment,2,2021-04-01,2021,2,Weekend
-2021-04-01,B DIVISION,S Rock,2,External Factors,13,2021-04-01,2021,13,Weekend
-2021-04-01,B DIVISION,S Rock,2,Crew Availability,4,2021-04-01,2021,4,Weekend
 2021-05-01,A DIVISION,1,1,Crew Availability,297,2021-05-01,2021,297,Weekday
 2021-05-01,A DIVISION,1,1,Operating Conditions,25,2021-05-01,2021,25,Weekday
 2021-05-01,A DIVISION,1,1,External Factors,10,2021-05-01,2021,10,Weekday
@@ -3917,23 +3681,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2021-05-01,B DIVISION,R,2,Planned ROW Work,30,2021-05-01,2021,30,Weekend
 2021-05-01,B DIVISION,R,2,Police & Medical,62,2021-05-01,2021,62,Weekend
 2021-05-01,B DIVISION,R,2,Infrastructure & Equipment,34,2021-05-01,2021,34,Weekend
-2021-05-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,21,2021-05-01,2021,21,Weekday
-2021-05-01,B DIVISION,S 42nd,1,Crew Availability,1,2021-05-01,2021,1,Weekday
-2021-05-01,B DIVISION,S 42nd,2,Police & Medical,21,2021-05-01,2021,21,Weekend
-2021-05-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,2,2021-05-01,2021,2,Weekend
-2021-05-01,B DIVISION,S Fkln,1,External Factors,7,2021-05-01,2021,7,Weekday
-2021-05-01,B DIVISION,S Fkln,1,Police & Medical,6,2021-05-01,2021,6,Weekday
-2021-05-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,3,2021-05-01,2021,3,Weekend
-2021-05-01,B DIVISION,S Rock,1,External Factors,26,2021-05-01,2021,26,Weekday
-2021-05-01,B DIVISION,S Rock,1,Police & Medical,7,2021-05-01,2021,7,Weekday
-2021-05-01,B DIVISION,S Rock,1,Operating Conditions,1,2021-05-01,2021,1,Weekday
-2021-05-01,B DIVISION,S Rock,1,Infrastructure & Equipment,8,2021-05-01,2021,8,Weekday
-2021-05-01,B DIVISION,S Rock,1,Crew Availability,15,2021-05-01,2021,15,Weekday
-2021-05-01,B DIVISION,S Rock,1,Planned ROW Work,3,2021-05-01,2021,3,Weekday
-2021-05-01,B DIVISION,S Rock,2,Operating Conditions,1,2021-05-01,2021,1,Weekend
-2021-05-01,B DIVISION,S Rock,2,Planned ROW Work,3,2021-05-01,2021,3,Weekend
-2021-05-01,B DIVISION,S Rock,2,External Factors,9,2021-05-01,2021,9,Weekend
-2021-05-01,B DIVISION,S Rock,2,Crew Availability,1,2021-05-01,2021,1,Weekend
 2021-06-01,A DIVISION,1,1,Crew Availability,593,2021-06-01,2021,593,Weekday
 2021-06-01,A DIVISION,1,1,Planned ROW Work,41,2021-06-01,2021,41,Weekday
 2021-06-01,A DIVISION,1,1,Police & Medical,95,2021-06-01,2021,95,Weekday
@@ -4147,28 +3894,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2021-06-01,B DIVISION,R,2,Crew Availability,118,2021-06-01,2021,118,Weekend
 2021-06-01,B DIVISION,R,2,Infrastructure & Equipment,113,2021-06-01,2021,113,Weekend
 2021-06-01,B DIVISION,R,2,Planned ROW Work,104,2021-06-01,2021,104,Weekend
-2021-06-01,B DIVISION,S 42nd,1,Police & Medical,15,2021-06-01,2021,15,Weekday
-2021-06-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,293,2021-06-01,2021,293,Weekday
-2021-06-01,B DIVISION,S 42nd,1,Operating Conditions,1,2021-06-01,2021,1,Weekday
-2021-06-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,2,2021-06-01,2021,2,Weekend
-2021-06-01,B DIVISION,S 42nd,2,Police & Medical,1,2021-06-01,2021,1,Weekend
-2021-06-01,B DIVISION,S 42nd,2,Operating Conditions,2,2021-06-01,2021,2,Weekend
-2021-06-01,B DIVISION,S Fkln,1,External Factors,4,2021-06-01,2021,4,Weekday
-2021-06-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,7,2021-06-01,2021,7,Weekday
-2021-06-01,B DIVISION,S Fkln,1,Police & Medical,9,2021-06-01,2021,9,Weekday
-2021-06-01,B DIVISION,S Fkln,1,Planned ROW Work,8,2021-06-01,2021,8,Weekday
-2021-06-01,B DIVISION,S Fkln,2,Crew Availability,2,2021-06-01,2021,2,Weekend
-2021-06-01,B DIVISION,S Fkln,2,Planned ROW Work,1,2021-06-01,2021,1,Weekend
-2021-06-01,B DIVISION,S Rock,1,Police & Medical,6,2021-06-01,2021,6,Weekday
-2021-06-01,B DIVISION,S Rock,1,Planned ROW Work,5,2021-06-01,2021,5,Weekday
-2021-06-01,B DIVISION,S Rock,1,External Factors,54,2021-06-01,2021,54,Weekday
-2021-06-01,B DIVISION,S Rock,1,Crew Availability,25,2021-06-01,2021,25,Weekday
-2021-06-01,B DIVISION,S Rock,1,Operating Conditions,2,2021-06-01,2021,2,Weekday
-2021-06-01,B DIVISION,S Rock,1,Infrastructure & Equipment,73,2021-06-01,2021,73,Weekday
-2021-06-01,B DIVISION,S Rock,2,Crew Availability,2,2021-06-01,2021,2,Weekend
-2021-06-01,B DIVISION,S Rock,2,Infrastructure & Equipment,9,2021-06-01,2021,9,Weekend
-2021-06-01,B DIVISION,S Rock,2,External Factors,15,2021-06-01,2021,15,Weekend
-2021-06-01,B DIVISION,S Rock,2,Operating Conditions,4,2021-06-01,2021,4,Weekend
 2021-07-01,A DIVISION,1,1,Planned ROW Work,99,2021-07-01,2021,99,Weekday
 2021-07-01,A DIVISION,1,1,Police & Medical,192,2021-07-01,2021,192,Weekday
 2021-07-01,A DIVISION,1,1,Operating Conditions,68,2021-07-01,2021,68,Weekday
@@ -4390,30 +4115,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2021-07-01,B DIVISION,R,2,Crew Availability,73,2021-07-01,2021,73,Weekend
 2021-07-01,B DIVISION,R,2,Police & Medical,13,2021-07-01,2021,13,Weekend
 2021-07-01,B DIVISION,R,2,Infrastructure & Equipment,62,2021-07-01,2021,62,Weekend
-2021-07-01,B DIVISION,S 42nd,1,Police & Medical,13,2021-07-01,2021,13,Weekday
-2021-07-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,65,2021-07-01,2021,65,Weekday
-2021-07-01,B DIVISION,S 42nd,2,Police & Medical,4,2021-07-01,2021,4,Weekend
-2021-07-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,22,2021-07-01,2021,22,Weekend
-2021-07-01,B DIVISION,S Fkln,1,Crew Availability,1,2021-07-01,2021,1,Weekday
-2021-07-01,B DIVISION,S Fkln,1,Planned ROW Work,5,2021-07-01,2021,5,Weekday
-2021-07-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,12,2021-07-01,2021,12,Weekday
-2021-07-01,B DIVISION,S Fkln,1,Police & Medical,10,2021-07-01,2021,10,Weekday
-2021-07-01,B DIVISION,S Fkln,2,Crew Availability,6,2021-07-01,2021,6,Weekend
-2021-07-01,B DIVISION,S Fkln,2,Planned ROW Work,2,2021-07-01,2021,2,Weekend
-2021-07-01,B DIVISION,S Fkln,2,Police & Medical,3,2021-07-01,2021,3,Weekend
-2021-07-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,13,2021-07-01,2021,13,Weekend
-2021-07-01,B DIVISION,S Rock,1,Infrastructure & Equipment,25,2021-07-01,2021,25,Weekday
-2021-07-01,B DIVISION,S Rock,1,Police & Medical,5,2021-07-01,2021,5,Weekday
-2021-07-01,B DIVISION,S Rock,1,External Factors,2,2021-07-01,2021,2,Weekday
-2021-07-01,B DIVISION,S Rock,1,Planned ROW Work,7,2021-07-01,2021,7,Weekday
-2021-07-01,B DIVISION,S Rock,1,Crew Availability,12,2021-07-01,2021,12,Weekday
-2021-07-01,B DIVISION,S Rock,1,Operating Conditions,6,2021-07-01,2021,6,Weekday
-2021-07-01,B DIVISION,S Rock,2,Infrastructure & Equipment,33,2021-07-01,2021,33,Weekend
-2021-07-01,B DIVISION,S Rock,2,Crew Availability,109,2021-07-01,2021,109,Weekend
-2021-07-01,B DIVISION,S Rock,2,Planned ROW Work,3,2021-07-01,2021,3,Weekend
-2021-07-01,B DIVISION,S Rock,2,External Factors,7,2021-07-01,2021,7,Weekend
-2021-07-01,B DIVISION,S Rock,2,Operating Conditions,5,2021-07-01,2021,5,Weekend
-2021-07-01,B DIVISION,S Rock,2,Police & Medical,1,2021-07-01,2021,1,Weekend
 2021-08-01,A DIVISION,1,1,Infrastructure & Equipment,125,2021-08-01,2021,125,Weekday
 2021-08-01,A DIVISION,1,1,Police & Medical,155,2021-08-01,2021,155,Weekday
 2021-08-01,A DIVISION,1,1,Operating Conditions,114,2021-08-01,2021,114,Weekday
@@ -4637,27 +4338,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2021-08-01,B DIVISION,R,2,Planned ROW Work,46,2021-08-01,2021,46,Weekend
 2021-08-01,B DIVISION,R,2,Operating Conditions,11,2021-08-01,2021,11,Weekend
 2021-08-01,B DIVISION,R,2,Infrastructure & Equipment,72,2021-08-01,2021,72,Weekend
-2021-08-01,B DIVISION,S 42nd,1,Police & Medical,3,2021-08-01,2021,3,Weekday
-2021-08-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,108,2021-08-01,2021,108,Weekday
-2021-08-01,B DIVISION,S 42nd,1,Planned ROW Work,3,2021-08-01,2021,3,Weekday
-2021-08-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,10,2021-08-01,2021,10,Weekend
-2021-08-01,B DIVISION,S 42nd,2,Police & Medical,2,2021-08-01,2021,2,Weekend
-2021-08-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,16,2021-08-01,2021,16,Weekday
-2021-08-01,B DIVISION,S Fkln,1,Crew Availability,2,2021-08-01,2021,2,Weekday
-2021-08-01,B DIVISION,S Fkln,1,External Factors,6,2021-08-01,2021,6,Weekday
-2021-08-01,B DIVISION,S Fkln,2,External Factors,3,2021-08-01,2021,3,Weekend
-2021-08-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,28,2021-08-01,2021,28,Weekend
-2021-08-01,B DIVISION,S Fkln,2,Police & Medical,20,2021-08-01,2021,20,Weekend
-2021-08-01,B DIVISION,S Rock,1,Police & Medical,6,2021-08-01,2021,6,Weekday
-2021-08-01,B DIVISION,S Rock,1,Planned ROW Work,15,2021-08-01,2021,15,Weekday
-2021-08-01,B DIVISION,S Rock,1,External Factors,7,2021-08-01,2021,7,Weekday
-2021-08-01,B DIVISION,S Rock,1,Crew Availability,7,2021-08-01,2021,7,Weekday
-2021-08-01,B DIVISION,S Rock,1,Operating Conditions,7,2021-08-01,2021,7,Weekday
-2021-08-01,B DIVISION,S Rock,1,Infrastructure & Equipment,27,2021-08-01,2021,27,Weekday
-2021-08-01,B DIVISION,S Rock,2,Crew Availability,37,2021-08-01,2021,37,Weekend
-2021-08-01,B DIVISION,S Rock,2,Operating Conditions,9,2021-08-01,2021,9,Weekend
-2021-08-01,B DIVISION,S Rock,2,Infrastructure & Equipment,9,2021-08-01,2021,9,Weekend
-2021-08-01,B DIVISION,S Rock,2,Police & Medical,3,2021-08-01,2021,3,Weekend
 2021-09-01,A DIVISION,1,1,Infrastructure & Equipment,248,2021-09-01,2021,248,Weekday
 2021-09-01,A DIVISION,1,1,Operating Conditions,148,2021-09-01,2021,148,Weekday
 2021-09-01,A DIVISION,1,1,Crew Availability,771,2021-09-01,2021,771,Weekday
@@ -4881,24 +4561,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2021-09-01,B DIVISION,R,2,Police & Medical,26,2021-09-01,2021,26,Weekend
 2021-09-01,B DIVISION,R,2,Planned ROW Work,30,2021-09-01,2021,30,Weekend
 2021-09-01,B DIVISION,R,2,Crew Availability,153,2021-09-01,2021,153,Weekend
-2021-09-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,2,2021-09-01,2021,2,Weekday
-2021-09-01,B DIVISION,S Fkln,1,External Factors,10,2021-09-01,2021,10,Weekday
-2021-09-01,B DIVISION,S Fkln,1,Crew Availability,1,2021-09-01,2021,1,Weekday
-2021-09-01,B DIVISION,S Fkln,1,Police & Medical,36,2021-09-01,2021,36,Weekday
-2021-09-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,18,2021-09-01,2021,18,Weekday
-2021-09-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,26,2021-09-01,2021,26,Weekend
-2021-09-01,B DIVISION,S Fkln,2,Police & Medical,19,2021-09-01,2021,19,Weekend
-2021-09-01,B DIVISION,S Rock,1,External Factors,46,2021-09-01,2021,46,Weekday
-2021-09-01,B DIVISION,S Rock,1,Operating Conditions,8,2021-09-01,2021,8,Weekday
-2021-09-01,B DIVISION,S Rock,1,Crew Availability,17,2021-09-01,2021,17,Weekday
-2021-09-01,B DIVISION,S Rock,1,Infrastructure & Equipment,11,2021-09-01,2021,11,Weekday
-2021-09-01,B DIVISION,S Rock,1,Police & Medical,6,2021-09-01,2021,6,Weekday
-2021-09-01,B DIVISION,S Rock,1,Planned ROW Work,13,2021-09-01,2021,13,Weekday
-2021-09-01,B DIVISION,S Rock,2,Crew Availability,5,2021-09-01,2021,5,Weekend
-2021-09-01,B DIVISION,S Rock,2,Infrastructure & Equipment,3,2021-09-01,2021,3,Weekend
-2021-09-01,B DIVISION,S Rock,2,Police & Medical,4,2021-09-01,2021,4,Weekend
-2021-09-01,B DIVISION,S Rock,2,External Factors,34,2021-09-01,2021,34,Weekend
-2021-09-01,B DIVISION,S Rock,2,Operating Conditions,2,2021-09-01,2021,2,Weekend
 2021-10-01,A DIVISION,1,1,Planned ROW Work,36,2021-10-01,2021,36,Weekday
 2021-10-01,A DIVISION,1,1,Infrastructure & Equipment,340,2021-10-01,2021,340,Weekday
 2021-10-01,A DIVISION,1,1,Police & Medical,235,2021-10-01,2021,235,Weekday
@@ -5125,24 +4787,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2021-10-01,B DIVISION,R,2,Planned ROW Work,46,2021-10-01,2021,46,Weekend
 2021-10-01,B DIVISION,R,2,Infrastructure & Equipment,62,2021-10-01,2021,62,Weekend
 2021-10-01,B DIVISION,R,2,Crew Availability,155,2021-10-01,2021,155,Weekend
-2021-10-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,3,2021-10-01,2021,3,Weekday
-2021-10-01,B DIVISION,S 42nd,1,Crew Availability,4,2021-10-01,2021,4,Weekday
-2021-10-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,8,2021-10-01,2021,8,Weekend
-2021-10-01,B DIVISION,S 42nd,2,Operating Conditions,1,2021-10-01,2021,1,Weekend
-2021-10-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,13,2021-10-01,2021,13,Weekday
-2021-10-01,B DIVISION,S Fkln,1,Police & Medical,2,2021-10-01,2021,2,Weekday
-2021-10-01,B DIVISION,S Fkln,2,Planned ROW Work,13,2021-10-01,2021,13,Weekend
-2021-10-01,B DIVISION,S Rock,1,Operating Conditions,11,2021-10-01,2021,11,Weekday
-2021-10-01,B DIVISION,S Rock,1,Infrastructure & Equipment,17,2021-10-01,2021,17,Weekday
-2021-10-01,B DIVISION,S Rock,1,Planned ROW Work,6,2021-10-01,2021,6,Weekday
-2021-10-01,B DIVISION,S Rock,1,Police & Medical,9,2021-10-01,2021,9,Weekday
-2021-10-01,B DIVISION,S Rock,1,Crew Availability,4,2021-10-01,2021,4,Weekday
-2021-10-01,B DIVISION,S Rock,1,External Factors,58,2021-10-01,2021,58,Weekday
-2021-10-01,B DIVISION,S Rock,2,Police & Medical,1,2021-10-01,2021,1,Weekend
-2021-10-01,B DIVISION,S Rock,2,Crew Availability,9,2021-10-01,2021,9,Weekend
-2021-10-01,B DIVISION,S Rock,2,External Factors,13,2021-10-01,2021,13,Weekend
-2021-10-01,B DIVISION,S Rock,2,Operating Conditions,1,2021-10-01,2021,1,Weekend
-2021-10-01,B DIVISION,S Rock,2,Planned ROW Work,1,2021-10-01,2021,1,Weekend
 2021-11-01,A DIVISION,1,1,Planned ROW Work,60,2021-11-01,2021,60,Weekday
 2021-11-01,A DIVISION,1,1,Crew Availability,232,2021-11-01,2021,232,Weekday
 2021-11-01,A DIVISION,1,1,External Factors,40,2021-11-01,2021,40,Weekday
@@ -5365,24 +5009,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2021-11-01,B DIVISION,R,2,Operating Conditions,23,2021-11-01,2021,23,Weekend
 2021-11-01,B DIVISION,R,2,Infrastructure & Equipment,41,2021-11-01,2021,41,Weekend
 2021-11-01,B DIVISION,R,2,Police & Medical,87,2021-11-01,2021,87,Weekend
-2021-11-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,4,2021-11-01,2021,4,Weekday
-2021-11-01,B DIVISION,S 42nd,1,Police & Medical,17,2021-11-01,2021,17,Weekday
-2021-11-01,B DIVISION,S 42nd,2,Police & Medical,94,2021-11-01,2021,94,Weekend
-2021-11-01,B DIVISION,S 42nd,2,Operating Conditions,5,2021-11-01,2021,5,Weekend
-2021-11-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,5,2021-11-01,2021,5,Weekend
-2021-11-01,B DIVISION,S Fkln,1,Planned ROW Work,2,2021-11-01,2021,2,Weekday
-2021-11-01,B DIVISION,S Fkln,1,Crew Availability,26,2021-11-01,2021,26,Weekday
-2021-11-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,8,2021-11-01,2021,8,Weekend
-2021-11-01,B DIVISION,S Rock,1,Crew Availability,3,2021-11-01,2021,3,Weekday
-2021-11-01,B DIVISION,S Rock,1,Police & Medical,24,2021-11-01,2021,24,Weekday
-2021-11-01,B DIVISION,S Rock,1,Infrastructure & Equipment,12,2021-11-01,2021,12,Weekday
-2021-11-01,B DIVISION,S Rock,1,Planned ROW Work,6,2021-11-01,2021,6,Weekday
-2021-11-01,B DIVISION,S Rock,1,External Factors,101,2021-11-01,2021,101,Weekday
-2021-11-01,B DIVISION,S Rock,1,Operating Conditions,2,2021-11-01,2021,2,Weekday
-2021-11-01,B DIVISION,S Rock,2,External Factors,27,2021-11-01,2021,27,Weekend
-2021-11-01,B DIVISION,S Rock,2,Police & Medical,4,2021-11-01,2021,4,Weekend
-2021-11-01,B DIVISION,S Rock,2,Crew Availability,1,2021-11-01,2021,1,Weekend
-2021-11-01,B DIVISION,S Rock,2,Infrastructure & Equipment,6,2021-11-01,2021,6,Weekend
 2021-12-01,A DIVISION,1,1,External Factors,42,2021-12-01,2021,42,Weekday
 2021-12-01,A DIVISION,1,1,Police & Medical,430,2021-12-01,2021,430,Weekday
 2021-12-01,A DIVISION,1,1,Operating Conditions,209,2021-12-01,2021,209,Weekday
@@ -5608,27 +5234,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2021-12-01,B DIVISION,R,2,Planned ROW Work,112,2021-12-01,2021,112,Weekend
 2021-12-01,B DIVISION,R,2,Operating Conditions,41,2021-12-01,2021,41,Weekend
 2021-12-01,B DIVISION,R,2,Crew Availability,218,2021-12-01,2021,218,Weekend
-2021-12-01,B DIVISION,S 42nd,1,Crew Availability,4,2021-12-01,2021,4,Weekday
-2021-12-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,72,2021-12-01,2021,72,Weekday
-2021-12-01,B DIVISION,S 42nd,1,Police & Medical,33,2021-12-01,2021,33,Weekday
-2021-12-01,B DIVISION,S 42nd,2,Crew Availability,13,2021-12-01,2021,13,Weekend
-2021-12-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,22,2021-12-01,2021,22,Weekend
-2021-12-01,B DIVISION,S Fkln,1,Operating Conditions,1,2021-12-01,2021,1,Weekday
-2021-12-01,B DIVISION,S Fkln,1,Crew Availability,10,2021-12-01,2021,10,Weekday
-2021-12-01,B DIVISION,S Fkln,1,External Factors,12,2021-12-01,2021,12,Weekday
-2021-12-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,71,2021-12-01,2021,71,Weekday
-2021-12-01,B DIVISION,S Fkln,1,Police & Medical,4,2021-12-01,2021,4,Weekday
-2021-12-01,B DIVISION,S Rock,1,Planned ROW Work,9,2021-12-01,2021,9,Weekday
-2021-12-01,B DIVISION,S Rock,1,Infrastructure & Equipment,15,2021-12-01,2021,15,Weekday
-2021-12-01,B DIVISION,S Rock,1,Crew Availability,38,2021-12-01,2021,38,Weekday
-2021-12-01,B DIVISION,S Rock,1,Operating Conditions,13,2021-12-01,2021,13,Weekday
-2021-12-01,B DIVISION,S Rock,1,Police & Medical,23,2021-12-01,2021,23,Weekday
-2021-12-01,B DIVISION,S Rock,1,External Factors,68,2021-12-01,2021,68,Weekday
-2021-12-01,B DIVISION,S Rock,2,Crew Availability,24,2021-12-01,2021,24,Weekend
-2021-12-01,B DIVISION,S Rock,2,External Factors,12,2021-12-01,2021,12,Weekend
-2021-12-01,B DIVISION,S Rock,2,Police & Medical,4,2021-12-01,2021,4,Weekend
-2021-12-01,B DIVISION,S Rock,2,Infrastructure & Equipment,3,2021-12-01,2021,3,Weekend
-2021-12-01,B DIVISION,S Rock,2,Operating Conditions,4,2021-12-01,2021,4,Weekend
 2022-01-01,A DIVISION,1,1,External Factors,14,2022-01-01,2022,14,Weekday
 2022-01-01,A DIVISION,1,1,Police & Medical,401,2022-01-01,2022,401,Weekday
 2022-01-01,A DIVISION,1,1,Infrastructure & Equipment,274,2022-01-01,2022,274,Weekday
@@ -5861,30 +5466,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2022-01-01,B DIVISION,R,2,Police & Medical,83,2022-01-01,2022,83,Weekend
 2022-01-01,B DIVISION,R,2,External Factors,86,2022-01-01,2022,86,Weekend
 2022-01-01,B DIVISION,R,2,Operating Conditions,11,2022-01-01,2022,11,Weekend
-2022-01-01,B DIVISION,S 42nd,1,Police & Medical,13,2022-01-01,2022,13,Weekday
-2022-01-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,4,2022-01-01,2022,4,Weekday
-2022-01-01,B DIVISION,S 42nd,1,Crew Availability,103,2022-01-01,2022,103,Weekday
-2022-01-01,B DIVISION,S 42nd,2,Police & Medical,2,2022-01-01,2022,2,Weekend
-2022-01-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,2,2022-01-01,2022,2,Weekday
-2022-01-01,B DIVISION,S Fkln,1,Police & Medical,7,2022-01-01,2022,7,Weekday
-2022-01-01,B DIVISION,S Fkln,1,External Factors,3,2022-01-01,2022,3,Weekday
-2022-01-01,B DIVISION,S Fkln,1,Crew Availability,82,2022-01-01,2022,82,Weekday
-2022-01-01,B DIVISION,S Fkln,1,Planned ROW Work,2,2022-01-01,2022,2,Weekday
-2022-01-01,B DIVISION,S Fkln,2,Police & Medical,20,2022-01-01,2022,20,Weekend
-2022-01-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,23,2022-01-01,2022,23,Weekend
-2022-01-01,B DIVISION,S Fkln,2,External Factors,118,2022-01-01,2022,118,Weekend
-2022-01-01,B DIVISION,S Rock,1,Police & Medical,8,2022-01-01,2022,8,Weekday
-2022-01-01,B DIVISION,S Rock,1,Infrastructure & Equipment,38,2022-01-01,2022,38,Weekday
-2022-01-01,B DIVISION,S Rock,1,Crew Availability,79,2022-01-01,2022,79,Weekday
-2022-01-01,B DIVISION,S Rock,1,External Factors,98,2022-01-01,2022,98,Weekday
-2022-01-01,B DIVISION,S Rock,1,Planned ROW Work,7,2022-01-01,2022,7,Weekday
-2022-01-01,B DIVISION,S Rock,1,Operating Conditions,16,2022-01-01,2022,16,Weekday
-2022-01-01,B DIVISION,S Rock,2,Planned ROW Work,2,2022-01-01,2022,2,Weekend
-2022-01-01,B DIVISION,S Rock,2,Police & Medical,5,2022-01-01,2022,5,Weekend
-2022-01-01,B DIVISION,S Rock,2,External Factors,31,2022-01-01,2022,31,Weekend
-2022-01-01,B DIVISION,S Rock,2,Operating Conditions,5,2022-01-01,2022,5,Weekend
-2022-01-01,B DIVISION,S Rock,2,Crew Availability,27,2022-01-01,2022,27,Weekend
-2022-01-01,B DIVISION,S Rock,2,Infrastructure & Equipment,59,2022-01-01,2022,59,Weekend
 2022-02-01,A DIVISION,1,1,Infrastructure & Equipment,282,2022-02-01,2022,282,Weekday
 2022-02-01,A DIVISION,1,1,Operating Conditions,319,2022-02-01,2022,319,Weekday
 2022-02-01,A DIVISION,1,1,Police & Medical,555,2022-02-01,2022,555,Weekday
@@ -6116,25 +5697,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2022-02-01,B DIVISION,R,2,Police & Medical,56,2022-02-01,2022,56,Weekend
 2022-02-01,B DIVISION,R,2,Planned ROW Work,209,2022-02-01,2022,209,Weekend
 2022-02-01,B DIVISION,R,2,Infrastructure & Equipment,56,2022-02-01,2022,56,Weekend
-2022-02-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,9,2022-02-01,2022,9,Weekday
-2022-02-01,B DIVISION,S 42nd,1,Crew Availability,2,2022-02-01,2022,2,Weekday
-2022-02-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,4,2022-02-01,2022,4,Weekend
-2022-02-01,B DIVISION,S 42nd,2,Police & Medical,2,2022-02-01,2022,2,Weekend
-2022-02-01,B DIVISION,S Fkln,1,Police & Medical,41,2022-02-01,2022,41,Weekday
-2022-02-01,B DIVISION,S Fkln,1,Planned ROW Work,2,2022-02-01,2022,2,Weekday
-2022-02-01,B DIVISION,S Fkln,1,Crew Availability,23,2022-02-01,2022,23,Weekday
-2022-02-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,2,2022-02-01,2022,2,Weekend
-2022-02-01,B DIVISION,S Rock,1,Planned ROW Work,4,2022-02-01,2022,4,Weekday
-2022-02-01,B DIVISION,S Rock,1,External Factors,69,2022-02-01,2022,69,Weekday
-2022-02-01,B DIVISION,S Rock,1,Police & Medical,13,2022-02-01,2022,13,Weekday
-2022-02-01,B DIVISION,S Rock,1,Crew Availability,2,2022-02-01,2022,2,Weekday
-2022-02-01,B DIVISION,S Rock,1,Operating Conditions,16,2022-02-01,2022,16,Weekday
-2022-02-01,B DIVISION,S Rock,1,Infrastructure & Equipment,17,2022-02-01,2022,17,Weekday
-2022-02-01,B DIVISION,S Rock,2,Infrastructure & Equipment,4,2022-02-01,2022,4,Weekend
-2022-02-01,B DIVISION,S Rock,2,Police & Medical,1,2022-02-01,2022,1,Weekend
-2022-02-01,B DIVISION,S Rock,2,Crew Availability,3,2022-02-01,2022,3,Weekend
-2022-02-01,B DIVISION,S Rock,2,External Factors,14,2022-02-01,2022,14,Weekend
-2022-02-01,B DIVISION,S Rock,2,Planned ROW Work,4,2022-02-01,2022,4,Weekend
 2022-03-01,A DIVISION,1,1,Operating Conditions,315,2022-03-01,2022,315,Weekday
 2022-03-01,A DIVISION,1,1,Planned ROW Work,254,2022-03-01,2022,254,Weekday
 2022-03-01,A DIVISION,1,1,Police & Medical,499,2022-03-01,2022,499,Weekday
@@ -6362,25 +5924,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2022-03-01,B DIVISION,R,2,Planned ROW Work,64,2022-03-01,2022,64,Weekend
 2022-03-01,B DIVISION,R,2,Crew Availability,127,2022-03-01,2022,127,Weekend
 2022-03-01,B DIVISION,R,2,Police & Medical,49,2022-03-01,2022,49,Weekend
-2022-03-01,B DIVISION,S 42nd,1,Police & Medical,17,2022-03-01,2022,17,Weekday
-2022-03-01,B DIVISION,S 42nd,1,Planned ROW Work,6,2022-03-01,2022,6,Weekday
-2022-03-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,51,2022-03-01,2022,51,Weekday
-2022-03-01,B DIVISION,S 42nd,2,Police & Medical,10,2022-03-01,2022,10,Weekend
-2022-03-01,B DIVISION,S Fkln,1,Crew Availability,4,2022-03-01,2022,4,Weekday
-2022-03-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,10,2022-03-01,2022,10,Weekday
-2022-03-01,B DIVISION,S Fkln,1,Police & Medical,2,2022-03-01,2022,2,Weekday
-2022-03-01,B DIVISION,S Fkln,2,Planned ROW Work,4,2022-03-01,2022,4,Weekend
-2022-03-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,6,2022-03-01,2022,6,Weekend
-2022-03-01,B DIVISION,S Rock,1,Operating Conditions,13,2022-03-01,2022,13,Weekday
-2022-03-01,B DIVISION,S Rock,1,External Factors,46,2022-03-01,2022,46,Weekday
-2022-03-01,B DIVISION,S Rock,1,Police & Medical,22,2022-03-01,2022,22,Weekday
-2022-03-01,B DIVISION,S Rock,1,Planned ROW Work,5,2022-03-01,2022,5,Weekday
-2022-03-01,B DIVISION,S Rock,1,Crew Availability,21,2022-03-01,2022,21,Weekday
-2022-03-01,B DIVISION,S Rock,1,Infrastructure & Equipment,30,2022-03-01,2022,30,Weekday
-2022-03-01,B DIVISION,S Rock,2,Operating Conditions,2,2022-03-01,2022,2,Weekend
-2022-03-01,B DIVISION,S Rock,2,Crew Availability,2,2022-03-01,2022,2,Weekend
-2022-03-01,B DIVISION,S Rock,2,External Factors,6,2022-03-01,2022,6,Weekend
-2022-03-01,B DIVISION,S Rock,2,Infrastructure & Equipment,1,2022-03-01,2022,1,Weekend
 2022-04-01,A DIVISION,1,1,Crew Availability,280,2022-04-01,2022,280,Weekday
 2022-04-01,A DIVISION,1,1,Infrastructure & Equipment,429,2022-04-01,2022,429,Weekday
 2022-04-01,A DIVISION,1,1,Police & Medical,490,2022-04-01,2022,490,Weekday
@@ -6602,20 +6145,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2022-04-01,B DIVISION,R,2,Crew Availability,120,2022-04-01,2022,120,Weekend
 2022-04-01,B DIVISION,R,2,Police & Medical,84,2022-04-01,2022,84,Weekend
 2022-04-01,B DIVISION,R,2,Planned ROW Work,377,2022-04-01,2022,377,Weekend
-2022-04-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,5,2022-04-01,2022,5,Weekday
-2022-04-01,B DIVISION,S 42nd,1,Police & Medical,51,2022-04-01,2022,51,Weekday
-2022-04-01,B DIVISION,S 42nd,2,Police & Medical,2,2022-04-01,2022,2,Weekend
-2022-04-01,B DIVISION,S Fkln,1,Crew Availability,21,2022-04-01,2022,21,Weekday
-2022-04-01,B DIVISION,S Fkln,2,Crew Availability,34,2022-04-01,2022,34,Weekend
-2022-04-01,B DIVISION,S Fkln,2,Police & Medical,8,2022-04-01,2022,8,Weekend
-2022-04-01,B DIVISION,S Rock,1,Crew Availability,2,2022-04-01,2022,2,Weekday
-2022-04-01,B DIVISION,S Rock,1,External Factors,55,2022-04-01,2022,55,Weekday
-2022-04-01,B DIVISION,S Rock,1,Planned ROW Work,1,2022-04-01,2022,1,Weekday
-2022-04-01,B DIVISION,S Rock,1,Police & Medical,14,2022-04-01,2022,14,Weekday
-2022-04-01,B DIVISION,S Rock,1,Infrastructure & Equipment,20,2022-04-01,2022,20,Weekday
-2022-04-01,B DIVISION,S Rock,1,Operating Conditions,2,2022-04-01,2022,2,Weekday
-2022-04-01,B DIVISION,S Rock,2,Police & Medical,2,2022-04-01,2022,2,Weekend
-2022-04-01,B DIVISION,S Rock,2,External Factors,12,2022-04-01,2022,12,Weekend
 2022-05-01,A DIVISION,1,1,Police & Medical,357,2022-05-01,2022,357,Weekday
 2022-05-01,A DIVISION,1,1,Operating Conditions,352,2022-05-01,2022,352,Weekday
 2022-05-01,A DIVISION,1,1,Planned ROW Work,129,2022-05-01,2022,129,Weekday
@@ -6836,25 +6365,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2022-05-01,B DIVISION,R,2,Crew Availability,114,2022-05-01,2022,114,Weekend
 2022-05-01,B DIVISION,R,2,Police & Medical,59,2022-05-01,2022,59,Weekend
 2022-05-01,B DIVISION,R,2,Infrastructure & Equipment,125,2022-05-01,2022,125,Weekend
-2022-05-01,B DIVISION,S 42nd,1,Crew Availability,1,2022-05-01,2022,1,Weekday
-2022-05-01,B DIVISION,S 42nd,1,Operating Conditions,1,2022-05-01,2022,1,Weekday
-2022-05-01,B DIVISION,S 42nd,1,Police & Medical,8,2022-05-01,2022,8,Weekday
-2022-05-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,15,2022-05-01,2022,15,Weekend
-2022-05-01,B DIVISION,S 42nd,2,Police & Medical,32,2022-05-01,2022,32,Weekend
-2022-05-01,B DIVISION,S Fkln,1,Crew Availability,3,2022-05-01,2022,3,Weekday
-2022-05-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,6,2022-05-01,2022,6,Weekday
-2022-05-01,B DIVISION,S Fkln,1,Planned ROW Work,7,2022-05-01,2022,7,Weekday
-2022-05-01,B DIVISION,S Fkln,1,Police & Medical,28,2022-05-01,2022,28,Weekday
-2022-05-01,B DIVISION,S Rock,1,Crew Availability,13,2022-05-01,2022,13,Weekday
-2022-05-01,B DIVISION,S Rock,1,External Factors,82,2022-05-01,2022,82,Weekday
-2022-05-01,B DIVISION,S Rock,1,Infrastructure & Equipment,12,2022-05-01,2022,12,Weekday
-2022-05-01,B DIVISION,S Rock,1,Operating Conditions,2,2022-05-01,2022,2,Weekday
-2022-05-01,B DIVISION,S Rock,1,Police & Medical,8,2022-05-01,2022,8,Weekday
-2022-05-01,B DIVISION,S Rock,2,Crew Availability,9,2022-05-01,2022,9,Weekend
-2022-05-01,B DIVISION,S Rock,2,Operating Conditions,4,2022-05-01,2022,4,Weekend
-2022-05-01,B DIVISION,S Rock,2,External Factors,27,2022-05-01,2022,27,Weekend
-2022-05-01,B DIVISION,S Rock,2,Infrastructure & Equipment,1,2022-05-01,2022,1,Weekend
-2022-05-01,B DIVISION,S Rock,2,Police & Medical,3,2022-05-01,2022,3,Weekend
 2022-06-01,A DIVISION,1,1,Infrastructure & Equipment,295,2022-06-01,2022,295,Weekday
 2022-06-01,A DIVISION,1,1,External Factors,53,2022-06-01,2022,53,Weekday
 2022-06-01,A DIVISION,1,1,Operating Conditions,350,2022-06-01,2022,350,Weekday
@@ -7071,26 +6581,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2022-06-01,B DIVISION,R,2,Crew Availability,184,2022-06-01,2022,184,Weekend
 2022-06-01,B DIVISION,R,2,Operating Conditions,35,2022-06-01,2022,35,Weekend
 2022-06-01,B DIVISION,R,2,Police & Medical,17,2022-06-01,2022,17,Weekend
-2022-06-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,35,2022-06-01,2022,35,Weekday
-2022-06-01,B DIVISION,S 42nd,1,Police & Medical,16,2022-06-01,2022,16,Weekday
-2022-06-01,B DIVISION,S 42nd,1,Crew Availability,14,2022-06-01,2022,14,Weekday
-2022-06-01,B DIVISION,S 42nd,2,Police & Medical,14,2022-06-01,2022,14,Weekend
-2022-06-01,B DIVISION,S Fkln,1,Crew Availability,2,2022-06-01,2022,2,Weekday
-2022-06-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,7,2022-06-01,2022,7,Weekday
-2022-06-01,B DIVISION,S Fkln,1,Police & Medical,2,2022-06-01,2022,2,Weekday
-2022-06-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,1,2022-06-01,2022,1,Weekend
-2022-06-01,B DIVISION,S Rock,1,Operating Conditions,1,2022-06-01,2022,1,Weekday
-2022-06-01,B DIVISION,S Rock,1,Crew Availability,14,2022-06-01,2022,14,Weekday
-2022-06-01,B DIVISION,S Rock,1,External Factors,69,2022-06-01,2022,69,Weekday
-2022-06-01,B DIVISION,S Rock,1,Police & Medical,18,2022-06-01,2022,18,Weekday
-2022-06-01,B DIVISION,S Rock,1,Infrastructure & Equipment,39,2022-06-01,2022,39,Weekday
-2022-06-01,B DIVISION,S Rock,1,Planned ROW Work,15,2022-06-01,2022,15,Weekday
-2022-06-01,B DIVISION,S Rock,2,External Factors,40,2022-06-01,2022,40,Weekend
-2022-06-01,B DIVISION,S Rock,2,Operating Conditions,16,2022-06-01,2022,16,Weekend
-2022-06-01,B DIVISION,S Rock,2,Crew Availability,24,2022-06-01,2022,24,Weekend
-2022-06-01,B DIVISION,S Rock,2,Police & Medical,10,2022-06-01,2022,10,Weekend
-2022-06-01,B DIVISION,S Rock,2,Infrastructure & Equipment,6,2022-06-01,2022,6,Weekend
-2022-06-01,B DIVISION,S Rock,2,Planned ROW Work,1,2022-06-01,2022,1,Weekend
 2022-07-01,A DIVISION,1,1,Police & Medical,294,2022-07-01,2022,294,Weekday
 2022-07-01,A DIVISION,1,1,Operating Conditions,338,2022-07-01,2022,338,Weekday
 2022-07-01,A DIVISION,1,1,Planned ROW Work,288,2022-07-01,2022,288,Weekday
@@ -7314,29 +6804,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2022-07-01,B DIVISION,R,2,Operating Conditions,47,2022-07-01,2022,47,Weekend
 2022-07-01,B DIVISION,R,2,Planned ROW Work,138,2022-07-01,2022,138,Weekend
 2022-07-01,B DIVISION,R,2,Infrastructure & Equipment,31,2022-07-01,2022,31,Weekend
-2022-07-01,B DIVISION,S 42nd,1,Operating Conditions,11,2022-07-01,2022,11,Weekday
-2022-07-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,43,2022-07-01,2022,43,Weekday
-2022-07-01,B DIVISION,S 42nd,1,Police & Medical,17,2022-07-01,2022,17,Weekday
-2022-07-01,B DIVISION,S 42nd,1,Crew Availability,2,2022-07-01,2022,2,Weekday
-2022-07-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,27,2022-07-01,2022,27,Weekend
-2022-07-01,B DIVISION,S 42nd,2,Police & Medical,6,2022-07-01,2022,6,Weekend
-2022-07-01,B DIVISION,S Fkln,1,Crew Availability,2,2022-07-01,2022,2,Weekday
-2022-07-01,B DIVISION,S Fkln,1,External Factors,4,2022-07-01,2022,4,Weekday
-2022-07-01,B DIVISION,S Fkln,1,Police & Medical,2,2022-07-01,2022,2,Weekday
-2022-07-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,46,2022-07-01,2022,46,Weekday
-2022-07-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,25,2022-07-01,2022,25,Weekend
-2022-07-01,B DIVISION,S Rock,1,Crew Availability,5,2022-07-01,2022,5,Weekday
-2022-07-01,B DIVISION,S Rock,1,Planned ROW Work,2,2022-07-01,2022,2,Weekday
-2022-07-01,B DIVISION,S Rock,1,Police & Medical,19,2022-07-01,2022,19,Weekday
-2022-07-01,B DIVISION,S Rock,1,External Factors,37,2022-07-01,2022,37,Weekday
-2022-07-01,B DIVISION,S Rock,1,Operating Conditions,14,2022-07-01,2022,14,Weekday
-2022-07-01,B DIVISION,S Rock,1,Infrastructure & Equipment,48,2022-07-01,2022,48,Weekday
-2022-07-01,B DIVISION,S Rock,2,Police & Medical,3,2022-07-01,2022,3,Weekend
-2022-07-01,B DIVISION,S Rock,2,Operating Conditions,17,2022-07-01,2022,17,Weekend
-2022-07-01,B DIVISION,S Rock,2,Planned ROW Work,8,2022-07-01,2022,8,Weekend
-2022-07-01,B DIVISION,S Rock,2,Crew Availability,35,2022-07-01,2022,35,Weekend
-2022-07-01,B DIVISION,S Rock,2,Infrastructure & Equipment,15,2022-07-01,2022,15,Weekend
-2022-07-01,B DIVISION,S Rock,2,External Factors,45,2022-07-01,2022,45,Weekend
 2022-08-01,A DIVISION,1,1,Crew Availability,144,2022-08-01,2022,144,Weekday
 2022-08-01,A DIVISION,1,1,Infrastructure & Equipment,478,2022-08-01,2022,478,Weekday
 2022-08-01,A DIVISION,1,1,Police & Medical,368,2022-08-01,2022,368,Weekday
@@ -7554,26 +7021,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2022-08-01,B DIVISION,R,2,Crew Availability,126,2022-08-01,2022,126,Weekend
 2022-08-01,B DIVISION,R,2,Operating Conditions,16,2022-08-01,2022,16,Weekend
 2022-08-01,B DIVISION,R,2,Infrastructure & Equipment,79,2022-08-01,2022,79,Weekend
-2022-08-01,B DIVISION,S 42nd,1,Planned ROW Work,16,2022-08-01,2022,16,Weekday
-2022-08-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,227,2022-08-01,2022,227,Weekday
-2022-08-01,B DIVISION,S 42nd,1,Police & Medical,10,2022-08-01,2022,10,Weekday
-2022-08-01,B DIVISION,S 42nd,2,Police & Medical,5,2022-08-01,2022,5,Weekend
-2022-08-01,B DIVISION,S Fkln,1,Police & Medical,5,2022-08-01,2022,5,Weekday
-2022-08-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,2,2022-08-01,2022,2,Weekday
-2022-08-01,B DIVISION,S Fkln,1,Crew Availability,18,2022-08-01,2022,18,Weekday
-2022-08-01,B DIVISION,S Fkln,2,Crew Availability,6,2022-08-01,2022,6,Weekend
-2022-08-01,B DIVISION,S Rock,1,Police & Medical,4,2022-08-01,2022,4,Weekday
-2022-08-01,B DIVISION,S Rock,1,Infrastructure & Equipment,40,2022-08-01,2022,40,Weekday
-2022-08-01,B DIVISION,S Rock,1,Planned ROW Work,12,2022-08-01,2022,12,Weekday
-2022-08-01,B DIVISION,S Rock,1,Operating Conditions,5,2022-08-01,2022,5,Weekday
-2022-08-01,B DIVISION,S Rock,1,Crew Availability,11,2022-08-01,2022,11,Weekday
-2022-08-01,B DIVISION,S Rock,1,External Factors,75,2022-08-01,2022,75,Weekday
-2022-08-01,B DIVISION,S Rock,2,Planned ROW Work,2,2022-08-01,2022,2,Weekend
-2022-08-01,B DIVISION,S Rock,2,Infrastructure & Equipment,12,2022-08-01,2022,12,Weekend
-2022-08-01,B DIVISION,S Rock,2,Police & Medical,14,2022-08-01,2022,14,Weekend
-2022-08-01,B DIVISION,S Rock,2,Operating Conditions,12,2022-08-01,2022,12,Weekend
-2022-08-01,B DIVISION,S Rock,2,Crew Availability,48,2022-08-01,2022,48,Weekend
-2022-08-01,B DIVISION,S Rock,2,External Factors,31,2022-08-01,2022,31,Weekend
 2022-09-01,A DIVISION,1,1,Crew Availability,146,2022-09-01,2022,146,Weekday
 2022-09-01,A DIVISION,1,1,Infrastructure & Equipment,497,2022-09-01,2022,497,Weekday
 2022-09-01,A DIVISION,1,1,Police & Medical,285,2022-09-01,2022,285,Weekday
@@ -7798,25 +7245,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2022-09-01,B DIVISION,R,2,Police & Medical,80,2022-09-01,2022,80,Weekend
 2022-09-01,B DIVISION,R,2,Infrastructure & Equipment,46,2022-09-01,2022,46,Weekend
 2022-09-01,B DIVISION,R,2,Crew Availability,70,2022-09-01,2022,70,Weekend
-2022-09-01,B DIVISION,S 42nd,1,Police & Medical,8,2022-09-01,2022,8,Weekday
-2022-09-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,4,2022-09-01,2022,4,Weekday
-2022-09-01,B DIVISION,S 42nd,2,Police & Medical,5,2022-09-01,2022,5,Weekend
-2022-09-01,B DIVISION,S Fkln,1,External Factors,18,2022-09-01,2022,18,Weekday
-2022-09-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,3,2022-09-01,2022,3,Weekday
-2022-09-01,B DIVISION,S Fkln,1,Police & Medical,2,2022-09-01,2022,2,Weekday
-2022-09-01,B DIVISION,S Fkln,2,Crew Availability,2,2022-09-01,2022,2,Weekend
-2022-09-01,B DIVISION,S Rock,1,Planned ROW Work,12,2022-09-01,2022,12,Weekday
-2022-09-01,B DIVISION,S Rock,1,Police & Medical,37,2022-09-01,2022,37,Weekday
-2022-09-01,B DIVISION,S Rock,1,Infrastructure & Equipment,25,2022-09-01,2022,25,Weekday
-2022-09-01,B DIVISION,S Rock,1,Crew Availability,7,2022-09-01,2022,7,Weekday
-2022-09-01,B DIVISION,S Rock,1,Operating Conditions,13,2022-09-01,2022,13,Weekday
-2022-09-01,B DIVISION,S Rock,1,External Factors,77,2022-09-01,2022,77,Weekday
-2022-09-01,B DIVISION,S Rock,2,Operating Conditions,6,2022-09-01,2022,6,Weekend
-2022-09-01,B DIVISION,S Rock,2,Police & Medical,1,2022-09-01,2022,1,Weekend
-2022-09-01,B DIVISION,S Rock,2,External Factors,13,2022-09-01,2022,13,Weekend
-2022-09-01,B DIVISION,S Rock,2,Planned ROW Work,7,2022-09-01,2022,7,Weekend
-2022-09-01,B DIVISION,S Rock,2,Infrastructure & Equipment,9,2022-09-01,2022,9,Weekend
-2022-09-01,B DIVISION,S Rock,2,Crew Availability,18,2022-09-01,2022,18,Weekend
 2022-10-01,A DIVISION,1,1,Planned ROW Work,242,2022-10-01,2022,242,Weekday
 2022-10-01,A DIVISION,1,1,Infrastructure & Equipment,514,2022-10-01,2022,514,Weekday
 2022-10-01,A DIVISION,1,1,Police & Medical,587,2022-10-01,2022,587,Weekday
@@ -8046,29 +7474,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2022-10-01,B DIVISION,R,2,External Factors,2,2022-10-01,2022,2,Weekend
 2022-10-01,B DIVISION,R,2,Infrastructure & Equipment,104,2022-10-01,2022,104,Weekend
 2022-10-01,B DIVISION,R,2,Operating Conditions,199,2022-10-01,2022,199,Weekend
-2022-10-01,B DIVISION,S 42nd,1,Crew Availability,1,2022-10-01,2022,1,Weekday
-2022-10-01,B DIVISION,S 42nd,1,Police & Medical,17,2022-10-01,2022,17,Weekday
-2022-10-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,79,2022-10-01,2022,79,Weekday
-2022-10-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,4,2022-10-01,2022,4,Weekend
-2022-10-01,B DIVISION,S Fkln,1,Planned ROW Work,7,2022-10-01,2022,7,Weekday
-2022-10-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,30,2022-10-01,2022,30,Weekday
-2022-10-01,B DIVISION,S Fkln,1,Police & Medical,2,2022-10-01,2022,2,Weekday
-2022-10-01,B DIVISION,S Fkln,2,Police & Medical,2,2022-10-01,2022,2,Weekend
-2022-10-01,B DIVISION,S Fkln,2,External Factors,5,2022-10-01,2022,5,Weekend
-2022-10-01,B DIVISION,S Fkln,2,Crew Availability,27,2022-10-01,2022,27,Weekend
-2022-10-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,1,2022-10-01,2022,1,Weekend
-2022-10-01,B DIVISION,S Rock,1,External Factors,53,2022-10-01,2022,53,Weekday
-2022-10-01,B DIVISION,S Rock,1,Operating Conditions,11,2022-10-01,2022,11,Weekday
-2022-10-01,B DIVISION,S Rock,1,Police & Medical,52,2022-10-01,2022,52,Weekday
-2022-10-01,B DIVISION,S Rock,1,Planned ROW Work,7,2022-10-01,2022,7,Weekday
-2022-10-01,B DIVISION,S Rock,1,Crew Availability,10,2022-10-01,2022,10,Weekday
-2022-10-01,B DIVISION,S Rock,1,Infrastructure & Equipment,40,2022-10-01,2022,40,Weekday
-2022-10-01,B DIVISION,S Rock,2,Police & Medical,1,2022-10-01,2022,1,Weekend
-2022-10-01,B DIVISION,S Rock,2,Crew Availability,16,2022-10-01,2022,16,Weekend
-2022-10-01,B DIVISION,S Rock,2,Planned ROW Work,14,2022-10-01,2022,14,Weekend
-2022-10-01,B DIVISION,S Rock,2,Infrastructure & Equipment,8,2022-10-01,2022,8,Weekend
-2022-10-01,B DIVISION,S Rock,2,External Factors,26,2022-10-01,2022,26,Weekend
-2022-10-01,B DIVISION,S Rock,2,Operating Conditions,11,2022-10-01,2022,11,Weekend
 2022-11-01,A DIVISION,1,1,Infrastructure & Equipment,431,2022-11-01,2022,431,Weekday
 2022-11-01,A DIVISION,1,1,Operating Conditions,328,2022-11-01,2022,328,Weekday
 2022-11-01,A DIVISION,1,1,Planned ROW Work,258,2022-11-01,2022,258,Weekday
@@ -8294,28 +7699,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2022-11-01,B DIVISION,R,2,Operating Conditions,77,2022-11-01,2022,77,Weekend
 2022-11-01,B DIVISION,R,2,Police & Medical,38,2022-11-01,2022,38,Weekend
 2022-11-01,B DIVISION,R,2,Crew Availability,77,2022-11-01,2022,77,Weekend
-2022-11-01,B DIVISION,S 42nd,1,Police & Medical,45,2022-11-01,2022,45,Weekday
-2022-11-01,B DIVISION,S 42nd,1,Planned ROW Work,2,2022-11-01,2022,2,Weekday
-2022-11-01,B DIVISION,S 42nd,2,Crew Availability,7,2022-11-01,2022,7,Weekend
-2022-11-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,48,2022-11-01,2022,48,Weekend
-2022-11-01,B DIVISION,S Fkln,1,Police & Medical,3,2022-11-01,2022,3,Weekday
-2022-11-01,B DIVISION,S Fkln,1,Planned ROW Work,4,2022-11-01,2022,4,Weekday
-2022-11-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,67,2022-11-01,2022,67,Weekday
-2022-11-01,B DIVISION,S Fkln,2,Police & Medical,8,2022-11-01,2022,8,Weekend
-2022-11-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,3,2022-11-01,2022,3,Weekend
-2022-11-01,B DIVISION,S Fkln,2,Planned ROW Work,11,2022-11-01,2022,11,Weekend
-2022-11-01,B DIVISION,S Rock,1,Operating Conditions,21,2022-11-01,2022,21,Weekday
-2022-11-01,B DIVISION,S Rock,1,Planned ROW Work,14,2022-11-01,2022,14,Weekday
-2022-11-01,B DIVISION,S Rock,1,External Factors,85,2022-11-01,2022,85,Weekday
-2022-11-01,B DIVISION,S Rock,1,Crew Availability,18,2022-11-01,2022,18,Weekday
-2022-11-01,B DIVISION,S Rock,1,Police & Medical,5,2022-11-01,2022,5,Weekday
-2022-11-01,B DIVISION,S Rock,1,Infrastructure & Equipment,31,2022-11-01,2022,31,Weekday
-2022-11-01,B DIVISION,S Rock,2,Infrastructure & Equipment,6,2022-11-01,2022,6,Weekend
-2022-11-01,B DIVISION,S Rock,2,Operating Conditions,6,2022-11-01,2022,6,Weekend
-2022-11-01,B DIVISION,S Rock,2,Crew Availability,7,2022-11-01,2022,7,Weekend
-2022-11-01,B DIVISION,S Rock,2,External Factors,22,2022-11-01,2022,22,Weekend
-2022-11-01,B DIVISION,S Rock,2,Police & Medical,7,2022-11-01,2022,7,Weekend
-2022-11-01,B DIVISION,S Rock,2,Planned ROW Work,3,2022-11-01,2022,3,Weekend
 2022-12-01,A DIVISION,1,1,Police & Medical,590,2022-12-01,2022,590,Weekday
 2022-12-01,A DIVISION,1,1,Crew Availability,102,2022-12-01,2022,102,Weekday
 2022-12-01,A DIVISION,1,1,Planned ROW Work,228,2022-12-01,2022,228,Weekday
@@ -8545,28 +7928,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2022-12-01,B DIVISION,R,2,External Factors,14,2022-12-01,2022,14,Weekend
 2022-12-01,B DIVISION,R,2,Police & Medical,37,2022-12-01,2022,37,Weekend
 2022-12-01,B DIVISION,R,2,Planned ROW Work,29,2022-12-01,2022,29,Weekend
-2022-12-01,B DIVISION,S 42nd,1,Crew Availability,1,2022-12-01,2022,1,Weekday
-2022-12-01,B DIVISION,S 42nd,1,Police & Medical,13,2022-12-01,2022,13,Weekday
-2022-12-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,5,2022-12-01,2022,5,Weekday
-2022-12-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,7,2022-12-01,2022,7,Weekend
-2022-12-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,35,2022-12-01,2022,35,Weekday
-2022-12-01,B DIVISION,S Fkln,1,Operating Conditions,2,2022-12-01,2022,2,Weekday
-2022-12-01,B DIVISION,S Fkln,1,Police & Medical,2,2022-12-01,2022,2,Weekday
-2022-12-01,B DIVISION,S Fkln,1,Crew Availability,14,2022-12-01,2022,14,Weekday
-2022-12-01,B DIVISION,S Fkln,2,Police & Medical,3,2022-12-01,2022,3,Weekend
-2022-12-01,B DIVISION,S Fkln,2,Crew Availability,36,2022-12-01,2022,36,Weekend
-2022-12-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,2,2022-12-01,2022,2,Weekend
-2022-12-01,B DIVISION,S Rock,1,Infrastructure & Equipment,23,2022-12-01,2022,23,Weekday
-2022-12-01,B DIVISION,S Rock,1,Planned ROW Work,4,2022-12-01,2022,4,Weekday
-2022-12-01,B DIVISION,S Rock,1,Police & Medical,6,2022-12-01,2022,6,Weekday
-2022-12-01,B DIVISION,S Rock,1,Operating Conditions,20,2022-12-01,2022,20,Weekday
-2022-12-01,B DIVISION,S Rock,1,External Factors,58,2022-12-01,2022,58,Weekday
-2022-12-01,B DIVISION,S Rock,1,Crew Availability,22,2022-12-01,2022,22,Weekday
-2022-12-01,B DIVISION,S Rock,2,Police & Medical,4,2022-12-01,2022,4,Weekend
-2022-12-01,B DIVISION,S Rock,2,Infrastructure & Equipment,2,2022-12-01,2022,2,Weekend
-2022-12-01,B DIVISION,S Rock,2,Operating Conditions,7,2022-12-01,2022,7,Weekend
-2022-12-01,B DIVISION,S Rock,2,Crew Availability,28,2022-12-01,2022,28,Weekend
-2022-12-01,B DIVISION,S Rock,2,External Factors,14,2022-12-01,2022,14,Weekend
 2023-01-01,A DIVISION,1,1,External Factors,18,2023-01-01,2023,18,Weekday
 2023-01-01,A DIVISION,1,1,Planned ROW Work,290,2023-01-01,2023,290,Weekday
 2023-01-01,A DIVISION,1,1,Crew Availability,11,2023-01-01,2023,11,Weekday
@@ -8791,23 +8152,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2023-01-01,B DIVISION,R,2,Infrastructure & Equipment,57,2023-01-01,2023,57,Weekend
 2023-01-01,B DIVISION,R,2,Operating Conditions,27,2023-01-01,2023,27,Weekend
 2023-01-01,B DIVISION,R,2,Crew Availability,26,2023-01-01,2023,26,Weekend
-2023-01-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,8,2023-01-01,2023,8,Weekday
-2023-01-01,B DIVISION,S 42nd,1,Police & Medical,15,2023-01-01,2023,15,Weekday
-2023-01-01,B DIVISION,S 42nd,2,Police & Medical,2,2023-01-01,2023,2,Weekend
-2023-01-01,B DIVISION,S Fkln,1,Police & Medical,22,2023-01-01,2023,22,Weekday
-2023-01-01,B DIVISION,S Fkln,1,Planned ROW Work,3,2023-01-01,2023,3,Weekday
-2023-01-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,7,2023-01-01,2023,7,Weekday
-2023-01-01,B DIVISION,S Fkln,1,Crew Availability,2,2023-01-01,2023,2,Weekday
-2023-01-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,4,2023-01-01,2023,4,Weekend
-2023-01-01,B DIVISION,S Fkln,2,Police & Medical,7,2023-01-01,2023,7,Weekend
-2023-01-01,B DIVISION,S Rock,1,Infrastructure & Equipment,47,2023-01-01,2023,47,Weekday
-2023-01-01,B DIVISION,S Rock,1,External Factors,34,2023-01-01,2023,34,Weekday
-2023-01-01,B DIVISION,S Rock,1,Police & Medical,13,2023-01-01,2023,13,Weekday
-2023-01-01,B DIVISION,S Rock,1,Planned ROW Work,3,2023-01-01,2023,3,Weekday
-2023-01-01,B DIVISION,S Rock,1,Operating Conditions,6,2023-01-01,2023,6,Weekday
-2023-01-01,B DIVISION,S Rock,2,Infrastructure & Equipment,10,2023-01-01,2023,10,Weekend
-2023-01-01,B DIVISION,S Rock,2,External Factors,7,2023-01-01,2023,7,Weekend
-2023-01-01,B DIVISION,S Rock,2,Police & Medical,3,2023-01-01,2023,3,Weekend
 2023-02-01,A DIVISION,1,1,Crew Availability,52,2023-02-01,2023,52,Weekday
 2023-02-01,A DIVISION,1,1,Operating Conditions,253,2023-02-01,2023,253,Weekday
 2023-02-01,A DIVISION,1,1,External Factors,9,2023-02-01,2023,9,Weekday
@@ -9024,24 +8368,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2023-02-01,B DIVISION,R,2,Police & Medical,80,2023-02-01,2023,80,Weekend
 2023-02-01,B DIVISION,R,2,Crew Availability,37,2023-02-01,2023,37,Weekend
 2023-02-01,B DIVISION,R,2,Infrastructure & Equipment,41,2023-02-01,2023,41,Weekend
-2023-02-01,B DIVISION,S 42nd,1,Crew Availability,1,2023-02-01,2023,1,Weekday
-2023-02-01,B DIVISION,S 42nd,1,Police & Medical,7,2023-02-01,2023,7,Weekday
-2023-02-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,5,2023-02-01,2023,5,Weekday
-2023-02-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,14,2023-02-01,2023,14,Weekend
-2023-02-01,B DIVISION,S 42nd,2,Police & Medical,4,2023-02-01,2023,4,Weekend
-2023-02-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,8,2023-02-01,2023,8,Weekday
-2023-02-01,B DIVISION,S Fkln,1,Operating Conditions,3,2023-02-01,2023,3,Weekday
-2023-02-01,B DIVISION,S Fkln,2,Police & Medical,3,2023-02-01,2023,3,Weekend
-2023-02-01,B DIVISION,S Rock,1,External Factors,32,2023-02-01,2023,32,Weekday
-2023-02-01,B DIVISION,S Rock,1,Operating Conditions,9,2023-02-01,2023,9,Weekday
-2023-02-01,B DIVISION,S Rock,1,Planned ROW Work,2,2023-02-01,2023,2,Weekday
-2023-02-01,B DIVISION,S Rock,1,Crew Availability,21,2023-02-01,2023,21,Weekday
-2023-02-01,B DIVISION,S Rock,1,Police & Medical,21,2023-02-01,2023,21,Weekday
-2023-02-01,B DIVISION,S Rock,1,Infrastructure & Equipment,16,2023-02-01,2023,16,Weekday
-2023-02-01,B DIVISION,S Rock,2,External Factors,14,2023-02-01,2023,14,Weekend
-2023-02-01,B DIVISION,S Rock,2,Operating Conditions,2,2023-02-01,2023,2,Weekend
-2023-02-01,B DIVISION,S Rock,2,Infrastructure & Equipment,6,2023-02-01,2023,6,Weekend
-2023-02-01,B DIVISION,S Rock,2,Police & Medical,1,2023-02-01,2023,1,Weekend
 2023-03-01,A DIVISION,1,1,Infrastructure & Equipment,488,2023-03-01,2023,488,Weekday
 2023-03-01,A DIVISION,1,1,Crew Availability,46,2023-03-01,2023,46,Weekday
 2023-03-01,A DIVISION,1,1,Planned ROW Work,320,2023-03-01,2023,320,Weekday
@@ -9264,26 +8590,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2023-03-01,B DIVISION,R,2,Operating Conditions,20,2023-03-01,2023,20,Weekend
 2023-03-01,B DIVISION,R,2,Crew Availability,39,2023-03-01,2023,39,Weekend
 2023-03-01,B DIVISION,R,2,External Factors,3,2023-03-01,2023,3,Weekend
-2023-03-01,B DIVISION,S 42nd,1,Police & Medical,56,2023-03-01,2023,56,Weekday
-2023-03-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,11,2023-03-01,2023,11,Weekday
-2023-03-01,B DIVISION,S 42nd,1,Crew Availability,3,2023-03-01,2023,3,Weekday
-2023-03-01,B DIVISION,S 42nd,2,Police & Medical,2,2023-03-01,2023,2,Weekend
-2023-03-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,1,2023-03-01,2023,1,Weekend
-2023-03-01,B DIVISION,S Fkln,1,Police & Medical,9,2023-03-01,2023,9,Weekday
-2023-03-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,8,2023-03-01,2023,8,Weekday
-2023-03-01,B DIVISION,S Fkln,1,External Factors,3,2023-03-01,2023,3,Weekday
-2023-03-01,B DIVISION,S Fkln,1,Operating Conditions,2,2023-03-01,2023,2,Weekday
-2023-03-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,24,2023-03-01,2023,24,Weekend
-2023-03-01,B DIVISION,S Fkln,2,Police & Medical,2,2023-03-01,2023,2,Weekend
-2023-03-01,B DIVISION,S Rock,1,Police & Medical,6,2023-03-01,2023,6,Weekday
-2023-03-01,B DIVISION,S Rock,1,Planned ROW Work,6,2023-03-01,2023,6,Weekday
-2023-03-01,B DIVISION,S Rock,1,Crew Availability,11,2023-03-01,2023,11,Weekday
-2023-03-01,B DIVISION,S Rock,1,External Factors,54,2023-03-01,2023,54,Weekday
-2023-03-01,B DIVISION,S Rock,1,Operating Conditions,1,2023-03-01,2023,1,Weekday
-2023-03-01,B DIVISION,S Rock,1,Infrastructure & Equipment,31,2023-03-01,2023,31,Weekday
-2023-03-01,B DIVISION,S Rock,2,Infrastructure & Equipment,2,2023-03-01,2023,2,Weekend
-2023-03-01,B DIVISION,S Rock,2,Planned ROW Work,10,2023-03-01,2023,10,Weekend
-2023-03-01,B DIVISION,S Rock,2,External Factors,8,2023-03-01,2023,8,Weekend
 2023-04-01,A DIVISION,1,1,External Factors,44,2023-04-01,2023,44,Weekday
 2023-04-01,A DIVISION,1,1,Planned ROW Work,249,2023-04-01,2023,249,Weekday
 2023-04-01,A DIVISION,1,1,Police & Medical,715,2023-04-01,2023,715,Weekday
@@ -9499,27 +8805,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2023-04-01,B DIVISION,R,2,Infrastructure & Equipment,81,2023-04-01,2023,81,Weekend
 2023-04-01,B DIVISION,R,2,Police & Medical,62,2023-04-01,2023,62,Weekend
 2023-04-01,B DIVISION,R,2,Operating Conditions,104,2023-04-01,2023,104,Weekend
-2023-04-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,15,2023-04-01,2023,15,Weekday
-2023-04-01,B DIVISION,S 42nd,1,Police & Medical,13,2023-04-01,2023,13,Weekday
-2023-04-01,B DIVISION,S 42nd,1,Crew Availability,1,2023-04-01,2023,1,Weekday
-2023-04-01,B DIVISION,S 42nd,2,Operating Conditions,1,2023-04-01,2023,1,Weekend
-2023-04-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,4,2023-04-01,2023,4,Weekend
-2023-04-01,B DIVISION,S 42nd,2,Police & Medical,5,2023-04-01,2023,5,Weekend
-2023-04-01,B DIVISION,S Fkln,1,Police & Medical,11,2023-04-01,2023,11,Weekday
-2023-04-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,23,2023-04-01,2023,23,Weekday
-2023-04-01,B DIVISION,S Fkln,2,Police & Medical,2,2023-04-01,2023,2,Weekend
-2023-04-01,B DIVISION,S Fkln,2,Crew Availability,2,2023-04-01,2023,2,Weekend
-2023-04-01,B DIVISION,S Fkln,2,External Factors,7,2023-04-01,2023,7,Weekend
-2023-04-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,2,2023-04-01,2023,2,Weekend
-2023-04-01,B DIVISION,S Rock,1,Crew Availability,2,2023-04-01,2023,2,Weekday
-2023-04-01,B DIVISION,S Rock,1,External Factors,50,2023-04-01,2023,50,Weekday
-2023-04-01,B DIVISION,S Rock,1,Planned ROW Work,3,2023-04-01,2023,3,Weekday
-2023-04-01,B DIVISION,S Rock,1,Infrastructure & Equipment,4,2023-04-01,2023,4,Weekday
-2023-04-01,B DIVISION,S Rock,1,Police & Medical,4,2023-04-01,2023,4,Weekday
-2023-04-01,B DIVISION,S Rock,1,Operating Conditions,6,2023-04-01,2023,6,Weekday
-2023-04-01,B DIVISION,S Rock,2,Planned ROW Work,1,2023-04-01,2023,1,Weekend
-2023-04-01,B DIVISION,S Rock,2,Infrastructure & Equipment,10,2023-04-01,2023,10,Weekend
-2023-04-01,B DIVISION,S Rock,2,External Factors,7,2023-04-01,2023,7,Weekend
 2023-05-01,A DIVISION,1,1,Planned ROW Work,379,2023-05-01,2023,379,Weekday
 2023-05-01,A DIVISION,1,1,Crew Availability,80,2023-05-01,2023,80,Weekday
 2023-05-01,A DIVISION,1,1,Operating Conditions,455,2023-05-01,2023,455,Weekday
@@ -9736,27 +9021,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2023-05-01,B DIVISION,R,2,Operating Conditions,94,2023-05-01,2023,94,Weekend
 2023-05-01,B DIVISION,R,2,Planned ROW Work,109,2023-05-01,2023,109,Weekend
 2023-05-01,B DIVISION,R,2,Police & Medical,47,2023-05-01,2023,47,Weekend
-2023-05-01,B DIVISION,S 42nd,1,Police & Medical,6,2023-05-01,2023,6,Weekday
-2023-05-01,B DIVISION,S 42nd,1,Crew Availability,2,2023-05-01,2023,2,Weekday
-2023-05-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,4,2023-05-01,2023,4,Weekday
-2023-05-01,B DIVISION,S 42nd,2,Police & Medical,4,2023-05-01,2023,4,Weekend
-2023-05-01,B DIVISION,S Fkln,1,Police & Medical,24,2023-05-01,2023,24,Weekday
-2023-05-01,B DIVISION,S Fkln,1,Planned ROW Work,8,2023-05-01,2023,8,Weekday
-2023-05-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,2,2023-05-01,2023,2,Weekday
-2023-05-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,4,2023-05-01,2023,4,Weekend
-2023-05-01,B DIVISION,S Fkln,2,External Factors,3,2023-05-01,2023,3,Weekend
-2023-05-01,B DIVISION,S Rock,1,Operating Conditions,9,2023-05-01,2023,9,Weekday
-2023-05-01,B DIVISION,S Rock,1,Crew Availability,2,2023-05-01,2023,2,Weekday
-2023-05-01,B DIVISION,S Rock,1,Police & Medical,3,2023-05-01,2023,3,Weekday
-2023-05-01,B DIVISION,S Rock,1,Planned ROW Work,3,2023-05-01,2023,3,Weekday
-2023-05-01,B DIVISION,S Rock,1,External Factors,48,2023-05-01,2023,48,Weekday
-2023-05-01,B DIVISION,S Rock,1,Infrastructure & Equipment,18,2023-05-01,2023,18,Weekday
-2023-05-01,B DIVISION,S Rock,2,Operating Conditions,2,2023-05-01,2023,2,Weekend
-2023-05-01,B DIVISION,S Rock,2,Planned ROW Work,10,2023-05-01,2023,10,Weekend
-2023-05-01,B DIVISION,S Rock,2,External Factors,12,2023-05-01,2023,12,Weekend
-2023-05-01,B DIVISION,S Rock,2,Infrastructure & Equipment,17,2023-05-01,2023,17,Weekend
-2023-05-01,B DIVISION,S Rock,2,Crew Availability,2,2023-05-01,2023,2,Weekend
-2023-05-01,B DIVISION,S Rock,2,Police & Medical,3,2023-05-01,2023,3,Weekend
 2023-06-01,A DIVISION,1,1,External Factors,62,2023-06-01,2023,62,Weekday
 2023-06-01,A DIVISION,1,1,Crew Availability,80,2023-06-01,2023,80,Weekday
 2023-06-01,A DIVISION,1,1,Operating Conditions,278,2023-06-01,2023,278,Weekday
@@ -9974,24 +9238,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2023-06-01,B DIVISION,R,2,Planned ROW Work,199,2023-06-01,2023,199,Weekend
 2023-06-01,B DIVISION,R,2,Operating Conditions,100,2023-06-01,2023,100,Weekend
 2023-06-01,B DIVISION,R,2,Police & Medical,51,2023-06-01,2023,51,Weekend
-2023-06-01,B DIVISION,S 42nd,1,Crew Availability,2,2023-06-01,2023,2,Weekday
-2023-06-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,16,2023-06-01,2023,16,Weekday
-2023-06-01,B DIVISION,S 42nd,1,Police & Medical,17,2023-06-01,2023,17,Weekday
-2023-06-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,25,2023-06-01,2023,25,Weekday
-2023-06-01,B DIVISION,S Fkln,1,External Factors,3,2023-06-01,2023,3,Weekday
-2023-06-01,B DIVISION,S Fkln,1,Police & Medical,7,2023-06-01,2023,7,Weekday
-2023-06-01,B DIVISION,S Rock,1,Operating Conditions,3,2023-06-01,2023,3,Weekday
-2023-06-01,B DIVISION,S Rock,1,Crew Availability,17,2023-06-01,2023,17,Weekday
-2023-06-01,B DIVISION,S Rock,1,Infrastructure & Equipment,20,2023-06-01,2023,20,Weekday
-2023-06-01,B DIVISION,S Rock,1,External Factors,58,2023-06-01,2023,58,Weekday
-2023-06-01,B DIVISION,S Rock,1,Police & Medical,19,2023-06-01,2023,19,Weekday
-2023-06-01,B DIVISION,S Rock,1,Planned ROW Work,18,2023-06-01,2023,18,Weekday
-2023-06-01,B DIVISION,S Rock,2,Planned ROW Work,4,2023-06-01,2023,4,Weekend
-2023-06-01,B DIVISION,S Rock,2,Infrastructure & Equipment,60,2023-06-01,2023,60,Weekend
-2023-06-01,B DIVISION,S Rock,2,Police & Medical,16,2023-06-01,2023,16,Weekend
-2023-06-01,B DIVISION,S Rock,2,External Factors,24,2023-06-01,2023,24,Weekend
-2023-06-01,B DIVISION,S Rock,2,Crew Availability,18,2023-06-01,2023,18,Weekend
-2023-06-01,B DIVISION,S Rock,2,Operating Conditions,2,2023-06-01,2023,2,Weekend
 2023-07-01,A DIVISION,1,1,Infrastructure & Equipment,488,2023-07-01,2023,488,Weekday
 2023-07-01,A DIVISION,1,1,Operating Conditions,351,2023-07-01,2023,351,Weekday
 2023-07-01,A DIVISION,1,1,Planned ROW Work,269,2023-07-01,2023,269,Weekday
@@ -10211,26 +9457,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2023-07-01,B DIVISION,R,2,External Factors,2,2023-07-01,2023,2,Weekend
 2023-07-01,B DIVISION,R,2,Infrastructure & Equipment,105,2023-07-01,2023,105,Weekend
 2023-07-01,B DIVISION,R,2,Operating Conditions,88,2023-07-01,2023,88,Weekend
-2023-07-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,125,2023-07-01,2023,125,Weekday
-2023-07-01,B DIVISION,S 42nd,1,Police & Medical,27,2023-07-01,2023,27,Weekday
-2023-07-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,1,2023-07-01,2023,1,Weekend
-2023-07-01,B DIVISION,S 42nd,2,Police & Medical,2,2023-07-01,2023,2,Weekend
-2023-07-01,B DIVISION,S Fkln,1,Operating Conditions,2,2023-07-01,2023,2,Weekday
-2023-07-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,9,2023-07-01,2023,9,Weekday
-2023-07-01,B DIVISION,S Fkln,1,Police & Medical,13,2023-07-01,2023,13,Weekday
-2023-07-01,B DIVISION,S Fkln,2,Police & Medical,4,2023-07-01,2023,4,Weekend
-2023-07-01,B DIVISION,S Rock,1,Crew Availability,2,2023-07-01,2023,2,Weekday
-2023-07-01,B DIVISION,S Rock,1,Planned ROW Work,28,2023-07-01,2023,28,Weekday
-2023-07-01,B DIVISION,S Rock,1,Operating Conditions,7,2023-07-01,2023,7,Weekday
-2023-07-01,B DIVISION,S Rock,1,Infrastructure & Equipment,44,2023-07-01,2023,44,Weekday
-2023-07-01,B DIVISION,S Rock,1,Police & Medical,35,2023-07-01,2023,35,Weekday
-2023-07-01,B DIVISION,S Rock,1,External Factors,57,2023-07-01,2023,57,Weekday
-2023-07-01,B DIVISION,S Rock,2,Crew Availability,3,2023-07-01,2023,3,Weekend
-2023-07-01,B DIVISION,S Rock,2,Operating Conditions,8,2023-07-01,2023,8,Weekend
-2023-07-01,B DIVISION,S Rock,2,Planned ROW Work,16,2023-07-01,2023,16,Weekend
-2023-07-01,B DIVISION,S Rock,2,Police & Medical,11,2023-07-01,2023,11,Weekend
-2023-07-01,B DIVISION,S Rock,2,Infrastructure & Equipment,25,2023-07-01,2023,25,Weekend
-2023-07-01,B DIVISION,S Rock,2,External Factors,37,2023-07-01,2023,37,Weekend
 2023-08-01,A DIVISION,1,1,Infrastructure & Equipment,342,2023-08-01,2023,342,Weekday
 2023-08-01,A DIVISION,1,1,Police & Medical,508,2023-08-01,2023,508,Weekday
 2023-08-01,A DIVISION,1,1,Planned ROW Work,390,2023-08-01,2023,390,Weekday
@@ -10448,25 +9674,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2023-08-01,B DIVISION,R,2,Crew Availability,63,2023-08-01,2023,63,Weekend
 2023-08-01,B DIVISION,R,2,Planned ROW Work,22,2023-08-01,2023,22,Weekend
 2023-08-01,B DIVISION,R,2,Operating Conditions,36,2023-08-01,2023,36,Weekend
-2023-08-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,11,2023-08-01,2023,11,Weekday
-2023-08-01,B DIVISION,S 42nd,1,Police & Medical,29,2023-08-01,2023,29,Weekday
-2023-08-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,16,2023-08-01,2023,16,Weekend
-2023-08-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,18,2023-08-01,2023,18,Weekday
-2023-08-01,B DIVISION,S Fkln,1,External Factors,10,2023-08-01,2023,10,Weekday
-2023-08-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,3,2023-08-01,2023,3,Weekend
-2023-08-01,B DIVISION,S Fkln,2,External Factors,6,2023-08-01,2023,6,Weekend
-2023-08-01,B DIVISION,S Rock,1,Police & Medical,12,2023-08-01,2023,12,Weekday
-2023-08-01,B DIVISION,S Rock,1,External Factors,56,2023-08-01,2023,56,Weekday
-2023-08-01,B DIVISION,S Rock,1,Planned ROW Work,21,2023-08-01,2023,21,Weekday
-2023-08-01,B DIVISION,S Rock,1,Operating Conditions,6,2023-08-01,2023,6,Weekday
-2023-08-01,B DIVISION,S Rock,1,Crew Availability,1,2023-08-01,2023,1,Weekday
-2023-08-01,B DIVISION,S Rock,1,Infrastructure & Equipment,29,2023-08-01,2023,29,Weekday
-2023-08-01,B DIVISION,S Rock,2,Operating Conditions,7,2023-08-01,2023,7,Weekend
-2023-08-01,B DIVISION,S Rock,2,Planned ROW Work,11,2023-08-01,2023,11,Weekend
-2023-08-01,B DIVISION,S Rock,2,Infrastructure & Equipment,5,2023-08-01,2023,5,Weekend
-2023-08-01,B DIVISION,S Rock,2,Crew Availability,19,2023-08-01,2023,19,Weekend
-2023-08-01,B DIVISION,S Rock,2,External Factors,42,2023-08-01,2023,42,Weekend
-2023-08-01,B DIVISION,S Rock,2,Police & Medical,3,2023-08-01,2023,3,Weekend
 2023-09-01,A DIVISION,1,1,Crew Availability,139,2023-09-01,2023,139,Weekday
 2023-09-01,A DIVISION,1,1,Infrastructure & Equipment,496,2023-09-01,2023,496,Weekday
 2023-09-01,A DIVISION,1,1,External Factors,7,2023-09-01,2023,7,Weekday
@@ -10694,23 +9901,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2023-09-01,B DIVISION,R,2,Operating Conditions,114,2023-09-01,2023,114,Weekend
 2023-09-01,B DIVISION,R,2,External Factors,7,2023-09-01,2023,7,Weekend
 2023-09-01,B DIVISION,R,2,Police & Medical,42,2023-09-01,2023,42,Weekend
-2023-09-01,B DIVISION,S 42nd,1,Planned ROW Work,3,2023-09-01,2023,3,Weekday
-2023-09-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,3,2023-09-01,2023,3,Weekday
-2023-09-01,B DIVISION,S 42nd,2,Police & Medical,5,2023-09-01,2023,5,Weekend
-2023-09-01,B DIVISION,S 42nd,2,Crew Availability,2,2023-09-01,2023,2,Weekend
-2023-09-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,51,2023-09-01,2023,51,Weekday
-2023-09-01,B DIVISION,S Fkln,1,Crew Availability,2,2023-09-01,2023,2,Weekday
-2023-09-01,B DIVISION,S Fkln,2,External Factors,37,2023-09-01,2023,37,Weekend
-2023-09-01,B DIVISION,S Rock,1,Infrastructure & Equipment,38,2023-09-01,2023,38,Weekday
-2023-09-01,B DIVISION,S Rock,1,Planned ROW Work,7,2023-09-01,2023,7,Weekday
-2023-09-01,B DIVISION,S Rock,1,Operating Conditions,3,2023-09-01,2023,3,Weekday
-2023-09-01,B DIVISION,S Rock,1,External Factors,55,2023-09-01,2023,55,Weekday
-2023-09-01,B DIVISION,S Rock,1,Police & Medical,12,2023-09-01,2023,12,Weekday
-2023-09-01,B DIVISION,S Rock,2,Infrastructure & Equipment,3,2023-09-01,2023,3,Weekend
-2023-09-01,B DIVISION,S Rock,2,Planned ROW Work,5,2023-09-01,2023,5,Weekend
-2023-09-01,B DIVISION,S Rock,2,Police & Medical,2,2023-09-01,2023,2,Weekend
-2023-09-01,B DIVISION,S Rock,2,External Factors,18,2023-09-01,2023,18,Weekend
-2023-09-01,B DIVISION,S Rock,2,Crew Availability,1,2023-09-01,2023,1,Weekend
 2023-10-01,A DIVISION,1,1,Planned ROW Work,415,2023-10-01,2023,415,Weekday
 2023-10-01,A DIVISION,1,1,Infrastructure & Equipment,313,2023-10-01,2023,313,Weekday
 2023-10-01,A DIVISION,1,1,Police & Medical,465,2023-10-01,2023,465,Weekday
@@ -10929,24 +10119,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2023-10-01,B DIVISION,R,2,Planned ROW Work,21,2023-10-01,2023,21,Weekend
 2023-10-01,B DIVISION,R,2,Crew Availability,104,2023-10-01,2023,104,Weekend
 2023-10-01,B DIVISION,R,2,Police & Medical,59,2023-10-01,2023,59,Weekend
-2023-10-01,B DIVISION,S 42nd,1,Police & Medical,2,2023-10-01,2023,2,Weekday
-2023-10-01,B DIVISION,S 42nd,1,Crew Availability,1,2023-10-01,2023,1,Weekday
-2023-10-01,B DIVISION,S 42nd,2,Police & Medical,6,2023-10-01,2023,6,Weekend
-2023-10-01,B DIVISION,S Fkln,1,Police & Medical,5,2023-10-01,2023,5,Weekday
-2023-10-01,B DIVISION,S Fkln,1,Crew Availability,4,2023-10-01,2023,4,Weekday
-2023-10-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,16,2023-10-01,2023,16,Weekday
-2023-10-01,B DIVISION,S Fkln,1,Planned ROW Work,20,2023-10-01,2023,20,Weekday
-2023-10-01,B DIVISION,S Fkln,2,Police & Medical,6,2023-10-01,2023,6,Weekend
-2023-10-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,2,2023-10-01,2023,2,Weekend
-2023-10-01,B DIVISION,S Rock,1,Infrastructure & Equipment,12,2023-10-01,2023,12,Weekday
-2023-10-01,B DIVISION,S Rock,1,Operating Conditions,5,2023-10-01,2023,5,Weekday
-2023-10-01,B DIVISION,S Rock,1,Crew Availability,1,2023-10-01,2023,1,Weekday
-2023-10-01,B DIVISION,S Rock,1,Planned ROW Work,10,2023-10-01,2023,10,Weekday
-2023-10-01,B DIVISION,S Rock,1,External Factors,84,2023-10-01,2023,84,Weekday
-2023-10-01,B DIVISION,S Rock,2,Infrastructure & Equipment,13,2023-10-01,2023,13,Weekend
-2023-10-01,B DIVISION,S Rock,2,External Factors,13,2023-10-01,2023,13,Weekend
-2023-10-01,B DIVISION,S Rock,2,Crew Availability,2,2023-10-01,2023,2,Weekend
-2023-10-01,B DIVISION,S Rock,2,Planned ROW Work,3,2023-10-01,2023,3,Weekend
 2023-11-01,A DIVISION,1,1,Crew Availability,143,2023-11-01,2023,143,Weekday
 2023-11-01,A DIVISION,1,1,Police & Medical,385,2023-11-01,2023,385,Weekday
 2023-11-01,A DIVISION,1,1,Planned ROW Work,228,2023-11-01,2023,228,Weekday
@@ -11167,26 +10339,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2023-11-01,B DIVISION,R,2,Planned ROW Work,77,2023-11-01,2023,77,Weekend
 2023-11-01,B DIVISION,R,2,Crew Availability,56,2023-11-01,2023,56,Weekend
 2023-11-01,B DIVISION,R,2,Police & Medical,50,2023-11-01,2023,50,Weekend
-2023-11-01,B DIVISION,S 42nd,1,Crew Availability,8,2023-11-01,2023,8,Weekday
-2023-11-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,2,2023-11-01,2023,2,Weekday
-2023-11-01,B DIVISION,S 42nd,1,Police & Medical,5,2023-11-01,2023,5,Weekday
-2023-11-01,B DIVISION,S 42nd,2,Crew Availability,1,2023-11-01,2023,1,Weekend
-2023-11-01,B DIVISION,S 42nd,2,Police & Medical,2,2023-11-01,2023,2,Weekend
-2023-11-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,4,2023-11-01,2023,4,Weekday
-2023-11-01,B DIVISION,S Fkln,1,Police & Medical,3,2023-11-01,2023,3,Weekday
-2023-11-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,5,2023-11-01,2023,5,Weekend
-2023-11-01,B DIVISION,S Rock,1,External Factors,63,2023-11-01,2023,63,Weekday
-2023-11-01,B DIVISION,S Rock,1,Police & Medical,2,2023-11-01,2023,2,Weekday
-2023-11-01,B DIVISION,S Rock,1,Planned ROW Work,12,2023-11-01,2023,12,Weekday
-2023-11-01,B DIVISION,S Rock,1,Crew Availability,8,2023-11-01,2023,8,Weekday
-2023-11-01,B DIVISION,S Rock,1,Operating Conditions,5,2023-11-01,2023,5,Weekday
-2023-11-01,B DIVISION,S Rock,1,Infrastructure & Equipment,8,2023-11-01,2023,8,Weekday
-2023-11-01,B DIVISION,S Rock,2,Operating Conditions,1,2023-11-01,2023,1,Weekend
-2023-11-01,B DIVISION,S Rock,2,External Factors,19,2023-11-01,2023,19,Weekend
-2023-11-01,B DIVISION,S Rock,2,Infrastructure & Equipment,7,2023-11-01,2023,7,Weekend
-2023-11-01,B DIVISION,S Rock,2,Police & Medical,3,2023-11-01,2023,3,Weekend
-2023-11-01,B DIVISION,S Rock,2,Crew Availability,9,2023-11-01,2023,9,Weekend
-2023-11-01,B DIVISION,S Rock,2,Planned ROW Work,2,2023-11-01,2023,2,Weekend
 2023-12-01,A DIVISION,1,1,Operating Conditions,426,2023-12-01,2023,426,Weekday
 2023-12-01,A DIVISION,1,1,Police & Medical,527,2023-12-01,2023,527,Weekday
 2023-12-01,A DIVISION,1,1,External Factors,126,2023-12-01,2023,126,Weekday
@@ -11416,27 +10568,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2023-12-01,B DIVISION,R,2,Crew Availability,111,2023-12-01,2023,111,Weekend
 2023-12-01,B DIVISION,R,2,Planned ROW Work,155,2023-12-01,2023,155,Weekend
 2023-12-01,B DIVISION,R,2,Police & Medical,94,2023-12-01,2023,94,Weekend
-2023-12-01,B DIVISION,S 42nd,1,Police & Medical,9,2023-12-01,2023,9,Weekday
-2023-12-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,8,2023-12-01,2023,8,Weekday
-2023-12-01,B DIVISION,S Fkln,1,Crew Availability,13,2023-12-01,2023,13,Weekday
-2023-12-01,B DIVISION,S Fkln,1,Planned ROW Work,3,2023-12-01,2023,3,Weekday
-2023-12-01,B DIVISION,S Fkln,1,Police & Medical,4,2023-12-01,2023,4,Weekday
-2023-12-01,B DIVISION,S Fkln,1,External Factors,5,2023-12-01,2023,5,Weekday
-2023-12-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,7,2023-12-01,2023,7,Weekday
-2023-12-01,B DIVISION,S Fkln,2,Crew Availability,2,2023-12-01,2023,2,Weekend
-2023-12-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,2,2023-12-01,2023,2,Weekend
-2023-12-01,B DIVISION,S Fkln,2,Police & Medical,2,2023-12-01,2023,2,Weekend
-2023-12-01,B DIVISION,S Rock,1,Infrastructure & Equipment,26,2023-12-01,2023,26,Weekday
-2023-12-01,B DIVISION,S Rock,1,Operating Conditions,3,2023-12-01,2023,3,Weekday
-2023-12-01,B DIVISION,S Rock,1,Planned ROW Work,11,2023-12-01,2023,11,Weekday
-2023-12-01,B DIVISION,S Rock,1,External Factors,56,2023-12-01,2023,56,Weekday
-2023-12-01,B DIVISION,S Rock,1,Crew Availability,7,2023-12-01,2023,7,Weekday
-2023-12-01,B DIVISION,S Rock,1,Police & Medical,9,2023-12-01,2023,9,Weekday
-2023-12-01,B DIVISION,S Rock,2,Planned ROW Work,11,2023-12-01,2023,11,Weekend
-2023-12-01,B DIVISION,S Rock,2,Crew Availability,22,2023-12-01,2023,22,Weekend
-2023-12-01,B DIVISION,S Rock,2,External Factors,17,2023-12-01,2023,17,Weekend
-2023-12-01,B DIVISION,S Rock,2,Infrastructure & Equipment,11,2023-12-01,2023,11,Weekend
-2023-12-01,B DIVISION,S Rock,2,Operating Conditions,1,2023-12-01,2023,1,Weekend
 2024-01-01,A DIVISION,1,1,Police & Medical,711,2024-01-01,2024,711,Weekday
 2024-01-01,A DIVISION,1,1,External Factors,10,2024-01-01,2024,10,Weekday
 2024-01-01,A DIVISION,1,1,Operating Conditions,337,2024-01-01,2024,337,Weekday
@@ -11662,27 +10793,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2024-01-01,B DIVISION,R,2,Police & Medical,67,2024-01-01,2024,67,Weekend
 2024-01-01,B DIVISION,R,2,Infrastructure & Equipment,127,2024-01-01,2024,127,Weekend
 2024-01-01,B DIVISION,R,2,Crew Availability,116,2024-01-01,2024,116,Weekend
-2024-01-01,B DIVISION,S 42nd,1,Operating Conditions,1,2024-01-01,2024,1,Weekday
-2024-01-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,61,2024-01-01,2024,61,Weekday
-2024-01-01,B DIVISION,S 42nd,1,Police & Medical,12,2024-01-01,2024,12,Weekday
-2024-01-01,B DIVISION,S 42nd,2,Crew Availability,3,2024-01-01,2024,3,Weekend
-2024-01-01,B DIVISION,S 42nd,2,Police & Medical,6,2024-01-01,2024,6,Weekend
-2024-01-01,B DIVISION,S Fkln,1,Planned ROW Work,4,2024-01-01,2024,4,Weekday
-2024-01-01,B DIVISION,S Fkln,1,External Factors,6,2024-01-01,2024,6,Weekday
-2024-01-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,8,2024-01-01,2024,8,Weekday
-2024-01-01,B DIVISION,S Fkln,1,Police & Medical,6,2024-01-01,2024,6,Weekday
-2024-01-01,B DIVISION,S Fkln,2,Police & Medical,2,2024-01-01,2024,2,Weekend
-2024-01-01,B DIVISION,S Fkln,2,Crew Availability,14,2024-01-01,2024,14,Weekend
-2024-01-01,B DIVISION,S Rock,1,Infrastructure & Equipment,21,2024-01-01,2024,21,Weekday
-2024-01-01,B DIVISION,S Rock,1,Planned ROW Work,17,2024-01-01,2024,17,Weekday
-2024-01-01,B DIVISION,S Rock,1,Operating Conditions,1,2024-01-01,2024,1,Weekday
-2024-01-01,B DIVISION,S Rock,1,Crew Availability,5,2024-01-01,2024,5,Weekday
-2024-01-01,B DIVISION,S Rock,1,Police & Medical,3,2024-01-01,2024,3,Weekday
-2024-01-01,B DIVISION,S Rock,1,External Factors,68,2024-01-01,2024,68,Weekday
-2024-01-01,B DIVISION,S Rock,2,Operating Conditions,2,2024-01-01,2024,2,Weekend
-2024-01-01,B DIVISION,S Rock,2,External Factors,15,2024-01-01,2024,15,Weekend
-2024-01-01,B DIVISION,S Rock,2,Police & Medical,4,2024-01-01,2024,4,Weekend
-2024-01-01,B DIVISION,S Rock,2,Planned ROW Work,1,2024-01-01,2024,1,Weekend
 2024-02-01,A DIVISION,1,1,Operating Conditions,337,2024-02-01,2024,337,Weekday
 2024-02-01,A DIVISION,1,1,Police & Medical,463,2024-02-01,2024,463,Weekday
 2024-02-01,A DIVISION,1,1,External Factors,23,2024-02-01,2024,23,Weekday
@@ -11913,25 +11023,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2024-02-01,B DIVISION,R,2,External Factors,2,2024-02-01,2024,2,Weekend
 2024-02-01,B DIVISION,R,2,Planned ROW Work,234,2024-02-01,2024,234,Weekend
 2024-02-01,B DIVISION,R,2,Operating Conditions,27,2024-02-01,2024,27,Weekend
-2024-02-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,4,2024-02-01,2024,4,Weekday
-2024-02-01,B DIVISION,S 42nd,1,Police & Medical,14,2024-02-01,2024,14,Weekday
-2024-02-01,B DIVISION,S 42nd,2,Crew Availability,2,2024-02-01,2024,2,Weekend
-2024-02-01,B DIVISION,S 42nd,2,Police & Medical,2,2024-02-01,2024,2,Weekend
-2024-02-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,1,2024-02-01,2024,1,Weekend
-2024-02-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,4,2024-02-01,2024,4,Weekday
-2024-02-01,B DIVISION,S Fkln,2,Police & Medical,7,2024-02-01,2024,7,Weekend
-2024-02-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,13,2024-02-01,2024,13,Weekend
-2024-02-01,B DIVISION,S Rock,1,Operating Conditions,8,2024-02-01,2024,8,Weekday
-2024-02-01,B DIVISION,S Rock,1,Planned ROW Work,7,2024-02-01,2024,7,Weekday
-2024-02-01,B DIVISION,S Rock,1,Infrastructure & Equipment,15,2024-02-01,2024,15,Weekday
-2024-02-01,B DIVISION,S Rock,1,Police & Medical,4,2024-02-01,2024,4,Weekday
-2024-02-01,B DIVISION,S Rock,1,External Factors,46,2024-02-01,2024,46,Weekday
-2024-02-01,B DIVISION,S Rock,2,Infrastructure & Equipment,12,2024-02-01,2024,12,Weekend
-2024-02-01,B DIVISION,S Rock,2,Crew Availability,1,2024-02-01,2024,1,Weekend
-2024-02-01,B DIVISION,S Rock,2,Police & Medical,5,2024-02-01,2024,5,Weekend
-2024-02-01,B DIVISION,S Rock,2,External Factors,32,2024-02-01,2024,32,Weekend
-2024-02-01,B DIVISION,S Rock,2,Planned ROW Work,1,2024-02-01,2024,1,Weekend
-2024-02-01,B DIVISION,S Rock,2,Operating Conditions,2,2024-02-01,2024,2,Weekend
 2024-03-01,A DIVISION,1,1,External Factors,42,2024-03-01,2024,42,Weekday
 2024-03-01,A DIVISION,1,1,Operating Conditions,275,2024-03-01,2024,275,Weekday
 2024-03-01,A DIVISION,1,1,Infrastructure & Equipment,733,2024-03-01,2024,733,Weekday
@@ -12158,26 +11249,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2024-03-01,B DIVISION,R,2,Operating Conditions,61,2024-03-01,2024,61,Weekend
 2024-03-01,B DIVISION,R,2,Crew Availability,52,2024-03-01,2024,52,Weekend
 2024-03-01,B DIVISION,R,2,External Factors,5,2024-03-01,2024,5,Weekend
-2024-03-01,B DIVISION,S 42nd,1,Planned ROW Work,2,2024-03-01,2024,2,Weekday
-2024-03-01,B DIVISION,S 42nd,1,Operating Conditions,1,2024-03-01,2024,1,Weekday
-2024-03-01,B DIVISION,S 42nd,1,Crew Availability,1,2024-03-01,2024,1,Weekday
-2024-03-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,2,2024-03-01,2024,2,Weekday
-2024-03-01,B DIVISION,S 42nd,1,Police & Medical,3,2024-03-01,2024,3,Weekday
-2024-03-01,B DIVISION,S 42nd,2,Crew Availability,2,2024-03-01,2024,2,Weekend
-2024-03-01,B DIVISION,S 42nd,2,Police & Medical,15,2024-03-01,2024,15,Weekend
-2024-03-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,9,2024-03-01,2024,9,Weekday
-2024-03-01,B DIVISION,S Fkln,1,Planned ROW Work,3,2024-03-01,2024,3,Weekday
-2024-03-01,B DIVISION,S Fkln,2,Police & Medical,12,2024-03-01,2024,12,Weekend
-2024-03-01,B DIVISION,S Rock,1,Operating Conditions,3,2024-03-01,2024,3,Weekday
-2024-03-01,B DIVISION,S Rock,1,Police & Medical,15,2024-03-01,2024,15,Weekday
-2024-03-01,B DIVISION,S Rock,1,Planned ROW Work,21,2024-03-01,2024,21,Weekday
-2024-03-01,B DIVISION,S Rock,1,Infrastructure & Equipment,28,2024-03-01,2024,28,Weekday
-2024-03-01,B DIVISION,S Rock,1,External Factors,59,2024-03-01,2024,59,Weekday
-2024-03-01,B DIVISION,S Rock,2,Police & Medical,3,2024-03-01,2024,3,Weekend
-2024-03-01,B DIVISION,S Rock,2,Operating Conditions,5,2024-03-01,2024,5,Weekend
-2024-03-01,B DIVISION,S Rock,2,Infrastructure & Equipment,13,2024-03-01,2024,13,Weekend
-2024-03-01,B DIVISION,S Rock,2,External Factors,5,2024-03-01,2024,5,Weekend
-2024-03-01,B DIVISION,S Rock,2,Planned ROW Work,1,2024-03-01,2024,1,Weekend
 2024-04-01,A DIVISION,1,1,Crew Availability,49,2024-04-01,2024,49,Weekday
 2024-04-01,A DIVISION,1,1,Infrastructure & Equipment,755,2024-04-01,2024,755,Weekday
 2024-04-01,A DIVISION,1,1,Planned ROW Work,461,2024-04-01,2024,461,Weekday
@@ -12397,26 +11468,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2024-04-01,B DIVISION,R,2,Police & Medical,98,2024-04-01,2024,98,Weekend
 2024-04-01,B DIVISION,R,2,Planned ROW Work,182,2024-04-01,2024,182,Weekend
 2024-04-01,B DIVISION,R,2,Infrastructure & Equipment,84,2024-04-01,2024,84,Weekend
-2024-04-01,B DIVISION,S 42nd,1,Police & Medical,5,2024-04-01,2024,5,Weekday
-2024-04-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,7,2024-04-01,2024,7,Weekday
-2024-04-01,B DIVISION,S 42nd,2,Police & Medical,4,2024-04-01,2024,4,Weekend
-2024-04-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,21,2024-04-01,2024,21,Weekend
-2024-04-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,60,2024-04-01,2024,60,Weekday
-2024-04-01,B DIVISION,S Fkln,1,Crew Availability,12,2024-04-01,2024,12,Weekday
-2024-04-01,B DIVISION,S Fkln,1,Planned ROW Work,18,2024-04-01,2024,18,Weekday
-2024-04-01,B DIVISION,S Fkln,1,Police & Medical,8,2024-04-01,2024,8,Weekday
-2024-04-01,B DIVISION,S Fkln,2,Planned ROW Work,3,2024-04-01,2024,3,Weekend
-2024-04-01,B DIVISION,S Fkln,2,Police & Medical,2,2024-04-01,2024,2,Weekend
-2024-04-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,3,2024-04-01,2024,3,Weekend
-2024-04-01,B DIVISION,S Rock,1,External Factors,87,2024-04-01,2024,87,Weekday
-2024-04-01,B DIVISION,S Rock,1,Operating Conditions,3,2024-04-01,2024,3,Weekday
-2024-04-01,B DIVISION,S Rock,1,Planned ROW Work,9,2024-04-01,2024,9,Weekday
-2024-04-01,B DIVISION,S Rock,1,Infrastructure & Equipment,2,2024-04-01,2024,2,Weekday
-2024-04-01,B DIVISION,S Rock,1,Police & Medical,5,2024-04-01,2024,5,Weekday
-2024-04-01,B DIVISION,S Rock,2,External Factors,11,2024-04-01,2024,11,Weekend
-2024-04-01,B DIVISION,S Rock,2,Planned ROW Work,3,2024-04-01,2024,3,Weekend
-2024-04-01,B DIVISION,S Rock,2,Police & Medical,2,2024-04-01,2024,2,Weekend
-2024-04-01,B DIVISION,S Rock,2,Operating Conditions,1,2024-04-01,2024,1,Weekend
 2024-05-01,A DIVISION,1,1,Infrastructure & Equipment,659,2024-05-01,2024,659,Weekday
 2024-05-01,A DIVISION,1,1,Planned ROW Work,364,2024-05-01,2024,364,Weekday
 2024-05-01,A DIVISION,1,1,Operating Conditions,307,2024-05-01,2024,307,Weekday
@@ -12640,23 +11691,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2024-05-01,B DIVISION,R,2,Police & Medical,61,2024-05-01,2024,61,Weekend
 2024-05-01,B DIVISION,R,2,Infrastructure & Equipment,65,2024-05-01,2024,65,Weekend
 2024-05-01,B DIVISION,R,2,Operating Conditions,6,2024-05-01,2024,6,Weekend
-2024-05-01,B DIVISION,S 42nd,1,Police & Medical,12,2024-05-01,2024,12,Weekday
-2024-05-01,B DIVISION,S 42nd,1,Crew Availability,3,2024-05-01,2024,3,Weekday
-2024-05-01,B DIVISION,S 42nd,2,Operating Conditions,2,2024-05-01,2024,2,Weekend
-2024-05-01,B DIVISION,S Fkln,1,Crew Availability,6,2024-05-01,2024,6,Weekday
-2024-05-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,11,2024-05-01,2024,11,Weekday
-2024-05-01,B DIVISION,S Fkln,1,Planned ROW Work,2,2024-05-01,2024,2,Weekday
-2024-05-01,B DIVISION,S Fkln,2,Police & Medical,6,2024-05-01,2024,6,Weekend
-2024-05-01,B DIVISION,S Rock,1,Crew Availability,1,2024-05-01,2024,1,Weekday
-2024-05-01,B DIVISION,S Rock,1,Police & Medical,19,2024-05-01,2024,19,Weekday
-2024-05-01,B DIVISION,S Rock,1,External Factors,107,2024-05-01,2024,107,Weekday
-2024-05-01,B DIVISION,S Rock,1,Planned ROW Work,17,2024-05-01,2024,17,Weekday
-2024-05-01,B DIVISION,S Rock,1,Operating Conditions,1,2024-05-01,2024,1,Weekday
-2024-05-01,B DIVISION,S Rock,1,Infrastructure & Equipment,8,2024-05-01,2024,8,Weekday
-2024-05-01,B DIVISION,S Rock,2,External Factors,19,2024-05-01,2024,19,Weekend
-2024-05-01,B DIVISION,S Rock,2,Infrastructure & Equipment,2,2024-05-01,2024,2,Weekend
-2024-05-01,B DIVISION,S Rock,2,Crew Availability,2,2024-05-01,2024,2,Weekend
-2024-05-01,B DIVISION,S Rock,2,Planned ROW Work,1,2024-05-01,2024,1,Weekend
 2024-06-01,A DIVISION,1,1,External Factors,5,2024-06-01,2024,5,Weekday
 2024-06-01,A DIVISION,1,1,Operating Conditions,217,2024-06-01,2024,217,Weekday
 2024-06-01,A DIVISION,1,1,Planned ROW Work,497,2024-06-01,2024,497,Weekday
@@ -12877,20 +11911,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2024-06-01,B DIVISION,R,2,Police & Medical,78,2024-06-01,2024,78,Weekend
 2024-06-01,B DIVISION,R,2,Operating Conditions,27,2024-06-01,2024,27,Weekend
 2024-06-01,B DIVISION,R,2,Crew Availability,92,2024-06-01,2024,92,Weekend
-2024-06-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,92,2024-06-01,2024,92,Weekday
-2024-06-01,B DIVISION,S 42nd,1,Police & Medical,7,2024-06-01,2024,7,Weekday
-2024-06-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,8,2024-06-01,2024,8,Weekday
-2024-06-01,B DIVISION,S Fkln,2,Police & Medical,11,2024-06-01,2024,11,Weekend
-2024-06-01,B DIVISION,S Rock,1,Infrastructure & Equipment,7,2024-06-01,2024,7,Weekday
-2024-06-01,B DIVISION,S Rock,1,Planned ROW Work,14,2024-06-01,2024,14,Weekday
-2024-06-01,B DIVISION,S Rock,1,External Factors,78,2024-06-01,2024,78,Weekday
-2024-06-01,B DIVISION,S Rock,1,Police & Medical,14,2024-06-01,2024,14,Weekday
-2024-06-01,B DIVISION,S Rock,1,Operating Conditions,2,2024-06-01,2024,2,Weekday
-2024-06-01,B DIVISION,S Rock,2,Infrastructure & Equipment,9,2024-06-01,2024,9,Weekend
-2024-06-01,B DIVISION,S Rock,2,Operating Conditions,2,2024-06-01,2024,2,Weekend
-2024-06-01,B DIVISION,S Rock,2,External Factors,44,2024-06-01,2024,44,Weekend
-2024-06-01,B DIVISION,S Rock,2,Planned ROW Work,6,2024-06-01,2024,6,Weekend
-2024-06-01,B DIVISION,S Rock,2,Crew Availability,9,2024-06-01,2024,9,Weekend
 2024-07-01,A DIVISION,1,1,Police & Medical,572,2024-07-01,2024,572,Weekday
 2024-07-01,A DIVISION,1,1,External Factors,8,2024-07-01,2024,8,Weekday
 2024-07-01,A DIVISION,1,1,Operating Conditions,266,2024-07-01,2024,266,Weekday
@@ -13110,25 +12130,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2024-07-01,B DIVISION,R,2,Operating Conditions,8,2024-07-01,2024,8,Weekend
 2024-07-01,B DIVISION,R,2,Crew Availability,33,2024-07-01,2024,33,Weekend
 2024-07-01,B DIVISION,R,2,Planned ROW Work,65,2024-07-01,2024,65,Weekend
-2024-07-01,B DIVISION,S 42nd,1,Police & Medical,21,2024-07-01,2024,21,Weekday
-2024-07-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,7,2024-07-01,2024,7,Weekday
-2024-07-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,9,2024-07-01,2024,9,Weekend
-2024-07-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,3,2024-07-01,2024,3,Weekday
-2024-07-01,B DIVISION,S Fkln,1,External Factors,11,2024-07-01,2024,11,Weekday
-2024-07-01,B DIVISION,S Fkln,1,Planned ROW Work,3,2024-07-01,2024,3,Weekday
-2024-07-01,B DIVISION,S Fkln,2,Operating Conditions,1,2024-07-01,2024,1,Weekend
-2024-07-01,B DIVISION,S Rock,1,Crew Availability,1,2024-07-01,2024,1,Weekday
-2024-07-01,B DIVISION,S Rock,1,Planned ROW Work,19,2024-07-01,2024,19,Weekday
-2024-07-01,B DIVISION,S Rock,1,Infrastructure & Equipment,13,2024-07-01,2024,13,Weekday
-2024-07-01,B DIVISION,S Rock,1,Police & Medical,35,2024-07-01,2024,35,Weekday
-2024-07-01,B DIVISION,S Rock,1,External Factors,67,2024-07-01,2024,67,Weekday
-2024-07-01,B DIVISION,S Rock,1,Operating Conditions,2,2024-07-01,2024,2,Weekday
-2024-07-01,B DIVISION,S Rock,2,External Factors,72,2024-07-01,2024,72,Weekend
-2024-07-01,B DIVISION,S Rock,2,Infrastructure & Equipment,29,2024-07-01,2024,29,Weekend
-2024-07-01,B DIVISION,S Rock,2,Police & Medical,7,2024-07-01,2024,7,Weekend
-2024-07-01,B DIVISION,S Rock,2,Operating Conditions,4,2024-07-01,2024,4,Weekend
-2024-07-01,B DIVISION,S Rock,2,Crew Availability,21,2024-07-01,2024,21,Weekend
-2024-07-01,B DIVISION,S Rock,2,Planned ROW Work,8,2024-07-01,2024,8,Weekend
 2024-08-01,A DIVISION,1,1,Crew Availability,136,2024-08-01,2024,136,Weekday
 2024-08-01,A DIVISION,1,1,Operating Conditions,239,2024-08-01,2024,239,Weekday
 2024-08-01,A DIVISION,1,1,Police & Medical,349,2024-08-01,2024,349,Weekday
@@ -13347,25 +12348,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2024-08-01,B DIVISION,R,2,Crew Availability,37,2024-08-01,2024,37,Weekend
 2024-08-01,B DIVISION,R,2,Infrastructure & Equipment,26,2024-08-01,2024,26,Weekend
 2024-08-01,B DIVISION,R,2,Planned ROW Work,117,2024-08-01,2024,117,Weekend
-2024-08-01,B DIVISION,S 42nd,1,Police & Medical,3,2024-08-01,2024,3,Weekday
-2024-08-01,B DIVISION,S 42nd,1,Crew Availability,3,2024-08-01,2024,3,Weekday
-2024-08-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,288,2024-08-01,2024,288,Weekday
-2024-08-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,72,2024-08-01,2024,72,Weekend
-2024-08-01,B DIVISION,S 42nd,2,Police & Medical,9,2024-08-01,2024,9,Weekend
-2024-08-01,B DIVISION,S Fkln,1,Police & Medical,3,2024-08-01,2024,3,Weekday
-2024-08-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,7,2024-08-01,2024,7,Weekday
-2024-08-01,B DIVISION,S Rock,1,Infrastructure & Equipment,10,2024-08-01,2024,10,Weekday
-2024-08-01,B DIVISION,S Rock,1,Planned ROW Work,24,2024-08-01,2024,24,Weekday
-2024-08-01,B DIVISION,S Rock,1,External Factors,84,2024-08-01,2024,84,Weekday
-2024-08-01,B DIVISION,S Rock,1,Crew Availability,3,2024-08-01,2024,3,Weekday
-2024-08-01,B DIVISION,S Rock,1,Police & Medical,9,2024-08-01,2024,9,Weekday
-2024-08-01,B DIVISION,S Rock,1,Operating Conditions,1,2024-08-01,2024,1,Weekday
-2024-08-01,B DIVISION,S Rock,2,Infrastructure & Equipment,23,2024-08-01,2024,23,Weekend
-2024-08-01,B DIVISION,S Rock,2,Crew Availability,1,2024-08-01,2024,1,Weekend
-2024-08-01,B DIVISION,S Rock,2,Planned ROW Work,3,2024-08-01,2024,3,Weekend
-2024-08-01,B DIVISION,S Rock,2,Operating Conditions,11,2024-08-01,2024,11,Weekend
-2024-08-01,B DIVISION,S Rock,2,Police & Medical,17,2024-08-01,2024,17,Weekend
-2024-08-01,B DIVISION,S Rock,2,External Factors,29,2024-08-01,2024,29,Weekend
 2024-09-01,A DIVISION,1,1,Infrastructure & Equipment,719,2024-09-01,2024,719,Weekday
 2024-09-01,A DIVISION,1,1,Police & Medical,386,2024-09-01,2024,386,Weekday
 2024-09-01,A DIVISION,1,1,Planned ROW Work,290,2024-09-01,2024,290,Weekday
@@ -13577,24 +12559,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2024-09-01,B DIVISION,R,2,External Factors,9,2024-09-01,2024,9,Weekend
 2024-09-01,B DIVISION,R,2,Planned ROW Work,64,2024-09-01,2024,64,Weekend
 2024-09-01,B DIVISION,R,2,Operating Conditions,12,2024-09-01,2024,12,Weekend
-2024-09-01,B DIVISION,S 42nd,1,Police & Medical,7,2024-09-01,2024,7,Weekday
-2024-09-01,B DIVISION,S 42nd,1,Crew Availability,4,2024-09-01,2024,4,Weekday
-2024-09-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,80,2024-09-01,2024,80,Weekday
-2024-09-01,B DIVISION,S 42nd,2,Operating Conditions,2,2024-09-01,2024,2,Weekend
-2024-09-01,B DIVISION,S Fkln,1,Planned ROW Work,12,2024-09-01,2024,12,Weekday
-2024-09-01,B DIVISION,S Fkln,1,Police & Medical,8,2024-09-01,2024,8,Weekday
-2024-09-01,B DIVISION,S Fkln,1,Crew Availability,12,2024-09-01,2024,12,Weekday
-2024-09-01,B DIVISION,S Fkln,1,Operating Conditions,2,2024-09-01,2024,2,Weekday
-2024-09-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,2,2024-09-01,2024,2,Weekday
-2024-09-01,B DIVISION,S Fkln,2,Police & Medical,8,2024-09-01,2024,8,Weekend
-2024-09-01,B DIVISION,S Rock,1,Infrastructure & Equipment,14,2024-09-01,2024,14,Weekday
-2024-09-01,B DIVISION,S Rock,1,Police & Medical,11,2024-09-01,2024,11,Weekday
-2024-09-01,B DIVISION,S Rock,1,Operating Conditions,3,2024-09-01,2024,3,Weekday
-2024-09-01,B DIVISION,S Rock,1,External Factors,101,2024-09-01,2024,101,Weekday
-2024-09-01,B DIVISION,S Rock,1,Planned ROW Work,28,2024-09-01,2024,28,Weekday
-2024-09-01,B DIVISION,S Rock,2,Infrastructure & Equipment,8,2024-09-01,2024,8,Weekend
-2024-09-01,B DIVISION,S Rock,2,Police & Medical,2,2024-09-01,2024,2,Weekend
-2024-09-01,B DIVISION,S Rock,2,External Factors,19,2024-09-01,2024,19,Weekend
 2024-10-01,A DIVISION,1,1,Crew Availability,60,2024-10-01,2024,60,Weekday
 2024-10-01,A DIVISION,1,1,Planned ROW Work,346,2024-10-01,2024,346,Weekday
 2024-10-01,A DIVISION,1,1,Infrastructure & Equipment,772,2024-10-01,2024,772,Weekday
@@ -13812,23 +12776,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2024-10-01,B DIVISION,R,2,Infrastructure & Equipment,39,2024-10-01,2024,39,Weekend
 2024-10-01,B DIVISION,R,2,Crew Availability,18,2024-10-01,2024,18,Weekend
 2024-10-01,B DIVISION,R,2,Planned ROW Work,116,2024-10-01,2024,116,Weekend
-2024-10-01,B DIVISION,S 42nd,1,Crew Availability,1,2024-10-01,2024,1,Weekday
-2024-10-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,12,2024-10-01,2024,12,Weekday
-2024-10-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,42,2024-10-01,2024,42,Weekend
-2024-10-01,B DIVISION,S Fkln,1,External Factors,27,2024-10-01,2024,27,Weekday
-2024-10-01,B DIVISION,S Fkln,1,Planned ROW Work,9,2024-10-01,2024,9,Weekday
-2024-10-01,B DIVISION,S Fkln,1,Police & Medical,57,2024-10-01,2024,57,Weekday
-2024-10-01,B DIVISION,S Fkln,1,Crew Availability,1,2024-10-01,2024,1,Weekday
-2024-10-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,6,2024-10-01,2024,6,Weekday
-2024-10-01,B DIVISION,S Fkln,2,Police & Medical,2,2024-10-01,2024,2,Weekend
-2024-10-01,B DIVISION,S Rock,1,External Factors,114,2024-10-01,2024,114,Weekday
-2024-10-01,B DIVISION,S Rock,1,Police & Medical,25,2024-10-01,2024,25,Weekday
-2024-10-01,B DIVISION,S Rock,1,Crew Availability,9,2024-10-01,2024,9,Weekday
-2024-10-01,B DIVISION,S Rock,1,Planned ROW Work,42,2024-10-01,2024,42,Weekday
-2024-10-01,B DIVISION,S Rock,1,Operating Conditions,2,2024-10-01,2024,2,Weekday
-2024-10-01,B DIVISION,S Rock,1,Infrastructure & Equipment,29,2024-10-01,2024,29,Weekday
-2024-10-01,B DIVISION,S Rock,2,Police & Medical,1,2024-10-01,2024,1,Weekend
-2024-10-01,B DIVISION,S Rock,2,External Factors,14,2024-10-01,2024,14,Weekend
 2024-11-01,A DIVISION,1,1,Operating Conditions,284,2024-11-01,2024,284,Weekday
 2024-11-01,A DIVISION,1,1,Infrastructure & Equipment,381,2024-11-01,2024,381,Weekday
 2024-11-01,A DIVISION,1,1,Planned ROW Work,340,2024-11-01,2024,340,Weekday
@@ -14046,26 +12993,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2024-11-01,B DIVISION,R,2,Police & Medical,71,2024-11-01,2024,71,Weekend
 2024-11-01,B DIVISION,R,2,Operating Conditions,20,2024-11-01,2024,20,Weekend
 2024-11-01,B DIVISION,R,2,Infrastructure & Equipment,49,2024-11-01,2024,49,Weekend
-2024-11-01,B DIVISION,S 42nd,1,Crew Availability,4,2024-11-01,2024,4,Weekday
-2024-11-01,B DIVISION,S 42nd,1,Operating Conditions,1,2024-11-01,2024,1,Weekday
-2024-11-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,47,2024-11-01,2024,47,Weekday
-2024-11-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,2,2024-11-01,2024,2,Weekend
-2024-11-01,B DIVISION,S 42nd,2,Crew Availability,2,2024-11-01,2024,2,Weekend
-2024-11-01,B DIVISION,S 42nd,2,Police & Medical,1,2024-11-01,2024,1,Weekend
-2024-11-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,5,2024-11-01,2024,5,Weekday
-2024-11-01,B DIVISION,S Fkln,1,Police & Medical,9,2024-11-01,2024,9,Weekday
-2024-11-01,B DIVISION,S Fkln,1,Planned ROW Work,2,2024-11-01,2024,2,Weekday
-2024-11-01,B DIVISION,S Fkln,1,Crew Availability,1,2024-11-01,2024,1,Weekday
-2024-11-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,3,2024-11-01,2024,3,Weekend
-2024-11-01,B DIVISION,S Fkln,2,Police & Medical,2,2024-11-01,2024,2,Weekend
-2024-11-01,B DIVISION,S Rock,1,Police & Medical,5,2024-11-01,2024,5,Weekday
-2024-11-01,B DIVISION,S Rock,1,Operating Conditions,1,2024-11-01,2024,1,Weekday
-2024-11-01,B DIVISION,S Rock,1,Planned ROW Work,12,2024-11-01,2024,12,Weekday
-2024-11-01,B DIVISION,S Rock,1,Infrastructure & Equipment,5,2024-11-01,2024,5,Weekday
-2024-11-01,B DIVISION,S Rock,1,Crew Availability,1,2024-11-01,2024,1,Weekday
-2024-11-01,B DIVISION,S Rock,1,External Factors,81,2024-11-01,2024,81,Weekday
-2024-11-01,B DIVISION,S Rock,2,External Factors,1,2024-11-01,2024,1,Weekend
-2024-11-01,B DIVISION,S Rock,2,Police & Medical,3,2024-11-01,2024,3,Weekend
 2024-12-01,A DIVISION,1,1,Crew Availability,83,2024-12-01,2024,83,Weekday
 2024-12-01,A DIVISION,1,1,Infrastructure & Equipment,934,2024-12-01,2024,934,Weekday
 2024-12-01,A DIVISION,1,1,Operating Conditions,195,2024-12-01,2024,195,Weekday
@@ -14287,30 +13214,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2024-12-01,B DIVISION,R,2,Crew Availability,26,2024-12-01,2024,26,Weekend
 2024-12-01,B DIVISION,R,2,Infrastructure & Equipment,62,2024-12-01,2024,62,Weekend
 2024-12-01,B DIVISION,R,2,Planned ROW Work,101,2024-12-01,2024,101,Weekend
-2024-12-01,B DIVISION,S 42nd,1,Police & Medical,4,2024-12-01,2024,4,Weekday
-2024-12-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,4,2024-12-01,2024,4,Weekend
-2024-12-01,B DIVISION,S 42nd,2,Police & Medical,6,2024-12-01,2024,6,Weekend
-2024-12-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,25,2024-12-01,2024,25,Weekday
-2024-12-01,B DIVISION,S Fkln,1,Planned ROW Work,11,2024-12-01,2024,11,Weekday
-2024-12-01,B DIVISION,S Fkln,1,External Factors,2,2024-12-01,2024,2,Weekday
-2024-12-01,B DIVISION,S Fkln,1,Crew Availability,2,2024-12-01,2024,2,Weekday
-2024-12-01,B DIVISION,S Fkln,1,Police & Medical,7,2024-12-01,2024,7,Weekday
-2024-12-01,B DIVISION,S Fkln,2,External Factors,3,2024-12-01,2024,3,Weekend
-2024-12-01,B DIVISION,S Fkln,2,Planned ROW Work,7,2024-12-01,2024,7,Weekend
-2024-12-01,B DIVISION,S Fkln,2,Police & Medical,5,2024-12-01,2024,5,Weekend
-2024-12-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,3,2024-12-01,2024,3,Weekend
-2024-12-01,B DIVISION,S Rock,1,External Factors,95,2024-12-01,2024,95,Weekday
-2024-12-01,B DIVISION,S Rock,1,Planned ROW Work,13,2024-12-01,2024,13,Weekday
-2024-12-01,B DIVISION,S Rock,1,Police & Medical,9,2024-12-01,2024,9,Weekday
-2024-12-01,B DIVISION,S Rock,1,Operating Conditions,2,2024-12-01,2024,2,Weekday
-2024-12-01,B DIVISION,S Rock,1,Infrastructure & Equipment,53,2024-12-01,2024,53,Weekday
-2024-12-01,B DIVISION,S Rock,1,Crew Availability,1,2024-12-01,2024,1,Weekday
-2024-12-01,B DIVISION,S Rock,2,Infrastructure & Equipment,68,2024-12-01,2024,68,Weekend
-2024-12-01,B DIVISION,S Rock,2,External Factors,46,2024-12-01,2024,46,Weekend
-2024-12-01,B DIVISION,S Rock,2,Police & Medical,2,2024-12-01,2024,2,Weekend
-2024-12-01,B DIVISION,S Rock,2,Planned ROW Work,4,2024-12-01,2024,4,Weekend
-2024-12-01,B DIVISION,S Rock,2,Operating Conditions,1,2024-12-01,2024,1,Weekend
-2024-12-01,B DIVISION,S Rock,2,Crew Availability,5,2024-12-01,2024,5,Weekend
 2025-01-01,A DIVISION,1,1,External Factors,30,2025-01-01,2025,30,Weekday
 2025-01-01,A DIVISION,1,1,Operating Conditions,156,2025-01-01,2025,156,Weekday
 2025-01-01,A DIVISION,1,1,Planned ROW Work,284,2025-01-01,2025,284,Weekday
@@ -14533,25 +13436,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2025-01-01,B DIVISION,R,2,Operating Conditions,11,2025-01-01,2025,11,Weekend
 2025-01-01,B DIVISION,R,2,Police & Medical,97,2025-01-01,2025,97,Weekend
 2025-01-01,B DIVISION,R,2,Infrastructure & Equipment,54,2025-01-01,2025,54,Weekend
-2025-01-01,B DIVISION,S 42nd,1,Police & Medical,2,2025-01-01,2025,2,Weekday
-2025-01-01,B DIVISION,S 42nd,2,Crew Availability,3,2025-01-01,2025,3,Weekend
-2025-01-01,B DIVISION,S 42nd,2,Police & Medical,5,2025-01-01,2025,5,Weekend
-2025-01-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,2,2025-01-01,2025,2,Weekend
-2025-01-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,34,2025-01-01,2025,34,Weekday
-2025-01-01,B DIVISION,S Fkln,1,Planned ROW Work,3,2025-01-01,2025,3,Weekday
-2025-01-01,B DIVISION,S Fkln,1,Police & Medical,13,2025-01-01,2025,13,Weekday
-2025-01-01,B DIVISION,S Fkln,2,Planned ROW Work,3,2025-01-01,2025,3,Weekend
-2025-01-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,3,2025-01-01,2025,3,Weekend
-2025-01-01,B DIVISION,S Rock,1,Operating Conditions,2,2025-01-01,2025,2,Weekday
-2025-01-01,B DIVISION,S Rock,1,Planned ROW Work,27,2025-01-01,2025,27,Weekday
-2025-01-01,B DIVISION,S Rock,1,Police & Medical,15,2025-01-01,2025,15,Weekday
-2025-01-01,B DIVISION,S Rock,1,Infrastructure & Equipment,34,2025-01-01,2025,34,Weekday
-2025-01-01,B DIVISION,S Rock,1,External Factors,33,2025-01-01,2025,33,Weekday
-2025-01-01,B DIVISION,S Rock,2,Police & Medical,3,2025-01-01,2025,3,Weekend
-2025-01-01,B DIVISION,S Rock,2,Crew Availability,4,2025-01-01,2025,4,Weekend
-2025-01-01,B DIVISION,S Rock,2,Planned ROW Work,1,2025-01-01,2025,1,Weekend
-2025-01-01,B DIVISION,S Rock,2,External Factors,3,2025-01-01,2025,3,Weekend
-2025-01-01,B DIVISION,S Rock,2,Infrastructure & Equipment,6,2025-01-01,2025,6,Weekend
 2025-02-01,A DIVISION,1,1,Crew Availability,31,2025-02-01,2025,31,Weekday
 2025-02-01,A DIVISION,1,1,Planned ROW Work,353,2025-02-01,2025,353,Weekday
 2025-02-01,A DIVISION,1,1,Operating Conditions,166,2025-02-01,2025,166,Weekday
@@ -14772,22 +13656,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2025-02-01,B DIVISION,R,2,Crew Availability,3,2025-02-01,2025,3,Weekend
 2025-02-01,B DIVISION,R,2,Infrastructure & Equipment,119,2025-02-01,2025,119,Weekend
 2025-02-01,B DIVISION,R,2,Planned ROW Work,65,2025-02-01,2025,65,Weekend
-2025-02-01,B DIVISION,S 42nd,1,Police & Medical,14,2025-02-01,2025,14,Weekday
-2025-02-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,3,2025-02-01,2025,3,Weekday
-2025-02-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,33,2025-02-01,2025,33,Weekend
-2025-02-01,B DIVISION,S Fkln,1,Police & Medical,8,2025-02-01,2025,8,Weekday
-2025-02-01,B DIVISION,S Fkln,1,Planned ROW Work,6,2025-02-01,2025,6,Weekday
-2025-02-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,3,2025-02-01,2025,3,Weekday
-2025-02-01,B DIVISION,S Fkln,2,Planned ROW Work,2,2025-02-01,2025,2,Weekend
-2025-02-01,B DIVISION,S Fkln,2,Police & Medical,3,2025-02-01,2025,3,Weekend
-2025-02-01,B DIVISION,S Rock,1,Infrastructure & Equipment,6,2025-02-01,2025,6,Weekday
-2025-02-01,B DIVISION,S Rock,1,Police & Medical,1,2025-02-01,2025,1,Weekday
-2025-02-01,B DIVISION,S Rock,1,Operating Conditions,1,2025-02-01,2025,1,Weekday
-2025-02-01,B DIVISION,S Rock,1,External Factors,6,2025-02-01,2025,6,Weekday
-2025-02-01,B DIVISION,S Rock,2,Police & Medical,18,2025-02-01,2025,18,Weekend
-2025-02-01,B DIVISION,S Rock,2,Planned ROW Work,1,2025-02-01,2025,1,Weekend
-2025-02-01,B DIVISION,S Rock,2,External Factors,1,2025-02-01,2025,1,Weekend
-2025-02-01,B DIVISION,S Rock,2,Infrastructure & Equipment,2,2025-02-01,2025,2,Weekend
 2025-03-01,A DIVISION,1,1,Operating Conditions,129,2025-03-01,2025,129,Weekday
 2025-03-01,A DIVISION,1,1,Infrastructure & Equipment,477,2025-03-01,2025,477,Weekday
 2025-03-01,A DIVISION,1,1,Crew Availability,94,2025-03-01,2025,94,Weekday
@@ -15010,21 +13878,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2025-03-01,B DIVISION,R,2,Planned ROW Work,30,2025-03-01,2025,30,Weekend
 2025-03-01,B DIVISION,R,2,Infrastructure & Equipment,84,2025-03-01,2025,84,Weekend
 2025-03-01,B DIVISION,R,2,Operating Conditions,1,2025-03-01,2025,1,Weekend
-2025-03-01,B DIVISION,S 42nd,1,Police & Medical,14,2025-03-01,2025,14,Weekday
-2025-03-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,2,2025-03-01,2025,2,Weekend
-2025-03-01,B DIVISION,S 42nd,2,Police & Medical,4,2025-03-01,2025,4,Weekend
-2025-03-01,B DIVISION,S Fkln,1,Police & Medical,5,2025-03-01,2025,5,Weekday
-2025-03-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,17,2025-03-01,2025,17,Weekday
-2025-03-01,B DIVISION,S Fkln,1,Crew Availability,1,2025-03-01,2025,1,Weekday
-2025-03-01,B DIVISION,S Fkln,2,Police & Medical,11,2025-03-01,2025,11,Weekend
-2025-03-01,B DIVISION,S Rock,1,Planned ROW Work,18,2025-03-01,2025,18,Weekday
-2025-03-01,B DIVISION,S Rock,1,Infrastructure & Equipment,43,2025-03-01,2025,43,Weekday
-2025-03-01,B DIVISION,S Rock,1,Crew Availability,2,2025-03-01,2025,2,Weekday
-2025-03-01,B DIVISION,S Rock,1,External Factors,2,2025-03-01,2025,2,Weekday
-2025-03-01,B DIVISION,S Rock,1,Police & Medical,13,2025-03-01,2025,13,Weekday
-2025-03-01,B DIVISION,S Rock,2,Planned ROW Work,6,2025-03-01,2025,6,Weekend
-2025-03-01,B DIVISION,S Rock,2,Police & Medical,2,2025-03-01,2025,2,Weekend
-2025-03-01,B DIVISION,S Rock,2,Infrastructure & Equipment,16,2025-03-01,2025,16,Weekend
 2025-04-01,A DIVISION,1,1,Operating Conditions,129,2025-04-01,2025,129,Weekday
 2025-04-01,A DIVISION,1,1,Planned ROW Work,408,2025-04-01,2025,408,Weekday
 2025-04-01,A DIVISION,1,1,Infrastructure & Equipment,446,2025-04-01,2025,446,Weekday
@@ -15244,13 +14097,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2025-04-01,B DIVISION,R,2,Planned ROW Work,85,2025-04-01,2025,85,Weekend
 2025-04-01,B DIVISION,R,2,Operating Conditions,5,2025-04-01,2025,5,Weekend
 2025-04-01,B DIVISION,R,2,Infrastructure & Equipment,31,2025-04-01,2025,31,Weekend
-2025-04-01,B DIVISION,S Fkln,1,Planned ROW Work,2,2025-04-01,2025,2,Weekday
-2025-04-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,12,2025-04-01,2025,12,Weekday
-2025-04-01,B DIVISION,S Rock,1,Planned ROW Work,4,2025-04-01,2025,4,Weekday
-2025-04-01,B DIVISION,S Rock,1,Police & Medical,2,2025-04-01,2025,2,Weekday
-2025-04-01,B DIVISION,S Rock,1,Infrastructure & Equipment,22,2025-04-01,2025,22,Weekday
-2025-04-01,B DIVISION,S Rock,2,Police & Medical,3,2025-04-01,2025,3,Weekend
-2025-04-01,B DIVISION,S Rock,2,Planned ROW Work,1,2025-04-01,2025,1,Weekend
 2025-05-01,A DIVISION,1,1,Infrastructure & Equipment,848,2025-05-01,2025,848,Weekday
 2025-05-01,A DIVISION,1,1,External Factors,37,2025-05-01,2025,37,Weekday
 2025-05-01,A DIVISION,1,1,Crew Availability,60,2025-05-01,2025,60,Weekday
@@ -15469,23 +14315,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2025-05-01,B DIVISION,R,2,Crew Availability,30,2025-05-01,2025,30,Weekend
 2025-05-01,B DIVISION,R,2,Operating Conditions,15,2025-05-01,2025,15,Weekend
 2025-05-01,B DIVISION,R,2,Planned ROW Work,117,2025-05-01,2025,117,Weekend
-2025-05-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,29,2025-05-01,2025,29,Weekday
-2025-05-01,B DIVISION,S 42nd,2,Police & Medical,1,2025-05-01,2025,1,Weekend
-2025-05-01,B DIVISION,S 42nd,2,Crew Availability,1,2025-05-01,2025,1,Weekend
-2025-05-01,B DIVISION,S Fkln,1,Police & Medical,10,2025-05-01,2025,10,Weekday
-2025-05-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,16,2025-05-01,2025,16,Weekday
-2025-05-01,B DIVISION,S Rock,1,External Factors,104,2025-05-01,2025,104,Weekday
-2025-05-01,B DIVISION,S Rock,1,Crew Availability,2,2025-05-01,2025,2,Weekday
-2025-05-01,B DIVISION,S Rock,1,Police & Medical,9,2025-05-01,2025,9,Weekday
-2025-05-01,B DIVISION,S Rock,1,Planned ROW Work,19,2025-05-01,2025,19,Weekday
-2025-05-01,B DIVISION,S Rock,1,Infrastructure & Equipment,28,2025-05-01,2025,28,Weekday
-2025-05-01,B DIVISION,S Rock,1,Operating Conditions,6,2025-05-01,2025,6,Weekday
-2025-05-01,B DIVISION,S Rock,2,Operating Conditions,4,2025-05-01,2025,4,Weekend
-2025-05-01,B DIVISION,S Rock,2,Crew Availability,1,2025-05-01,2025,1,Weekend
-2025-05-01,B DIVISION,S Rock,2,Planned ROW Work,4,2025-05-01,2025,4,Weekend
-2025-05-01,B DIVISION,S Rock,2,External Factors,61,2025-05-01,2025,61,Weekend
-2025-05-01,B DIVISION,S Rock,2,Infrastructure & Equipment,14,2025-05-01,2025,14,Weekend
-2025-05-01,B DIVISION,S Rock,2,Police & Medical,5,2025-05-01,2025,5,Weekend
 2025-06-01,A DIVISION,1,1,Police & Medical,316,2025-06-01,2025,316,Weekday
 2025-06-01,A DIVISION,1,1,Planned ROW Work,248,2025-06-01,2025,248,Weekday
 2025-06-01,A DIVISION,1,1,Infrastructure & Equipment,511,2025-06-01,2025,511,Weekday
@@ -15709,25 +14538,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2025-06-01,B DIVISION,R,2,Police & Medical,38,2025-06-01,2025,38,Weekend
 2025-06-01,B DIVISION,R,2,Infrastructure & Equipment,51,2025-06-01,2025,51,Weekend
 2025-06-01,B DIVISION,R,2,Planned ROW Work,27,2025-06-01,2025,27,Weekend
-2025-06-01,B DIVISION,S 42nd,1,Police & Medical,4,2025-06-01,2025,4,Weekday
-2025-06-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,88,2025-06-01,2025,88,Weekday
-2025-06-01,B DIVISION,S Fkln,1,Planned ROW Work,6,2025-06-01,2025,6,Weekday
-2025-06-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,26,2025-06-01,2025,26,Weekday
-2025-06-01,B DIVISION,S Fkln,1,Police & Medical,13,2025-06-01,2025,13,Weekday
-2025-06-01,B DIVISION,S Fkln,2,Crew Availability,12,2025-06-01,2025,12,Weekend
-2025-06-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,8,2025-06-01,2025,8,Weekend
-2025-06-01,B DIVISION,S Rock,1,Crew Availability,1,2025-06-01,2025,1,Weekday
-2025-06-01,B DIVISION,S Rock,1,Planned ROW Work,116,2025-06-01,2025,116,Weekday
-2025-06-01,B DIVISION,S Rock,1,Infrastructure & Equipment,17,2025-06-01,2025,17,Weekday
-2025-06-01,B DIVISION,S Rock,1,Police & Medical,8,2025-06-01,2025,8,Weekday
-2025-06-01,B DIVISION,S Rock,1,External Factors,263,2025-06-01,2025,263,Weekday
-2025-06-01,B DIVISION,S Rock,1,Operating Conditions,1,2025-06-01,2025,1,Weekday
-2025-06-01,B DIVISION,S Rock,2,Police & Medical,3,2025-06-01,2025,3,Weekend
-2025-06-01,B DIVISION,S Rock,2,Operating Conditions,6,2025-06-01,2025,6,Weekend
-2025-06-01,B DIVISION,S Rock,2,Planned ROW Work,25,2025-06-01,2025,25,Weekend
-2025-06-01,B DIVISION,S Rock,2,Crew Availability,13,2025-06-01,2025,13,Weekend
-2025-06-01,B DIVISION,S Rock,2,External Factors,111,2025-06-01,2025,111,Weekend
-2025-06-01,B DIVISION,S Rock,2,Infrastructure & Equipment,24,2025-06-01,2025,24,Weekend
 2025-07-01,A DIVISION,1,1,Infrastructure & Equipment,"1,027",2025-07-01,2025,1027,Weekday
 2025-07-01,A DIVISION,1,1,Planned ROW Work,287,2025-07-01,2025,287,Weekday
 2025-07-01,A DIVISION,1,1,External Factors,15,2025-07-01,2025,15,Weekday
@@ -15942,24 +14752,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2025-07-01,B DIVISION,R,2,Operating Conditions,5,2025-07-01,2025,5,Weekend
 2025-07-01,B DIVISION,R,2,Infrastructure & Equipment,39,2025-07-01,2025,39,Weekend
 2025-07-01,B DIVISION,R,2,Crew Availability,28,2025-07-01,2025,28,Weekend
-2025-07-01,B DIVISION,S 42nd,1,Police & Medical,6,2025-07-01,2025,6,Weekday
-2025-07-01,B DIVISION,S 42nd,2,Police & Medical,2,2025-07-01,2025,2,Weekend
-2025-07-01,B DIVISION,S Fkln,1,Planned ROW Work,3,2025-07-01,2025,3,Weekday
-2025-07-01,B DIVISION,S Fkln,1,External Factors,20,2025-07-01,2025,20,Weekday
-2025-07-01,B DIVISION,S Fkln,1,Police & Medical,4,2025-07-01,2025,4,Weekday
-2025-07-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,2,2025-07-01,2025,2,Weekday
-2025-07-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,3,2025-07-01,2025,3,Weekend
-2025-07-01,B DIVISION,S Rock,1,Police & Medical,11,2025-07-01,2025,11,Weekday
-2025-07-01,B DIVISION,S Rock,1,Crew Availability,2,2025-07-01,2025,2,Weekday
-2025-07-01,B DIVISION,S Rock,1,Planned ROW Work,33,2025-07-01,2025,33,Weekday
-2025-07-01,B DIVISION,S Rock,1,External Factors,200,2025-07-01,2025,200,Weekday
-2025-07-01,B DIVISION,S Rock,1,Infrastructure & Equipment,22,2025-07-01,2025,22,Weekday
-2025-07-01,B DIVISION,S Rock,1,Operating Conditions,3,2025-07-01,2025,3,Weekday
-2025-07-01,B DIVISION,S Rock,2,Infrastructure & Equipment,13,2025-07-01,2025,13,Weekend
-2025-07-01,B DIVISION,S Rock,2,External Factors,92,2025-07-01,2025,92,Weekend
-2025-07-01,B DIVISION,S Rock,2,Operating Conditions,8,2025-07-01,2025,8,Weekend
-2025-07-01,B DIVISION,S Rock,2,Police & Medical,23,2025-07-01,2025,23,Weekend
-2025-07-01,B DIVISION,S Rock,2,Planned ROW Work,4,2025-07-01,2025,4,Weekend
 2025-08-01,A DIVISION,1,1,Crew Availability,188,2025-08-01,2025,188,Weekday
 2025-08-01,A DIVISION,1,1,External Factors,16,2025-08-01,2025,16,Weekday
 2025-08-01,A DIVISION,1,1,Police & Medical,226,2025-08-01,2025,226,Weekday
@@ -16180,23 +14972,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2025-08-01,B DIVISION,R,2,Planned ROW Work,44,2025-08-01,2025,44,Weekend
 2025-08-01,B DIVISION,R,2,Crew Availability,33,2025-08-01,2025,33,Weekend
 2025-08-01,B DIVISION,R,2,Operating Conditions,5,2025-08-01,2025,5,Weekend
-2025-08-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,43,2025-08-01,2025,43,Weekday
-2025-08-01,B DIVISION,S 42nd,1,Crew Availability,1,2025-08-01,2025,1,Weekday
-2025-08-01,B DIVISION,S 42nd,2,Crew Availability,1,2025-08-01,2025,1,Weekend
-2025-08-01,B DIVISION,S Fkln,1,Operating Conditions,1,2025-08-01,2025,1,Weekday
-2025-08-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,45,2025-08-01,2025,45,Weekday
-2025-08-01,B DIVISION,S Fkln,2,Planned ROW Work,2,2025-08-01,2025,2,Weekend
-2025-08-01,B DIVISION,S Rock,1,Operating Conditions,1,2025-08-01,2025,1,Weekday
-2025-08-01,B DIVISION,S Rock,1,Planned ROW Work,43,2025-08-01,2025,43,Weekday
-2025-08-01,B DIVISION,S Rock,1,Infrastructure & Equipment,12,2025-08-01,2025,12,Weekday
-2025-08-01,B DIVISION,S Rock,1,External Factors,75,2025-08-01,2025,75,Weekday
-2025-08-01,B DIVISION,S Rock,1,Police & Medical,19,2025-08-01,2025,19,Weekday
-2025-08-01,B DIVISION,S Rock,2,Police & Medical,8,2025-08-01,2025,8,Weekend
-2025-08-01,B DIVISION,S Rock,2,Operating Conditions,2,2025-08-01,2025,2,Weekend
-2025-08-01,B DIVISION,S Rock,2,Crew Availability,7,2025-08-01,2025,7,Weekend
-2025-08-01,B DIVISION,S Rock,2,Planned ROW Work,18,2025-08-01,2025,18,Weekend
-2025-08-01,B DIVISION,S Rock,2,Infrastructure & Equipment,19,2025-08-01,2025,19,Weekend
-2025-08-01,B DIVISION,S Rock,2,External Factors,76,2025-08-01,2025,76,Weekend
 2025-09-01,A DIVISION,1,1,Infrastructure & Equipment,589,2025-09-01,2025,589,Weekday
 2025-09-01,A DIVISION,1,1,Operating Conditions,208,2025-09-01,2025,208,Weekday
 2025-09-01,A DIVISION,1,1,Planned ROW Work,485,2025-09-01,2025,485,Weekday
@@ -16418,23 +15193,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2025-09-01,B DIVISION,R,2,External Factors,1,2025-09-01,2025,1,Weekend
 2025-09-01,B DIVISION,R,2,Operating Conditions,15,2025-09-01,2025,15,Weekend
 2025-09-01,B DIVISION,R,2,Police & Medical,38,2025-09-01,2025,38,Weekend
-2025-09-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,13,2025-09-01,2025,13,Weekday
-2025-09-01,B DIVISION,S 42nd,1,Police & Medical,22,2025-09-01,2025,22,Weekday
-2025-09-01,B DIVISION,S 42nd,2,Police & Medical,2,2025-09-01,2025,2,Weekend
-2025-09-01,B DIVISION,S Fkln,1,Police & Medical,5,2025-09-01,2025,5,Weekday
-2025-09-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,12,2025-09-01,2025,12,Weekend
-2025-09-01,B DIVISION,S Rock,1,Operating Conditions,5,2025-09-01,2025,5,Weekday
-2025-09-01,B DIVISION,S Rock,1,Police & Medical,14,2025-09-01,2025,14,Weekday
-2025-09-01,B DIVISION,S Rock,1,Crew Availability,8,2025-09-01,2025,8,Weekday
-2025-09-01,B DIVISION,S Rock,1,Infrastructure & Equipment,12,2025-09-01,2025,12,Weekday
-2025-09-01,B DIVISION,S Rock,1,External Factors,102,2025-09-01,2025,102,Weekday
-2025-09-01,B DIVISION,S Rock,1,Planned ROW Work,26,2025-09-01,2025,26,Weekday
-2025-09-01,B DIVISION,S Rock,2,Police & Medical,1,2025-09-01,2025,1,Weekend
-2025-09-01,B DIVISION,S Rock,2,Infrastructure & Equipment,3,2025-09-01,2025,3,Weekend
-2025-09-01,B DIVISION,S Rock,2,External Factors,37,2025-09-01,2025,37,Weekend
-2025-09-01,B DIVISION,S Rock,2,Planned ROW Work,6,2025-09-01,2025,6,Weekend
-2025-09-01,B DIVISION,S Rock,2,Crew Availability,3,2025-09-01,2025,3,Weekend
-2025-09-01,B DIVISION,S Rock,2,Operating Conditions,2,2025-09-01,2025,2,Weekend
 2025-10-01,A DIVISION,1,1,External Factors,62,2025-10-01,2025,62,Weekday
 2025-10-01,A DIVISION,1,1,Planned ROW Work,236,2025-10-01,2025,236,Weekday
 2025-10-01,A DIVISION,1,1,Crew Availability,144,2025-10-01,2025,144,Weekday
@@ -16652,24 +15410,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2025-10-01,B DIVISION,R,2,Operating Conditions,14,2025-10-01,2025,14,Weekend
 2025-10-01,B DIVISION,R,2,Planned ROW Work,30,2025-10-01,2025,30,Weekend
 2025-10-01,B DIVISION,R,2,Police & Medical,42,2025-10-01,2025,42,Weekend
-2025-10-01,B DIVISION,S 42nd,1,Crew Availability,2,2025-10-01,2025,2,Weekday
-2025-10-01,B DIVISION,S 42nd,1,Police & Medical,12,2025-10-01,2025,12,Weekday
-2025-10-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,26,2025-10-01,2025,26,Weekday
-2025-10-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,1,2025-10-01,2025,1,Weekend
-2025-10-01,B DIVISION,S 42nd,2,Crew Availability,2,2025-10-01,2025,2,Weekend
-2025-10-01,B DIVISION,S Fkln,1,Police & Medical,2,2025-10-01,2025,2,Weekday
-2025-10-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,4,2025-10-01,2025,4,Weekday
-2025-10-01,B DIVISION,S Fkln,1,Planned ROW Work,3,2025-10-01,2025,3,Weekday
-2025-10-01,B DIVISION,S Fkln,2,Planned ROW Work,6,2025-10-01,2025,6,Weekend
-2025-10-01,B DIVISION,S Fkln,2,Police & Medical,12,2025-10-01,2025,12,Weekend
-2025-10-01,B DIVISION,S Rock,1,Police & Medical,4,2025-10-01,2025,4,Weekday
-2025-10-01,B DIVISION,S Rock,1,Operating Conditions,11,2025-10-01,2025,11,Weekday
-2025-10-01,B DIVISION,S Rock,1,External Factors,77,2025-10-01,2025,77,Weekday
-2025-10-01,B DIVISION,S Rock,1,Planned ROW Work,30,2025-10-01,2025,30,Weekday
-2025-10-01,B DIVISION,S Rock,1,Infrastructure & Equipment,10,2025-10-01,2025,10,Weekday
-2025-10-01,B DIVISION,S Rock,2,Police & Medical,1,2025-10-01,2025,1,Weekend
-2025-10-01,B DIVISION,S Rock,2,Planned ROW Work,3,2025-10-01,2025,3,Weekend
-2025-10-01,B DIVISION,S Rock,2,External Factors,7,2025-10-01,2025,7,Weekend
 2025-11-01,A DIVISION,1,1,Planned ROW Work,171,2025-11-01,2025,171,Weekday
 2025-11-01,A DIVISION,1,1,Infrastructure & Equipment,423,2025-11-01,2025,423,Weekday
 2025-11-01,A DIVISION,1,1,Crew Availability,202,2025-11-01,2025,202,Weekday
@@ -16888,25 +15628,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2025-11-01,B DIVISION,R,2,Infrastructure & Equipment,52,2025-11-01,2025,52,Weekend
 2025-11-01,B DIVISION,R,2,Police & Medical,51,2025-11-01,2025,51,Weekend
 2025-11-01,B DIVISION,R,2,Planned ROW Work,43,2025-11-01,2025,43,Weekend
-2025-11-01,B DIVISION,S 42nd,1,Police & Medical,9,2025-11-01,2025,9,Weekday
-2025-11-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,2,2025-11-01,2025,2,Weekday
-2025-11-01,B DIVISION,S 42nd,1,Crew Availability,1,2025-11-01,2025,1,Weekday
-2025-11-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,21,2025-11-01,2025,21,Weekend
-2025-11-01,B DIVISION,S Fkln,1,Planned ROW Work,8,2025-11-01,2025,8,Weekday
-2025-11-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,3,2025-11-01,2025,3,Weekday
-2025-11-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,4,2025-11-01,2025,4,Weekend
-2025-11-01,B DIVISION,S Fkln,2,Planned ROW Work,5,2025-11-01,2025,5,Weekend
-2025-11-01,B DIVISION,S Rock,1,Planned ROW Work,23,2025-11-01,2025,23,Weekday
-2025-11-01,B DIVISION,S Rock,1,Infrastructure & Equipment,26,2025-11-01,2025,26,Weekday
-2025-11-01,B DIVISION,S Rock,1,External Factors,62,2025-11-01,2025,62,Weekday
-2025-11-01,B DIVISION,S Rock,1,Operating Conditions,1,2025-11-01,2025,1,Weekday
-2025-11-01,B DIVISION,S Rock,1,Crew Availability,6,2025-11-01,2025,6,Weekday
-2025-11-01,B DIVISION,S Rock,1,Police & Medical,12,2025-11-01,2025,12,Weekday
-2025-11-01,B DIVISION,S Rock,2,Infrastructure & Equipment,13,2025-11-01,2025,13,Weekend
-2025-11-01,B DIVISION,S Rock,2,External Factors,22,2025-11-01,2025,22,Weekend
-2025-11-01,B DIVISION,S Rock,2,Police & Medical,4,2025-11-01,2025,4,Weekend
-2025-11-01,B DIVISION,S Rock,2,Planned ROW Work,7,2025-11-01,2025,7,Weekend
-2025-11-01,B DIVISION,S Rock,2,Operating Conditions,1,2025-11-01,2025,1,Weekend
 2025-12-01,A DIVISION,1,1,Crew Availability,231,2025-12-01,2025,231,Weekday
 2025-12-01,A DIVISION,1,1,Planned ROW Work,221,2025-12-01,2025,221,Weekday
 2025-12-01,A DIVISION,1,1,Infrastructure & Equipment,701,2025-12-01,2025,701,Weekday
@@ -17141,26 +15862,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2025-12-01,B DIVISION,R,2,Planned ROW Work,44,2025-12-01,2025,44,Weekend
 2025-12-01,B DIVISION,R,2,Operating Conditions,21,2025-12-01,2025,21,Weekend
 2025-12-01,B DIVISION,R,2,Crew Availability,32,2025-12-01,2025,32,Weekend
-2025-12-01,B DIVISION,S 42nd,1,Police & Medical,9,2025-12-01,2025,9,Weekday
-2025-12-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,11,2025-12-01,2025,11,Weekday
-2025-12-01,B DIVISION,S Fkln,1,Crew Availability,2,2025-12-01,2025,2,Weekday
-2025-12-01,B DIVISION,S Fkln,1,Police & Medical,23,2025-12-01,2025,23,Weekday
-2025-12-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,39,2025-12-01,2025,39,Weekday
-2025-12-01,B DIVISION,S Fkln,1,External Factors,14,2025-12-01,2025,14,Weekday
-2025-12-01,B DIVISION,S Fkln,2,Crew Availability,3,2025-12-01,2025,3,Weekend
-2025-12-01,B DIVISION,S Fkln,2,Police & Medical,4,2025-12-01,2025,4,Weekend
-2025-12-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,7,2025-12-01,2025,7,Weekend
-2025-12-01,B DIVISION,S Fkln,2,Planned ROW Work,6,2025-12-01,2025,6,Weekend
-2025-12-01,B DIVISION,S Rock,1,External Factors,74,2025-12-01,2025,74,Weekday
-2025-12-01,B DIVISION,S Rock,1,Infrastructure & Equipment,76,2025-12-01,2025,76,Weekday
-2025-12-01,B DIVISION,S Rock,1,Operating Conditions,6,2025-12-01,2025,6,Weekday
-2025-12-01,B DIVISION,S Rock,1,Planned ROW Work,14,2025-12-01,2025,14,Weekday
-2025-12-01,B DIVISION,S Rock,1,Police & Medical,20,2025-12-01,2025,20,Weekday
-2025-12-01,B DIVISION,S Rock,2,Police & Medical,4,2025-12-01,2025,4,Weekend
-2025-12-01,B DIVISION,S Rock,2,External Factors,28,2025-12-01,2025,28,Weekend
-2025-12-01,B DIVISION,S Rock,2,Operating Conditions,8,2025-12-01,2025,8,Weekend
-2025-12-01,B DIVISION,S Rock,2,Planned ROW Work,8,2025-12-01,2025,8,Weekend
-2025-12-01,B DIVISION,S Rock,2,Infrastructure & Equipment,9,2025-12-01,2025,9,Weekend
 2026-01-01,A DIVISION,1,1,Planned ROW Work,124,2026-01-01,2026,124,Weekday
 2026-01-01,A DIVISION,1,1,External Factors,137,2026-01-01,2026,137,Weekday
 2026-01-01,A DIVISION,1,1,Police & Medical,351,2026-01-01,2026,351,Weekday
@@ -17389,26 +16090,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2026-01-01,B DIVISION,R,2,Police & Medical,68,2026-01-01,2026,68,Weekend
 2026-01-01,B DIVISION,R,2,Crew Availability,25,2026-01-01,2026,25,Weekend
 2026-01-01,B DIVISION,R,2,Infrastructure & Equipment,17,2026-01-01,2026,17,Weekend
-2026-01-01,B DIVISION,S 42nd,1,Police & Medical,14,2026-01-01,2026,14,Weekday
-2026-01-01,B DIVISION,S 42nd,1,Crew Availability,2,2026-01-01,2026,2,Weekday
-2026-01-01,B DIVISION,S 42nd,2,Police & Medical,4,2026-01-01,2026,4,Weekend
-2026-01-01,B DIVISION,S 42nd,2,Crew Availability,2,2026-01-01,2026,2,Weekend
-2026-01-01,B DIVISION,S Fkln,1,Police & Medical,2,2026-01-01,2026,2,Weekday
-2026-01-01,B DIVISION,S Fkln,1,Planned ROW Work,8,2026-01-01,2026,8,Weekday
-2026-01-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,37,2026-01-01,2026,37,Weekday
-2026-01-01,B DIVISION,S Fkln,1,Crew Availability,4,2026-01-01,2026,4,Weekday
-2026-01-01,B DIVISION,S Fkln,2,Police & Medical,4,2026-01-01,2026,4,Weekend
-2026-01-01,B DIVISION,S Rock,1,Operating Conditions,4,2026-01-01,2026,4,Weekday
-2026-01-01,B DIVISION,S Rock,1,Planned ROW Work,15,2026-01-01,2026,15,Weekday
-2026-01-01,B DIVISION,S Rock,1,External Factors,32,2026-01-01,2026,32,Weekday
-2026-01-01,B DIVISION,S Rock,1,Crew Availability,1,2026-01-01,2026,1,Weekday
-2026-01-01,B DIVISION,S Rock,1,Police & Medical,10,2026-01-01,2026,10,Weekday
-2026-01-01,B DIVISION,S Rock,1,Infrastructure & Equipment,23,2026-01-01,2026,23,Weekday
-2026-01-01,B DIVISION,S Rock,2,Planned ROW Work,4,2026-01-01,2026,4,Weekend
-2026-01-01,B DIVISION,S Rock,2,Operating Conditions,1,2026-01-01,2026,1,Weekend
-2026-01-01,B DIVISION,S Rock,2,External Factors,48,2026-01-01,2026,48,Weekend
-2026-01-01,B DIVISION,S Rock,2,Police & Medical,3,2026-01-01,2026,3,Weekend
-2026-01-01,B DIVISION,S Rock,2,Infrastructure & Equipment,16,2026-01-01,2026,16,Weekend
 2026-02-01,A DIVISION,1,1,Police & Medical,304,2026-02-01,2026,304,Weekday
 2026-02-01,A DIVISION,1,1,Operating Conditions,144,2026-02-01,2026,144,Weekday
 2026-02-01,A DIVISION,1,1,Crew Availability,218,2026-02-01,2026,218,Weekday
@@ -17636,25 +16317,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2026-02-01,B DIVISION,R,2,Planned ROW Work,26,2026-02-01,2026,26,Weekend
 2026-02-01,B DIVISION,R,2,Crew Availability,7,2026-02-01,2026,7,Weekend
 2026-02-01,B DIVISION,R,2,Infrastructure & Equipment,27,2026-02-01,2026,27,Weekend
-2026-02-01,B DIVISION,S 42nd,1,Police & Medical,2,2026-02-01,2026,2,Weekday
-2026-02-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,4,2026-02-01,2026,4,Weekday
-2026-02-01,B DIVISION,S 42nd,1,Crew Availability,1,2026-02-01,2026,1,Weekday
-2026-02-01,B DIVISION,S 42nd,2,Police & Medical,4,2026-02-01,2026,4,Weekend
-2026-02-01,B DIVISION,S Fkln,1,Planned ROW Work,1,2026-02-01,2026,1,Weekday
-2026-02-01,B DIVISION,S Fkln,1,Police & Medical,1,2026-02-01,2026,1,Weekday
-2026-02-01,B DIVISION,S Fkln,1,Crew Availability,1,2026-02-01,2026,1,Weekday
-2026-02-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,3,2026-02-01,2026,3,Weekday
-2026-02-01,B DIVISION,S Fkln,2,Police & Medical,6,2026-02-01,2026,6,Weekend
-2026-02-01,B DIVISION,S Rock,1,Operating Conditions,1,2026-02-01,2026,1,Weekday
-2026-02-01,B DIVISION,S Rock,1,Police & Medical,3,2026-02-01,2026,3,Weekday
-2026-02-01,B DIVISION,S Rock,1,Infrastructure & Equipment,17,2026-02-01,2026,17,Weekday
-2026-02-01,B DIVISION,S Rock,1,External Factors,98,2026-02-01,2026,98,Weekday
-2026-02-01,B DIVISION,S Rock,1,Crew Availability,8,2026-02-01,2026,8,Weekday
-2026-02-01,B DIVISION,S Rock,1,Planned ROW Work,2,2026-02-01,2026,2,Weekday
-2026-02-01,B DIVISION,S Rock,2,Infrastructure & Equipment,4,2026-02-01,2026,4,Weekend
-2026-02-01,B DIVISION,S Rock,2,Planned ROW Work,4,2026-02-01,2026,4,Weekend
-2026-02-01,B DIVISION,S Rock,2,Police & Medical,5,2026-02-01,2026,5,Weekend
-2026-02-01,B DIVISION,S Rock,2,External Factors,23,2026-02-01,2026,23,Weekend
 2026-03-01,A DIVISION,1,1,Crew Availability,141,2026-03-01,2026,141,Weekday
 2026-03-01,A DIVISION,1,1,External Factors,11,2026-03-01,2026,11,Weekday
 2026-03-01,A DIVISION,1,1,Planned ROW Work,170,2026-03-01,2026,170,Weekday
@@ -17869,22 +16531,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2026-03-01,B DIVISION,R,2,Police & Medical,36,2026-03-01,2026,36,Weekend
 2026-03-01,B DIVISION,R,2,Crew Availability,18,2026-03-01,2026,18,Weekend
 2026-03-01,B DIVISION,R,2,Operating Conditions,5,2026-03-01,2026,5,Weekend
-2026-03-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,1,2026-03-01,2026,1,Weekday
-2026-03-01,B DIVISION,S 42nd,1,Police & Medical,4,2026-03-01,2026,4,Weekday
-2026-03-01,B DIVISION,S 42nd,2,Police & Medical,2,2026-03-01,2026,2,Weekend
-2026-03-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,30,2026-03-01,2026,30,Weekday
-2026-03-01,B DIVISION,S Fkln,1,External Factors,1,2026-03-01,2026,1,Weekday
-2026-03-01,B DIVISION,S Fkln,1,Police & Medical,4,2026-03-01,2026,4,Weekday
-2026-03-01,B DIVISION,S Fkln,2,Crew Availability,4,2026-03-01,2026,4,Weekend
-2026-03-01,B DIVISION,S Rock,1,Planned ROW Work,30,2026-03-01,2026,30,Weekday
-2026-03-01,B DIVISION,S Rock,1,External Factors,43,2026-03-01,2026,43,Weekday
-2026-03-01,B DIVISION,S Rock,1,Infrastructure & Equipment,28,2026-03-01,2026,28,Weekday
-2026-03-01,B DIVISION,S Rock,1,Police & Medical,13,2026-03-01,2026,13,Weekday
-2026-03-01,B DIVISION,S Rock,1,Operating Conditions,1,2026-03-01,2026,1,Weekday
-2026-03-01,B DIVISION,S Rock,2,Police & Medical,3,2026-03-01,2026,3,Weekend
-2026-03-01,B DIVISION,S Rock,2,External Factors,24,2026-03-01,2026,24,Weekend
-2026-03-01,B DIVISION,S Rock,2,Infrastructure & Equipment,2,2026-03-01,2026,2,Weekend
-2026-03-01,B DIVISION,S Rock,2,Planned ROW Work,3,2026-03-01,2026,3,Weekend
 2026-04-01,A DIVISION,1,1,Planned ROW Work,156,2026-04-01,2026,156,Weekday
 2026-04-01,A DIVISION,1,1,External Factors,9,2026-04-01,2026,9,Weekday
 2026-04-01,A DIVISION,1,1,Infrastructure & Equipment,588,2026-04-01,2026,588,Weekday
@@ -18105,18 +16751,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2026-04-01,B DIVISION,R,2,Police & Medical,72,2026-04-01,2026,72,Weekend
 2026-04-01,B DIVISION,R,2,Planned ROW Work,38,2026-04-01,2026,38,Weekend
 2026-04-01,B DIVISION,R,2,Operating Conditions,18,2026-04-01,2026,18,Weekend
-2026-04-01,B DIVISION,S 42nd,1,Operating Conditions,1,2026-04-01,2026,1,Weekday
-2026-04-01,B DIVISION,S 42nd,1,Police & Medical,5,2026-04-01,2026,5,Weekday
-2026-04-01,B DIVISION,S Fkln,1,Planned ROW Work,2,2026-04-01,2026,2,Weekday
-2026-04-01,B DIVISION,S Rock,1,Infrastructure & Equipment,53,2026-04-01,2026,53,Weekday
-2026-04-01,B DIVISION,S Rock,1,Planned ROW Work,66,2026-04-01,2026,66,Weekday
-2026-04-01,B DIVISION,S Rock,1,Police & Medical,35,2026-04-01,2026,35,Weekday
-2026-04-01,B DIVISION,S Rock,1,External Factors,71,2026-04-01,2026,71,Weekday
-2026-04-01,B DIVISION,S Rock,1,Crew Availability,8,2026-04-01,2026,8,Weekday
-2026-04-01,B DIVISION,S Rock,1,Operating Conditions,3,2026-04-01,2026,3,Weekday
-2026-04-01,B DIVISION,S Rock,2,Planned ROW Work,4,2026-04-01,2026,4,Weekend
-2026-04-01,B DIVISION,S Rock,2,External Factors,2,2026-04-01,2026,2,Weekend
-2026-04-01,B DIVISION,S Rock,2,Operating Conditions,1,2026-04-01,2026,1,Weekend
 2026-05-01,A DIVISION,1,1,Crew Availability,420,2026-05-01,2026,420,Weekday
 2026-05-01,A DIVISION,1,1,Planned ROW Work,178,2026-05-01,2026,178,Weekday
 2026-05-01,A DIVISION,1,1,Operating Conditions,145,2026-05-01,2026,145,Weekday
@@ -18337,23 +16971,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2026-05-01,B DIVISION,R,2,Infrastructure & Equipment,38,2026-05-01,2026,38,Weekend
 2026-05-01,B DIVISION,R,2,Operating Conditions,12,2026-05-01,2026,12,Weekend
 2026-05-01,B DIVISION,R,2,Planned ROW Work,113,2026-05-01,2026,113,Weekend
-2026-05-01,B DIVISION,S 42nd,1,Operating Conditions,3,2026-05-01,2026,3,Weekday
-2026-05-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,58,2026-05-01,2026,58,Weekday
-2026-05-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,15,2026-05-01,2026,15,Weekend
-2026-05-01,B DIVISION,S Fkln,1,Planned ROW Work,6,2026-05-01,2026,6,Weekday
-2026-05-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,12,2026-05-01,2026,12,Weekday
-2026-05-01,B DIVISION,S Fkln,1,Police & Medical,9,2026-05-01,2026,9,Weekday
-2026-05-01,B DIVISION,S Rock,1,Planned ROW Work,24,2026-05-01,2026,24,Weekday
-2026-05-01,B DIVISION,S Rock,1,External Factors,44,2026-05-01,2026,44,Weekday
-2026-05-01,B DIVISION,S Rock,1,Crew Availability,1,2026-05-01,2026,1,Weekday
-2026-05-01,B DIVISION,S Rock,1,Infrastructure & Equipment,22,2026-05-01,2026,22,Weekday
-2026-05-01,B DIVISION,S Rock,1,Police & Medical,6,2026-05-01,2026,6,Weekday
-2026-05-01,B DIVISION,S Rock,2,Infrastructure & Equipment,40,2026-05-01,2026,40,Weekend
-2026-05-01,B DIVISION,S Rock,2,Operating Conditions,6,2026-05-01,2026,6,Weekend
-2026-05-01,B DIVISION,S Rock,2,Police & Medical,6,2026-05-01,2026,6,Weekend
-2026-05-01,B DIVISION,S Rock,2,External Factors,17,2026-05-01,2026,17,Weekend
-2026-05-01,B DIVISION,S Rock,2,Crew Availability,2,2026-05-01,2026,2,Weekend
-2026-05-01,B DIVISION,S Rock,2,Planned ROW Work,14,2026-05-01,2026,14,Weekend
 2026-06-01,A DIVISION,1,1,Infrastructure & Equipment,334,2026-06-01,2026,334,Weekday
 2026-06-01,A DIVISION,1,1,Crew Availability,406,2026-06-01,2026,406,Weekday
 2026-06-01,A DIVISION,1,1,External Factors,22,2026-06-01,2026,22,Weekday
@@ -18580,26 +17197,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2026-06-01,B DIVISION,R,2,Planned ROW Work,119,2026-06-01,2026,119,Weekend
 2026-06-01,B DIVISION,R,2,Operating Conditions,6,2026-06-01,2026,6,Weekend
 2026-06-01,B DIVISION,R,2,External Factors,1,2026-06-01,2026,1,Weekend
-2026-06-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,10,2026-06-01,2026,10,Weekday
-2026-06-01,B DIVISION,S 42nd,1,External Factors,4,2026-06-01,2026,4,Weekday
-2026-06-01,B DIVISION,S 42nd,1,Police & Medical,1,2026-06-01,2026,1,Weekday
-2026-06-01,B DIVISION,S 42nd,2,Police & Medical,2,2026-06-01,2026,2,Weekend
-2026-06-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,2,2026-06-01,2026,2,Weekend
-2026-06-01,B DIVISION,S Fkln,1,Police & Medical,3,2026-06-01,2026,3,Weekday
-2026-06-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,21,2026-06-01,2026,21,Weekday
-2026-06-01,B DIVISION,S Fkln,1,Planned ROW Work,2,2026-06-01,2026,2,Weekday
-2026-06-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,20,2026-06-01,2026,20,Weekend
-2026-06-01,B DIVISION,S Rock,1,External Factors,58,2026-06-01,2026,58,Weekday
-2026-06-01,B DIVISION,S Rock,1,Infrastructure & Equipment,19,2026-06-01,2026,19,Weekday
-2026-06-01,B DIVISION,S Rock,1,Operating Conditions,4,2026-06-01,2026,4,Weekday
-2026-06-01,B DIVISION,S Rock,1,Crew Availability,2,2026-06-01,2026,2,Weekday
-2026-06-01,B DIVISION,S Rock,1,Planned ROW Work,35,2026-06-01,2026,35,Weekday
-2026-06-01,B DIVISION,S Rock,1,Police & Medical,6,2026-06-01,2026,6,Weekday
-2026-06-01,B DIVISION,S Rock,2,Planned ROW Work,7,2026-06-01,2026,7,Weekend
-2026-06-01,B DIVISION,S Rock,2,Police & Medical,5,2026-06-01,2026,5,Weekend
-2026-06-01,B DIVISION,S Rock,2,Infrastructure & Equipment,18,2026-06-01,2026,18,Weekend
-2026-06-01,B DIVISION,S Rock,2,Operating Conditions,2,2026-06-01,2026,2,Weekend
-2026-06-01,B DIVISION,S Rock,2,External Factors,18,2026-06-01,2026,18,Weekend
 2026-07-01,A DIVISION,1,1,Crew Availability,208,2026-07-01,2026,208,Weekday
 2026-07-01,A DIVISION,1,1,Planned ROW Work,387,2026-07-01,2026,387,Weekday
 2026-07-01,A DIVISION,1,1,Police & Medical,338,2026-07-01,2026,338,Weekday
@@ -18823,25 +17420,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2026-07-01,B DIVISION,R,2,External Factors,6,2026-07-01,2026,6,Weekend
 2026-07-01,B DIVISION,R,2,Police & Medical,21,2026-07-01,2026,21,Weekend
 2026-07-01,B DIVISION,R,2,Operating Conditions,12,2026-07-01,2026,12,Weekend
-2026-07-01,B DIVISION,S 42nd,1,Crew Availability,1,2026-07-01,2026,1,Weekday
-2026-07-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,42,2026-07-01,2026,42,Weekday
-2026-07-01,B DIVISION,S 42nd,1,Police & Medical,4,2026-07-01,2026,4,Weekday
-2026-07-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,23,2026-07-01,2026,23,Weekday
-2026-07-01,B DIVISION,S Fkln,1,Police & Medical,3,2026-07-01,2026,3,Weekday
-2026-07-01,B DIVISION,S Fkln,1,Planned ROW Work,6,2026-07-01,2026,6,Weekday
-2026-07-01,B DIVISION,S Fkln,2,External Factors,32,2026-07-01,2026,32,Weekend
-2026-07-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,24,2026-07-01,2026,24,Weekend
-2026-07-01,B DIVISION,S Rock,1,Crew Availability,2,2026-07-01,2026,2,Weekday
-2026-07-01,B DIVISION,S Rock,1,External Factors,56,2026-07-01,2026,56,Weekday
-2026-07-01,B DIVISION,S Rock,1,Infrastructure & Equipment,34,2026-07-01,2026,34,Weekday
-2026-07-01,B DIVISION,S Rock,1,Planned ROW Work,50,2026-07-01,2026,50,Weekday
-2026-07-01,B DIVISION,S Rock,1,Operating Conditions,2,2026-07-01,2026,2,Weekday
-2026-07-01,B DIVISION,S Rock,1,Police & Medical,36,2026-07-01,2026,36,Weekday
-2026-07-01,B DIVISION,S Rock,2,Infrastructure & Equipment,48,2026-07-01,2026,48,Weekend
-2026-07-01,B DIVISION,S Rock,2,Planned ROW Work,7,2026-07-01,2026,7,Weekend
-2026-07-01,B DIVISION,S Rock,2,Operating Conditions,3,2026-07-01,2026,3,Weekend
-2026-07-01,B DIVISION,S Rock,2,External Factors,16,2026-07-01,2026,16,Weekend
-2026-07-01,B DIVISION,S Rock,2,Police & Medical,5,2026-07-01,2026,5,Weekend
 2026-08-01,A DIVISION,1,1,Police & Medical,261,2026-08-01,2026,261,Weekday
 2026-08-01,A DIVISION,1,1,Crew Availability,115,2026-08-01,2026,115,Weekday
 2026-08-01,A DIVISION,1,1,Operating Conditions,134,2026-08-01,2026,134,Weekday
@@ -19062,25 +17640,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2026-08-01,B DIVISION,R,2,External Factors,3,2026-08-01,2026,3,Weekend
 2026-08-01,B DIVISION,R,2,Operating Conditions,41,2026-08-01,2026,41,Weekend
 2026-08-01,B DIVISION,R,2,Crew Availability,99,2026-08-01,2026,99,Weekend
-2026-08-01,B DIVISION,S 42nd,1,Crew Availability,1,2026-08-01,2026,1,Weekday
-2026-08-01,B DIVISION,S 42nd,1,Police & Medical,7,2026-08-01,2026,7,Weekday
-2026-08-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,27,2026-08-01,2026,27,Weekday
-2026-08-01,B DIVISION,S Fkln,1,Operating Conditions,2,2026-08-01,2026,2,Weekday
-2026-08-01,B DIVISION,S Fkln,1,Planned ROW Work,5,2026-08-01,2026,5,Weekday
-2026-08-01,B DIVISION,S Fkln,1,Police & Medical,12,2026-08-01,2026,12,Weekday
-2026-08-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,18,2026-08-01,2026,18,Weekend
-2026-08-01,B DIVISION,S Rock,1,Operating Conditions,1,2026-08-01,2026,1,Weekday
-2026-08-01,B DIVISION,S Rock,1,Infrastructure & Equipment,28,2026-08-01,2026,28,Weekday
-2026-08-01,B DIVISION,S Rock,1,Police & Medical,11,2026-08-01,2026,11,Weekday
-2026-08-01,B DIVISION,S Rock,1,Planned ROW Work,43,2026-08-01,2026,43,Weekday
-2026-08-01,B DIVISION,S Rock,1,Crew Availability,2,2026-08-01,2026,2,Weekday
-2026-08-01,B DIVISION,S Rock,1,External Factors,38,2026-08-01,2026,38,Weekday
-2026-08-01,B DIVISION,S Rock,2,External Factors,41,2026-08-01,2026,41,Weekend
-2026-08-01,B DIVISION,S Rock,2,Planned ROW Work,20,2026-08-01,2026,20,Weekend
-2026-08-01,B DIVISION,S Rock,2,Crew Availability,6,2026-08-01,2026,6,Weekend
-2026-08-01,B DIVISION,S Rock,2,Police & Medical,14,2026-08-01,2026,14,Weekend
-2026-08-01,B DIVISION,S Rock,2,Infrastructure & Equipment,14,2026-08-01,2026,14,Weekend
-2026-08-01,B DIVISION,S Rock,2,Operating Conditions,1,2026-08-01,2026,1,Weekend
 2026-09-01,A DIVISION,1,1,Police & Medical,303,2026-09-01,2026,303,Weekday
 2026-09-01,A DIVISION,1,1,Infrastructure & Equipment,790,2026-09-01,2026,790,Weekday
 2026-09-01,A DIVISION,1,1,External Factors,6,2026-09-01,2026,6,Weekday
@@ -19299,28 +17858,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2026-09-01,B DIVISION,R,2,Planned ROW Work,121,2026-09-01,2026,121,Weekend
 2026-09-01,B DIVISION,R,2,Police & Medical,56,2026-09-01,2026,56,Weekend
 2026-09-01,B DIVISION,R,2,Operating Conditions,21,2026-09-01,2026,21,Weekend
-2026-09-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,72,2026-09-01,2026,72,Weekday
-2026-09-01,B DIVISION,S 42nd,1,Police & Medical,26,2026-09-01,2026,26,Weekday
-2026-09-01,B DIVISION,S 42nd,2,Infrastructure & Equipment,4,2026-09-01,2026,4,Weekend
-2026-09-01,B DIVISION,S 42nd,2,Police & Medical,2,2026-09-01,2026,2,Weekend
-2026-09-01,B DIVISION,S Fkln,1,External Factors,6,2026-09-01,2026,6,Weekday
-2026-09-01,B DIVISION,S Fkln,1,Crew Availability,12,2026-09-01,2026,12,Weekday
-2026-09-01,B DIVISION,S Fkln,1,Police & Medical,3,2026-09-01,2026,3,Weekday
-2026-09-01,B DIVISION,S Fkln,1,Planned ROW Work,9,2026-09-01,2026,9,Weekday
-2026-09-01,B DIVISION,S Fkln,1,Operating Conditions,1,2026-09-01,2026,1,Weekday
-2026-09-01,B DIVISION,S Fkln,2,Police & Medical,58,2026-09-01,2026,58,Weekend
-2026-09-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,8,2026-09-01,2026,8,Weekend
-2026-09-01,B DIVISION,S Fkln,2,Crew Availability,12,2026-09-01,2026,12,Weekend
-2026-09-01,B DIVISION,S Fkln,2,External Factors,12,2026-09-01,2026,12,Weekend
-2026-09-01,B DIVISION,S Rock,1,Planned ROW Work,85,2026-09-01,2026,85,Weekday
-2026-09-01,B DIVISION,S Rock,1,External Factors,40,2026-09-01,2026,40,Weekday
-2026-09-01,B DIVISION,S Rock,1,Police & Medical,4,2026-09-01,2026,4,Weekday
-2026-09-01,B DIVISION,S Rock,1,Infrastructure & Equipment,15,2026-09-01,2026,15,Weekday
-2026-09-01,B DIVISION,S Rock,2,Police & Medical,6,2026-09-01,2026,6,Weekend
-2026-09-01,B DIVISION,S Rock,2,Planned ROW Work,8,2026-09-01,2026,8,Weekend
-2026-09-01,B DIVISION,S Rock,2,Operating Conditions,2,2026-09-01,2026,2,Weekend
-2026-09-01,B DIVISION,S Rock,2,External Factors,5,2026-09-01,2026,5,Weekend
-2026-09-01,B DIVISION,S Rock,2,Infrastructure & Equipment,2,2026-09-01,2026,2,Weekend
 2026-10-01,A DIVISION,1,1,External Factors,52,2026-10-01,2026,52,Weekday
 2026-10-01,A DIVISION,1,1,Crew Availability,91,2026-10-01,2026,91,Weekday
 2026-10-01,A DIVISION,1,1,Infrastructure & Equipment,671,2026-10-01,2026,671,Weekday
@@ -19533,20 +18070,6 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2026-10-01,B DIVISION,R,2,Planned ROW Work,78,2026-10-01,2026,78,Weekend
 2026-10-01,B DIVISION,R,2,Operating Conditions,11,2026-10-01,2026,11,Weekend
 2026-10-01,B DIVISION,R,2,Crew Availability,28,2026-10-01,2026,28,Weekend
-2026-10-01,B DIVISION,S Fkln,1,Police & Medical,11,2026-10-01,2026,11,Weekday
-2026-10-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,1,2026-10-01,2026,1,Weekday
-2026-10-01,B DIVISION,S Fkln,1,Planned ROW Work,3,2026-10-01,2026,3,Weekday
-2026-10-01,B DIVISION,S Fkln,2,Police & Medical,3,2026-10-01,2026,3,Weekend
-2026-10-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,1,2026-10-01,2026,1,Weekend
-2026-10-01,B DIVISION,S Rock,1,External Factors,80,2026-10-01,2026,80,Weekday
-2026-10-01,B DIVISION,S Rock,1,Planned ROW Work,78,2026-10-01,2026,78,Weekday
-2026-10-01,B DIVISION,S Rock,1,Operating Conditions,2,2026-10-01,2026,2,Weekday
-2026-10-01,B DIVISION,S Rock,1,Police & Medical,2,2026-10-01,2026,2,Weekday
-2026-10-01,B DIVISION,S Rock,1,Infrastructure & Equipment,30,2026-10-01,2026,30,Weekday
-2026-10-01,B DIVISION,S Rock,2,Infrastructure & Equipment,6,2026-10-01,2026,6,Weekend
-2026-10-01,B DIVISION,S Rock,2,Planned ROW Work,25,2026-10-01,2026,25,Weekend
-2026-10-01,B DIVISION,S Rock,2,Police & Medical,4,2026-10-01,2026,4,Weekend
-2026-10-01,B DIVISION,S Rock,2,External Factors,25,2026-10-01,2026,25,Weekend
 2026-11-01,A DIVISION,1,1,Police & Medical,340,2026-11-01,2026,340,Weekday
 2026-11-01,A DIVISION,1,1,Planned ROW Work,265,2026-11-01,2026,265,Weekday
 2026-11-01,A DIVISION,1,1,External Factors,22,2026-11-01,2026,22,Weekday
@@ -19771,25 +18294,3 @@ month,division,line,day_type,reporting_category,delays,month_date,year,delays_cl
 2026-11-01,B DIVISION,R,2,Infrastructure & Equipment,78,2026-11-01,2026,78,Weekend
 2026-11-01,B DIVISION,R,2,Police & Medical,51,2026-11-01,2026,51,Weekend
 2026-11-01,B DIVISION,R,2,Planned ROW Work,93,2026-11-01,2026,93,Weekend
-2026-11-01,B DIVISION,S 42nd,1,Infrastructure & Equipment,121,2026-11-01,2026,121,Weekday
-2026-11-01,B DIVISION,S 42nd,1,Police & Medical,20,2026-11-01,2026,20,Weekday
-2026-11-01,B DIVISION,S 42nd,1,Planned ROW Work,1,2026-11-01,2026,1,Weekday
-2026-11-01,B DIVISION,S 42nd,2,Police & Medical,7,2026-11-01,2026,7,Weekend
-2026-11-01,B DIVISION,S 42nd,2,Crew Availability,4,2026-11-01,2026,4,Weekend
-2026-11-01,B DIVISION,S Fkln,1,Planned ROW Work,1,2026-11-01,2026,1,Weekday
-2026-11-01,B DIVISION,S Fkln,1,Infrastructure & Equipment,15,2026-11-01,2026,15,Weekday
-2026-11-01,B DIVISION,S Fkln,1,Police & Medical,3,2026-11-01,2026,3,Weekday
-2026-11-01,B DIVISION,S Fkln,2,Infrastructure & Equipment,26,2026-11-01,2026,26,Weekend
-2026-11-01,B DIVISION,S Fkln,2,External Factors,14,2026-11-01,2026,14,Weekend
-2026-11-01,B DIVISION,S Fkln,2,Police & Medical,8,2026-11-01,2026,8,Weekend
-2026-11-01,B DIVISION,S Rock,1,Operating Conditions,1,2026-11-01,2026,1,Weekday
-2026-11-01,B DIVISION,S Rock,1,Police & Medical,5,2026-11-01,2026,5,Weekday
-2026-11-01,B DIVISION,S Rock,1,Planned ROW Work,60,2026-11-01,2026,60,Weekday
-2026-11-01,B DIVISION,S Rock,1,Infrastructure & Equipment,36,2026-11-01,2026,36,Weekday
-2026-11-01,B DIVISION,S Rock,1,Crew Availability,1,2026-11-01,2026,1,Weekday
-2026-11-01,B DIVISION,S Rock,1,External Factors,62,2026-11-01,2026,62,Weekday
-2026-11-01,B DIVISION,S Rock,2,External Factors,10,2026-11-01,2026,10,Weekend
-2026-11-01,B DIVISION,S Rock,2,Infrastructure & Equipment,14,2026-11-01,2026,14,Weekend
-2026-11-01,B DIVISION,S Rock,2,Operating Conditions,4,2026-11-01,2026,4,Weekend
-2026-11-01,B DIVISION,S Rock,2,Police & Medical,5,2026-11-01,2026,5,Weekend
-2026-11-01,B DIVISION,S Rock,2,Planned ROW Work,11,2026-11-01,2026,11,Weekend

@@ -8,6 +8,7 @@ except FileNotFoundError:
     raise SystemExit
 
 df = raw.copy()
+df = df[~df['line'].isin(['S 42nd', 'S Fkln', 'S Rock'])]
 df['month_date'] = pd.to_datetime(df['month'])
 df['year'] = df['month_date'].dt.year
 df['delays_clean'] = df['delays'].apply(clean_count)
