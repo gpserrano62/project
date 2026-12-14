@@ -1,55 +1,39 @@
 # IST356 Project
 
-This is an **empty project repository**. Fork it to start your IST356 project. It has the same development environment as the course repository and the assignments, so everything you used in class (Python, pandas, Streamlit, FastAPI, Playwright, Jupyter, pytest) is ready to go.
+Which NYC Subway line is the most delayed? (from 2020-present)
+This pipeline I created cleans the data I have from the MTA subway delay data and dislpays the amount of delays per line, and what the main causes for the delays are. This is shown through both a barplot and a heatmap, which can be filtered by category of choice. 
 
-**Project details, requirements, what to turn in, and the rubric are in the syllabus:**
-https://mafudge.github.io/ist356/syllabus.html#project
+## Data
 
-## Getting Started
+- MTA Subway Trains Delayed: Beginning 2020 --> https://data.ny.gov/Transportation/MTA-Subway-Trains-Delayed-Beginning-2020/9zbp-wz3y/about_data 
+- Contains the different lines, number of delayed trains per line, the amount per month, weekday or weekend, and what caused the delay. 
 
-1. Fork this repository to your own GitHub account.
-2. Open your fork in a GitHub Codespace, or clone it and choose **Reopen in Container** in VS Code (you need Docker Desktop). It uses the same `mafudge/ist356` image as the course.
-3. If your project needs a package the image doesn't have, add it to `requirements.txt`. It is installed when the container is created, or you can run `pip install -r requirements.txt` yourself.
+## Install and Run
 
-## Folder Layout
+1. Clone the repo:
+   ```
+   git clone https://github.com/gpserrano62/project
+   cd project
+   ```
+2. Install requirements:
+   ```
+   pip install -r requirements.txt
+   ```
+3. Check if the CSV `MTA_Subway_Trains_Delayed__Beginning_2020_20261213.csv` is in `data/raw/`.
 
-| Folder / File | What goes there |
-| --- | --- |
-| `code/` | Your project's Python code. `code/project.py` is a small example; replace it with your own. |
-| `tests/` | Your tests. `test_unit.py` and `test_smoke.py` are examples to copy. |
-| `cache/` | Files your programs save, such as data you download and the output of each pipeline step. |
-| `requirements.txt` | Any extra packages your project needs. |
+4. Run the pipeline:
+   ```
+   python code/pipeline.py
+   ```
+5. Open the Streamlit:
+   ```
+   python -m streamlit run code/full_running.py
+   ```
+6. Run the tests:
+   ```
+   python -m pytest
+   ```
+ 
+ ## AI Use
 
-## Running Your Code
-
-These are the same launch configurations as the course repo. From the VS Code **Run and Debug** panel, open a file and choose:
-
-- **Python Debugger: Current File** runs the open file as a Python program.
-- **Streamlit Run: Current File** runs the open file as a Streamlit app.
-- **FastAPI Run: Current File** runs the open file as a FastAPI app with auto-reload.
-
-From a terminal, run the commands from the repository root:
-
-```bash
-python code/project.py
-streamlit run code/your_app.py
-```
-
-## Running Tests
-
-The tests work the same way as in the assignments. Use the **Testing** panel in VS Code, or run this from the repository root:
-
-```bash
-pytest tests
-```
-
-There are two kinds of example tests:
-
-- **Unit tests** (`tests/test_unit.py`) check one function at a time on small inputs you can work out by hand.
-- **Smoke tests** (`tests/test_smoke.py`) run a whole program and check that it finishes without crashing.
-
-`conftest.py` makes the modules in `code/` importable from your tests (`from project import word_count`). It also runs every test from the repository root, so paths like `cache/data.csv` work the same in your tests and your programs.
-
-## Your README
-
-When you turn in your project, replace this file with your own `README.md`. See the syllabus for what it must include.
+ I used Claude to help throughout some points of this project. The main parts I needed help with were creating some code and tests. The specific code I was struggling most with was in my second exploration and displaying the rows lost, partial lines of the barlplot and heat map, and the smoke test for the pipeline. I checked and ran everything myself, and made sure I understood how each part that Claude gave worked. I did have to tweak the AI for parts of how it displayed the heat map at first. 

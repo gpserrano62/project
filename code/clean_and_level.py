@@ -1,6 +1,6 @@
 def clean_count(value) -> int:
     '''
-    removes the "," or "" from ints to clean them 
+    removes the "," and returns " " from str and returns them as int
     '''
     return int(str(value).replace(',', ''))
 
